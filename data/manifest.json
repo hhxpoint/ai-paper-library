@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:24:10Z",
+  "generatedAt": "2026-12-29T17:07:21Z",
   "ccfEdition": {
     "edition": "第七版",
     "released": "2026-03-31（2026-04-09 勘误更新）",
@@ -8,19 +8,19 @@
     "note": "CCF 等级读取自主站论文历 papers.json（与第七版一致）；IJCAI 由第六版 A 调整为第七版 B，ICLR 第七版直接入选 A。"
   },
   "stats": {
-    "totalPapers": 170568,
-    "mainPapers": 151464,
+    "totalPapers": 171130,
+    "mainPapers": 151875,
     "venueCount": 15,
     "yearMin": 2017,
     "yearMax": 2026,
-    "awardPapers": 711,
-    "bestOutstandingPapers": 410,
+    "awardPapers": 712,
+    "bestOutstandingPapers": 411,
     "oralPapers": 3866,
     "spotlightPapers": 6965,
     "highlightPapers": 1756,
-    "pdfCount": 169987,
-    "pdfRate": 0.9966,
-    "shardCount": 94
+    "pdfCount": 170587,
+    "pdfRate": 0.9968,
+    "shardCount": 95
   },
   "venues": {
     "neurips": {
@@ -830,11 +830,11 @@
       "abbr": "KDD",
       "ccf": "A",
       "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
-      "count": 2675,
-      "mainCount": 1650,
-      "pdfCount": 2612,
-      "awardCount": 3,
-      "bestOutstandingCount": 3,
+      "count": 3237,
+      "mainCount": 2061,
+      "pdfCount": 3212,
+      "awardCount": 4,
+      "bestOutstandingCount": 4,
       "oralCount": 0,
       "spotlightCount": 0,
       "highlightCount": 0,
@@ -842,7 +842,14 @@
         "2023": {
           "n": 496,
           "mainN": 313,
-          "pdfN": 433,
+          "pdfN": 480,
+          "awardN": 1,
+          "status": "ok"
+        },
+        "2024": {
+          "n": 562,
+          "mainN": 411,
+          "pdfN": 553,
           "awardN": 1,
           "status": "ok"
         },
@@ -866,7 +873,7 @@
         2023,
         2026
       ],
-      "pdfRate": 0.9764
+      "pdfRate": 0.9923
     },
     "www": {
       "id": "www",
@@ -1012,129 +1019,34 @@
       "pdfRate": 0.9432
     }
   },
-  "failedShards": [
-    {
-      "v": "kdd",
-      "y": 2024,
-      "error": "guard rejected n=562 (min=300, prev=0, links=477)",
-      "keptPrevious": false
-    }
-  ],
+  "failedShards": [],
   "buildInfo": {
-    "elapsedSec": 6791.6,
-    "githubRunId": "52531165666",
-    "githubSha": "00b3e4da9f95082ab2c6c7140484d49dbbf897c7",
-    "partialRun": false,
+    "elapsedSec": 277.7,
+    "githubRunId": null,
+    "githubSha": null,
+    "partialRun": true,
     "httpStats": {
-      "hits": 25,
-      "fetches": 2771,
-      "range_downloads": 25,
-      "errors": 1452
+      "hits": 8,
+      "fetches": 125,
+      "range_downloads": 0,
+      "errors": 22
     },
     "doiStats": {
-      "acmmm-2024": {
-        "cached_hits_or_existing": 262,
-        "queried": 886,
-        "new_found": 700,
-        "failed_queries": 166,
-        "total_with_doi": 962,
-        "total": 1148
-      },
       "kdd-2023": {
-        "cached_hits_or_existing": 158,
-        "queried": 334,
-        "new_found": 275,
-        "failed_queries": 51,
-        "total_with_doi": 433,
+        "cached_hits_or_existing": 433,
+        "queried": 51,
+        "new_found": 47,
+        "failed_queries": 2,
+        "total_with_doi": 480,
         "total": 496
       },
       "kdd-2024": {
-        "cached_hits_or_existing": 0,
-        "queried": 562,
-        "new_found": 477,
-        "failed_queries": 78,
-        "total_with_doi": 477,
+        "cached_hits_or_existing": 477,
+        "queried": 78,
+        "new_found": 76,
+        "failed_queries": 2,
+        "total_with_doi": 553,
         "total": 562
-      },
-      "siggraph-2018": {
-        "cached_hits_or_existing": 155,
-        "queried": 12,
-        "new_found": 5,
-        "failed_queries": 1,
-        "total_with_doi": 160,
-        "total": 167
-      },
-      "siggraph-2019": {
-        "cached_hits_or_existing": 132,
-        "queried": 10,
-        "new_found": 4,
-        "failed_queries": 0,
-        "total_with_doi": 136,
-        "total": 142
-      },
-      "siggraph-2020": {
-        "cached_hits_or_existing": 150,
-        "queried": 13,
-        "new_found": 6,
-        "failed_queries": 0,
-        "total_with_doi": 156,
-        "total": 163
-      },
-      "siggraph-2021": {
-        "cached_hits_or_existing": 167,
-        "queried": 9,
-        "new_found": 6,
-        "failed_queries": 0,
-        "total_with_doi": 173,
-        "total": 176
-      },
-      "siggraph-2022": {
-        "cached_hits_or_existing": 221,
-        "queried": 26,
-        "new_found": 9,
-        "failed_queries": 3,
-        "total_with_doi": 230,
-        "total": 247
-      },
-      "siggraph-2023": {
-        "cached_hits_or_existing": 226,
-        "queried": 13,
-        "new_found": 5,
-        "failed_queries": 3,
-        "total_with_doi": 231,
-        "total": 239
-      },
-      "siggraph-2024": {
-        "cached_hits_or_existing": 273,
-        "queried": 6,
-        "new_found": 4,
-        "failed_queries": 1,
-        "total_with_doi": 277,
-        "total": 279
-      },
-      "siggraph-2025": {
-        "cached_hits_or_existing": 0,
-        "queried": 330,
-        "new_found": 281,
-        "failed_queries": 43,
-        "total_with_doi": 281,
-        "total": 330
-      },
-      "www-2024": {
-        "cached_hits_or_existing": 0,
-        "queried": 405,
-        "new_found": 321,
-        "failed_queries": 52,
-        "total_with_doi": 321,
-        "total": 405
-      },
-      "www-2025": {
-        "cached_hits_or_existing": 0,
-        "queried": 409,
-        "new_found": 347,
-        "failed_queries": 41,
-        "total_with_doi": 347,
-        "total": 409
       }
     }
   }

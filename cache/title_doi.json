@@ -5104,6 +5104,11 @@
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599773",
 "title": "Analysis of COVID-19 Offensive Tweets and Their Targets"
 },
+"kdd|2023|anempiricalstudyofselectionbiasinpinterestadsretrieval": {
+"doi": "10.1145/3580305.3599771",
+"pdf": null,
+"title": "An Empirical Study of Selection Bias in Pinterest Ads Retrieval"
+},
 "kdd|2023|aninterpretableflexibleandinteractiveprobabilisticframeworkformelodygeneration": {
 "doi": "10.1145/3580305.3599772",
 "pdf": null,
@@ -5118,6 +5123,11 @@
 "doi": "10.1145/3580305.3599258",
 "pdf": null,
 "title": "Anomaly Detection with Score Distribution Discrimination"
+},
+"kdd|2023|apersonalizedautomatedbiddingframeworkforfairnessawareonlineadvertising": {
+"doi": "10.1145/3580305.3599765",
+"pdf": null,
+"title": "A Personalized Automated Bidding Framework for Fairness-aware Online Advertising"
 },
 "kdd|2023|approximationalgorithmsforsizeconstrainednonmonotonesubmodularmaximizationindeterministiclineartime": {
 "doi": "10.1145/3580305.3599259",
@@ -5263,6 +5273,11 @@
 "doi": "10.1145/3580305.3599788",
 "pdf": null,
 "title": "Capturing Conversion Rate Fluctuation during Sales Promotions: A Novel Historical Data Reuse Approach"
+},
+"kdd|2023|carlgclusteringacceleratedrepresentationlearningongraphs": {
+"doi": "10.1145/3580305.3599268",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599268",
+"title": "CARL-G: Clustering-Accelerated Representation Learning on Graphs"
 },
 "kdd|2023|causaleffectestimationonhierarchicalspatialgraphdata": {
 "doi": "10.1145/3580305.3599269",
@@ -5527,6 +5542,11 @@
 "pdf": null,
 "title": "Dependence and Model Selection in LLP: The Problem of Variants"
 },
+"kdd|2023|detectinginterferenceinonlinecontrolledexperimentswithincreasingallocation": {
+"doi": "10.1145/3580305.3599308",
+"pdf": null,
+"title": "Detecting Interference in Online Controlled Experiments with Increasing Allocation"
+},
 "kdd|2023|detectingvulnerablenodesinurbaninfrastructureinterdependentnetwork": {
 "doi": "10.1145/3580305.3599804",
 "pdf": null,
@@ -5606,6 +5626,11 @@
 "doi": "10.1145/3580305.3599317",
 "pdf": null,
 "title": "Dual-view Molecular Pre-training"
+},
+"kdd|2023|dygenlearningfromnoisylabelsviadynamicsenhancedgenerativemodeling": {
+"doi": "10.1145/3580305.3599318",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599318",
+"title": "DyGen: Learning from Noisy Labels via Dynamics-Enhanced Generative Modeling"
 },
 "kdd|2023|dyteddisentangledrepresentationlearningfordiscretetimedynamicgraph": {
 "doi": "10.1145/3580305.3599319",
@@ -5747,6 +5772,11 @@
 "doi": "10.1145/3580305.3599821",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599821",
 "title": "Exploiting Intent Evolution in E-commercial Query Recommendation"
+},
+"kdd|2023|exploitingrelationawareattributerepresentationlearninginknowledgegraphembeddingfornumericalreasoning": {
+"doi": "10.1145/3580305.3599338",
+"pdf": null,
+"title": "Exploiting Relation-aware Attribute Representation Learning in Knowledge Graph Embedding for Numerical Reasoning"
 },
 "kdd|2023|extractandrefinefindingasupportsubgraphsetforgraphrepresentation": {
 "doi": "10.1145/3580305.3599339",
@@ -5921,6 +5951,11 @@
 "pdf": null,
 "title": "Generative Causal Interpretation Model for Spatio-Temporal Representation Learning"
 },
+"kdd|2023|generativeflownetworkforlistwiserecommendation": {
+"doi": "10.1145/3580305.3599364",
+"pdf": null,
+"title": "Generative Flow Network for Listwise Recommendation"
+},
 "kdd|2023|generativeperturbationanalysisforprobabilisticblackboxanomalyattribution": {
 "doi": "10.1145/3580305.3599365",
 "pdf": null,
@@ -5969,6 +6004,11 @@
 "pdf": null,
 "title": "GraphGLOW: Universal and Generalizable Structure Learning for Graph Neural Networks"
 },
+"kdd|2023|graphlearninginphysicalinformedmeshreducedspaceforrealworlddynamicsystems": {
+"doi": "10.1145/3580305.3599835",
+"pdf": null,
+"title": "Graph Learning in Physical-informed Mesh-reduced Space for Real-world Dynamic Systems"
+},
 "kdd|2023|graphneuralbandits": {
 "doi": "10.1145/3580305.3599371",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599371",
@@ -5983,6 +6023,11 @@
 "doi": "10.1145/3580305.3599374",
 "pdf": null,
 "title": "GraphSHA: Synthesizing Harder Samples for Class-Imbalanced Node Classification"
+},
+"kdd|2023|groupbasedfrauddetectionnetworkonecommerceplatforms": {
+"doi": "10.1145/3580305.3599836",
+"pdf": null,
+"title": "Group-based Fraud Detection Network on e-Commerce Platforms"
 },
 "kdd|2023|guidingmathematicalreasoningviamasteringcommonsenseformulaknowledge": {
 "doi": "10.1145/3580305.3599375",
@@ -6019,10 +6064,20 @@
 "pdf": null,
 "title": "Hierarchical Proxy Modeling for Improved HPO in Time Series Forecasting"
 },
+"kdd|2023|hierarchicalreinforcementlearningfordynamicautonomousvehiclenavigationatintelligentintersections": {
+"doi": "10.1145/3580305.3599839",
+"pdf": null,
+"title": "Hierarchical Reinforcement Learning for Dynamic Autonomous Vehicle Navigation at Intelligent Intersections"
+},
 "kdd|2023|himacmichierarchicalmultiagentdeepreinforcementlearningwithdynamicasynchronousmacrostrategy": {
 "doi": "10.1145/3580305.3599379",
 "pdf": null,
 "title": "HiMacMic: Hierarchical Multi-Agent Deep Reinforcement Learning with Dynamic Asynchronous Macro Strategy"
+},
+"kdd|2023|homogclrethinkinghomophilyingraphcontrastivelearning": {
+"doi": "10.1145/3580305.3599380",
+"pdf": null,
+"title": "HomoGCL: Rethinking Homophily in Graph Contrastive Learning"
 },
 "kdd|2023|howdoesthememorizationofneuralnetworksimpactadversarialrobustmodels": {
 "doi": "10.1145/3580305.3599381",
@@ -6099,6 +6154,11 @@
 "pdf": null,
 "title": "Improving Search Clarification with Structured Information Extracted from Search Results"
 },
+"kdd|2023|improvingtheexpressivenessofkhopmessagepassinggnnsbyinjectingcontextualizedsubstructureinformation": {
+"doi": "10.1145/3580305.3599390",
+"pdf": null,
+"title": "Improving the Expressiveness of K-hop Message-Passing GNNs by Injecting Contextualized Substructure Information"
+},
 "kdd|2023|improvingtrainingstabilityformultitaskrankingmodelsinrecommendersystems": {
 "doi": "10.1145/3580305.3599846",
 "pdf": null,
@@ -6139,6 +6199,16 @@
 "pdf": null,
 "title": "Interpretable Sparsification of Brain Graphs: Better Practices and Effective Designs for Graph Neural Networks"
 },
+"kdd|2023|investigatingtrojanattacksonpretrainedlanguagemodelpowereddatabasemiddleware": {
+"doi": "10.1145/3580305.3599395",
+"pdf": null,
+"title": "Investigating Trojan Attacks on Pre-trained Language Model-powered Database Middleware"
+},
+"kdd|2023|ipocanadaptiveintervalpredictionmodelbasedononlinechasingandconformalinferenceforlargescalesystems": {
+"doi": "10.1145/3580305.3599396",
+"pdf": null,
+"title": "IPOC: An Adaptive Interval Prediction Model based on Online Chasing and Conformal Inference for Large-Scale Systems"
+},
 "kdd|2023|jiuzhang20aunifiedchinesepretrainedlanguagemodelformultitaskmathematicalproblemsolving": {
 "doi": "10.1145/3580305.3599850",
 "pdf": null,
@@ -6163,6 +6233,11 @@
 "doi": "10.1145/3580305.3599852",
 "pdf": null,
 "title": "Knowledge Based Prohibited Item Detection on Heterogeneous Risk Graphs"
+},
+"kdd|2023|knowledgegraphreasoningoverentitiesandnumericalvalues": {
+"doi": "10.1145/3580305.3599399",
+"pdf": null,
+"title": "Knowledge Graph Reasoning over Entities and Numerical Values"
 },
 "kdd|2023|knowledgegraphselfsupervisedrationalizationforrecommendation": {
 "doi": "10.1145/3580305.3599400",
@@ -6224,6 +6299,11 @@
 "pdf": null,
 "title": "Learning Joint Relational Co-evolution in Spatial-Temporal Knowledge Graph for SMEs Supply Chain Prediction"
 },
+"kdd|2023|learningmultiagentintentionawarecommunicationforoptimalmultiorderexecutioninfinance": {
+"doi": "10.1145/3580305.3599856",
+"pdf": null,
+"title": "Learning Multi-Agent Intention-Aware Communication for Optimal Multi-Order Execution in Finance"
+},
 "kdd|2023|learningmultivariatehawkesprocessviagraphrecurrentneuralnetwork": {
 "doi": "10.1145/3580305.3599857",
 "pdf": null,
@@ -6238,6 +6318,11 @@
 "doi": "10.1145/3580305.3599410",
 "pdf": null,
 "title": "Learning Strong Graph Neural Networks with Weak Information"
+},
+"kdd|2023|learningtodiscovervarioussimpsonsparadoxes": {
+"doi": "10.1145/3580305.3599859",
+"pdf": null,
+"title": "Learning to Discover Various Simpson's Paradoxes"
 },
 "kdd|2023|learningtorelatetopreviousturnsinconversationalsearch": {
 "doi": "10.1145/3580305.3599411",
@@ -6292,6 +6377,11 @@
 "pdf": null,
 "title": "Locality Sensitive Hashing for Optimizing Subgraph Query Processing in Parallel Computing Systems"
 },
+"kdd|2023|m3ptamultimodalmodelforpoitagging": {
+"doi": "10.1145/3580305.3599862",
+"pdf": null,
+"title": "M3PT: A Multi-Modal Model for POI Tagging"
+},
 "kdd|2023|m5multimodalmultiinterestmultiscenariomatchingforoverthetoprecommendation": {
 "doi": "10.1145/3580305.3599863",
 "pdf": null,
@@ -6307,6 +6397,11 @@
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599864",
 "title": "Macular: A Multi-Task Adversarial Framework for Cross-Lingual Natural Language Understanding"
 },
+"kdd|2023|maintainingthestatusquocapturinginvariantrelationsforoodspatiotemporallearning": {
+"doi": "10.1145/3580305.3599421",
+"pdf": null,
+"title": "Maintaining the Status Quo: Capturing Invariant Relations for OOD Spatiotemporal Learning"
+},
 "kdd|2023|mapamodelagnosticpretrainingframeworkforclickthroughrateprediction": {
 "doi": "10.1145/3580305.3599422",
 "pdf": null,
@@ -6316,6 +6411,11 @@
 "doi": "10.1145/3580305.3599423",
 "pdf": null,
 "title": "MAPLE: Semi-Supervised Learning with Multi-Alignment and Pseudo-Learning"
+},
+"kdd|2023|masteringstockmarketswithefficientmixtureofdiversifiedtradingexperts": {
+"doi": "10.1145/3580305.3599424",
+"pdf": null,
+"title": "Mastering Stock Markets with Efficient Mixture of Diversified Trading Experts"
 },
 "kdd|2023|maximizingneutralityinnewsordering": {
 "doi": "10.1145/3580305.3599425",
@@ -6372,6 +6472,11 @@
 "pdf": null,
 "title": "Minimizing Hitting Time between Disparate Groups with Shortcut Edges"
 },
+"kdd|2023|mitigatingactionhysteresisintrafficsignalcontrolwithtrafficpredictivereinforcementlearning": {
+"doi": "10.1145/3580305.3599528",
+"pdf": null,
+"title": "Mitigating Action Hysteresis in Traffic Signal Control with Traffic Predictive Reinforcement Learning"
+},
 "kdd|2023|mixupexplainergeneralizingexplanationsforgraphneuralnetworkswithdataaugmentation": {
 "doi": "10.1145/3580305.3599435",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599435",
@@ -6401,6 +6506,9 @@
 "doi": "10.1145/3580305.3599868",
 "pdf": null,
 "title": "Multi-channel Integrated Recommendation with Exposure Constraints"
+},
+"kdd|2023|multidatasourceltvuserrepresentation": {
+"miss": true
 },
 "kdd|2023|multifactorsequentialrerankingwithperceptionawarediversification": {
 "doi": "10.1145/3580305.3599869",
@@ -6442,6 +6550,16 @@
 "pdf": null,
 "title": "Narrow the Input Mismatch in Deep Graph Neural Network Distillation"
 },
+"kdd|2023|navigatingalignmentfornonidenticalclientclasssetsalabelnameanchoredfederatedlearningframework": {
+"doi": "10.1145/3580305.3599443",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599443",
+"title": "Navigating Alignment for Non-identical Client Class Sets: A Label Name-Anchored Federated Learning Framework"
+},
+"kdd|2023|neonlivingneedspredictionsysteminmeituan": {
+"doi": "10.1145/3580305.3599874",
+"pdf": null,
+"title": "NEON: Living Needs Prediction System in Meituan"
+},
 "kdd|2023|networkedtimeseriesimputationviapositionawaregraphenhancedvariationalautoencoders": {
 "doi": "10.1145/3580305.3599444",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599444",
@@ -6482,6 +6600,11 @@
 "pdf": null,
 "title": "On-device Integrated Re-ranking with Heterogeneous Behavior Modeling"
 },
+"kdd|2023|oneforallunifiedworkloadpredictionfordynamicmultitenantedgecloudplatforms": {
+"doi": "10.1145/3580305.3599453",
+"pdf": null,
+"title": "One for All: Unified Workload Prediction for Dynamic Multi-tenant Edge Cloud Platforms"
+},
 "kdd|2023|oneshotjointextractionregistrationandsegmentationofneuroimagingdata": {
 "doi": "10.1145/3580305.3599452",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599452",
@@ -6506,6 +6629,11 @@
 "doi": "10.1145/3580305.3599879",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599879",
 "title": "Online Few-Shot Time Series Classification for Aftershock Detection"
+},
+"kdd|2023|onlinelevelwisehierarchicalclustering": {
+"doi": "10.1145/3580305.3599455",
+"pdf": null,
+"title": "Online Level-wise Hierarchical Clustering"
 },
 "kdd|2023|onlinequalitypredictioninwindshieldmanufacturingusingdataefficientmachinelearning": {
 "doi": "10.1145/3580305.3599880",
@@ -6542,6 +6670,16 @@
 "pdf": null,
 "title": "Optimizing Airbnb Search Journey with Multi-task Learning"
 },
+"kdd|2023|optimizingtrafficcontrolwithmodelbasedlearningapessimisticapproachtodataefficientpolicyinference": {
+"doi": "10.1145/3580305.3599459",
+"pdf": null,
+"title": "Optimizing Traffic Control with Model-Based Learning: A Pessimistic Approach to Data-Efficient Policy Inference"
+},
+"kdd|2023|parameterfreespikeletdiscoveringdifferentlengthandwarpedtimeseriesmotifsusinganadaptivetimeseriesrepresentation": {
+"doi": "10.1145/3580305.3599310",
+"pdf": null,
+"title": "Parameter-free Spikelet: Discovering Different Length and Warped Time Series Motifs using an Adaptive Time Series Representation"
+},
 "kdd|2023|partiallabellearningwithmixedclosedsetandopensetoutofcandidateexamples": {
 "doi": "10.1145/3580305.3599460",
 "pdf": null,
@@ -6577,6 +6715,11 @@
 "pdf": null,
 "title": "PEPNet: Parameter and Embedding Personalized Network for Infusing with Personalized Prior Information"
 },
+"kdd|2023|personalizedfederatedlearningwithparameterpropagation": {
+"doi": "10.1145/3580305.3599464",
+"pdf": null,
+"title": "Personalized Federated Learning with Parameter Propagation"
+},
 "kdd|2023|pertgnnlatencypredictionformicroservicebasedcloudnativeapplicationsviagraphneuralnetworks": {
 "doi": "10.1145/3580305.3599465",
 "pdf": null,
@@ -6611,6 +6754,11 @@
 "doi": "10.1145/3580305.3599888",
 "pdf": null,
 "title": "Practical Synthetic Human Trajectories Generation Based on Variational Point Processes"
+},
+"kdd|2023|precursorofanomalydetectionforirregulartimeseries": {
+"doi": "10.1145/3580305.3599469",
+"pdf": null,
+"title": "Precursor-of-Anomaly Detection for Irregular Time Series"
 },
 "kdd|2023|predictinginformationpathwaysacrossonlinecommunities": {
 "doi": "10.1145/3580305.3599470",
@@ -6697,6 +6845,11 @@
 "pdf": null,
 "title": "Rank-heterogeneous Preference Models for School Choice"
 },
+"kdd|2023|rapidimagelabelingvianeurosymboliclearning": {
+"doi": "10.1145/3580305.3599485",
+"pdf": null,
+"title": "Rapid Image Labeling via Neuro-Symbolic Learning"
+},
 "kdd|2023|realtimeindexandsearchacrosslargequantitiesofgnnexpertsforlowlatencyonlinelearning": {
 "doi": "10.1145/3580305.3599893",
 "pdf": null,
@@ -6721,6 +6874,11 @@
 "doi": "10.1145/3580305.3599894",
 "pdf": null,
 "title": "RecruitPro: A Pretrained Language Model with Skill-Aware Prompt Learning for Intelligent Recruitment"
+},
+"kdd|2023|reducingexposuretoharmfulcontentviagraphrewiring": {
+"doi": "10.1145/3580305.3599489",
+"pdf": null,
+"title": "Reducing Exposure to Harmful Content via Graph Rewiring"
 },
 "kdd|2023|reloop2buildingselfadaptiverecommendationmodelsviaresponsiveerrorcompensationloop": {
 "doi": "10.1145/3580305.3599785",
@@ -6762,6 +6920,11 @@
 "pdf": null,
 "title": "RLTP: Reinforcement Learning to Pace for Delayed Impression Modeling in Preloaded Ads"
 },
+"kdd|2023|rmixupriemannianmixupforbiologicalnetworks": {
+"doi": "10.1145/3580305.3599483",
+"pdf": null,
+"title": "R-Mixup: Riemannian Mixup for Biological Networks"
+},
 "kdd|2023|roadplanningforslumsviadeepreinforcementlearning": {
 "doi": "10.1145/3580305.3599901",
 "pdf": null,
@@ -6782,6 +6945,11 @@
 "pdf": null,
 "title": "Robust Positive-Unlabeled Learning via Noise Negative Sample Self-correction"
 },
+"kdd|2023|robustspatiotemporaltrafficforecastingwithreinforceddynamicadversarialtraining": {
+"doi": "10.1145/3580305.3599492",
+"pdf": null,
+"title": "Robust Spatiotemporal Traffic Forecasting with Reinforced Dynamic Adversarial Training"
+},
 "kdd|2023|rootcauseanalysisformicroservicesystemsviahierarchicalreinforcementlearningfromhumanfeedback": {
 "doi": "10.1145/3580305.3599934",
 "pdf": null,
@@ -6791,6 +6959,11 @@
 "doi": "10.1145/3580305.3599953",
 "pdf": null,
 "title": "Rover: An Online Spark SQL Tuning Service via Generalized Transfer Learning"
+},
+"kdd|2023|rumordetectionwithdiversecounterfactualevidence": {
+"doi": "10.1145/3580305.3599494",
+"pdf": null,
+"title": "Rumor Detection with Diverse Counterfactual Evidence"
 },
 "kdd|2023|s2pheresemisupervisedpretrainingforwebsearchoverheterogeneouslearningtorankdata": {
 "doi": "10.1145/3580305.3599935",
@@ -6824,6 +6997,11 @@
 "doi": "10.1145/3580305.3599954",
 "pdf": null,
 "title": "Self-supervised Classification of Clinical Multivariate Time Series using Time Series Dynamics"
+},
+"kdd|2023|semanticdissimilarityguidedlocalitypreservingprojectionsforpartiallabeldimensionalityreduction": {
+"doi": "10.1145/3580305.3599496",
+"pdf": null,
+"title": "Semantic Dissimilarity Guided Locality Preserving Projections for Partial Label Dimensionality Reduction"
 },
 "kdd|2023|semanticenhanceddifferentiablesearchindexinspiredbylearningstrategies": {
 "doi": "10.1145/3580305.3599903",
@@ -6861,10 +7039,20 @@
 "pdf": null,
 "title": "Sharpness-Aware Minimization Revisited: Weighted Sharpness as a Regularization Term"
 },
+"kdd|2023|shiftrobustmolecularrelationallearningwithcausalsubstructure": {
+"doi": "10.1145/3580305.3599437",
+"pdf": null,
+"title": "Shift-Robust Molecular Relational Learning with Causal Substructure"
+},
 "kdd|2023|shillingblackboxreviewbasedrecommendersystemsthroughfakereviewgeneration": {
 "doi": "10.1145/3580305.3599502",
 "pdf": null,
 "title": "Shilling Black-box Review-based Recommender Systems through Fake Review Generation"
+},
+"kdd|2023|shuttlesetahumanannotatedstrokelevelsinglesdatasetforbadmintontacticalanalysis": {
+"doi": "10.1145/3580305.3599906",
+"pdf": null,
+"title": "ShuttleSet: A Human-Annotated Stroke-Level Singles Dataset for Badminton Tactical Analysis"
 },
 "kdd|2023|similaritypreservingadversarialgraphcontrastivelearning": {
 "doi": "10.1145/3580305.3599503",
@@ -6900,6 +7088,11 @@
 "doi": "10.1145/3580305.3599508",
 "pdf": null,
 "title": "Sparse Binary Transformers for Multivariate Time Series Modeling"
+},
+"kdd|2023|spatialclusteringregressionofcountvaluedataviabayesianmixtureoffinitemixtures": {
+"doi": "10.1145/3580305.3599509",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599509",
+"title": "Spatial Clustering Regression of Count Value Data via Bayesian Mixture of Finite Mixtures"
 },
 "kdd|2023|spatialheterophilyawaregraphneuralnetworks": {
 "doi": "10.1145/3580305.3599510",
@@ -6964,6 +7157,11 @@
 "pdf": null,
 "title": "The Information Pathways Hypothesis: Transformers are Dynamic Self-Ensembles"
 },
+"kdd|2023|themissingindicatormethodfromlowtohighdimensions": {
+"doi": "10.1145/3580305.3599911",
+"pdf": null,
+"title": "The Missing Indicator Method: From Low to High Dimensions"
+},
 "kdd|2023|theoreticalconvergenceguaranteedresourceadaptivefederatedlearningwithmixedheterogeneity": {
 "doi": "10.1145/3580305.3599521",
 "pdf": null,
@@ -6983,6 +7181,11 @@
 "doi": "10.1145/3580305.3599913",
 "pdf": null,
 "title": "Towards a Generic Framework for Mechanism-guided Deep Learning for Manufacturing Applications"
+},
+"kdd|2023|towardsdisentanglingrelevanceandbiasinunbiasedlearningtorank": {
+"doi": "10.1145/3580305.3599914",
+"pdf": null,
+"title": "Towards Disentangling Relevance and Bias in Unbiased Learning to Rank"
 },
 "kdd|2023|towardsequitableassignmentdatadrivendeliveryzonepartitionatlastmilelogistics": {
 "doi": "10.1145/3580305.3599915",
@@ -7014,6 +7217,14 @@
 "pdf": null,
 "title": "Towards Suicide Prevention from Bipolar Disorder with Temporal Symptom-Aware Multitask Learning"
 },
+"kdd|2023|towardsunderstandingandenhancingrobustnessofdeeplearningmodelsagainstmaliciousunlearningattacks": {
+"miss": true
+},
+"kdd|2023|towardsvariancereductionforreinforcementlearningofindustrialdecisionmakingtasksabicriticbaseddemandconstraintdecouplingapproach": {
+"doi": "10.1145/3580305.3599527",
+"pdf": null,
+"title": "Towards Variance Reduction for Reinforcement Learning of Industrial Decision-making Tasks: A Bi-Critic based Demand-Constraint Decoupling Approach"
+},
 "kdd|2023|transacttransformerbasedrealtimeuseractionmodelforrecommendationatpinterest": {
 "doi": "10.1145/3580305.3599918",
 "pdf": null,
@@ -7034,10 +7245,20 @@
 "pdf": null,
 "title": "Treatment Effect Estimation with Adjustment Feature Selection"
 },
+"kdd|2023|treebasedprogressiveregressionmodelforwatchtimepredictioninshortvideorecommendation": {
+"doi": "10.1145/3580305.3599919",
+"pdf": null,
+"title": "Tree based Progressive Regression Model for Watch-Time Prediction in Short-video Recommendation"
+},
 "kdd|2023|trustgeouncertaintyawaredynamicgraphlearningfortrustworthyipgeolocation": {
 "doi": "10.1145/3580305.3599920",
 "pdf": null,
 "title": "TrustGeo: Uncertainty-Aware Dynamic Graph Learning for Trustworthy IP Geolocation"
+},
+"kdd|2023|tsmixerlightweightmlpmixermodelformultivariatetimeseriesforecasting": {
+"doi": "10.1145/3580305.3599533",
+"pdf": null,
+"title": "TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting"
 },
 "kdd|2023|twhinbertasociallyenrichedpretrainedlanguagemodelformultilingualtweetrepresentationsattwitter": {
 "doi": "10.1145/3580305.3599921",
@@ -7063,6 +7284,11 @@
 "doi": "10.1145/3580305.3599535",
 "pdf": null,
 "title": "UCEpic: Unifying Aspect Planning and Lexical Constraints for Generating Explanations in Recommendation"
+},
+"kdd|2023|unbiaseddelayedfeedbacklabelcorrectionforconversionrateprediction": {
+"doi": "10.1145/3580305.3599536",
+"pdf": null,
+"title": "Unbiased Delayed Feedback Label Correction for Conversion Rate Prediction"
 },
 "kdd|2023|unbiasedlocallyprivateestimatorforpolynomialsoflaplacianvariables": {
 "doi": "10.1145/3580305.3599537",
@@ -7094,6 +7320,11 @@
 "pdf": null,
 "title": "Urban Region Representation Learning with OpenStreetMap Building Footprints"
 },
+"kdd|2023|userregulationdeconfoundedconversationalrecommendersystemwithbanditfeedback": {
+"doi": "10.1145/3580305.3599539",
+"pdf": null,
+"title": "User-Regulation Deconfounded Conversational Recommender System with Bandit Feedback"
+},
 "kdd|2023|usingmotiftransitionsfortemporalgraphgeneration": {
 "doi": "10.1145/3580305.3599540",
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599540",
@@ -7116,6 +7347,11 @@
 "doi": "10.1145/3580305.3599929",
 "pdf": null,
 "title": "VRDU: A Benchmark for Visually-rich Document Understanding"
+},
+"kdd|2023|warpformeramultiscalemodelingapproachforirregularclinicaltimeseries": {
+"doi": "10.1145/3580305.3599543",
+"pdf": null,
+"title": "Warpformer: A Multi-scale Modeling Approach for Irregular Clinical Time Series"
 },
 "kdd|2023|weaklysupervisedmultilabelclassificationoffulltextscientificpapers": {
 "doi": "10.1145/3580305.3599544",
@@ -7154,6 +7390,11 @@
 "doi": "10.1145/3580305.3599548",
 "pdf": null,
 "title": "When to Pre-Train Graph Neural Networks? From Data Generation Perspective!"
+},
+"kdd|2023|whoshouldbegivenincentivescounterfactualoptimaltreatmentregimeslearningforrecommendation": {
+"doi": "10.1145/3580305.3599550",
+"pdf": null,
+"title": "Who Should Be Given Incentives? Counterfactual Optimal Treatment Regimes Learning for Recommendation"
 },
 "kdd|2023|wingnndynamicgraphneuralnetworkswithrandomgradientaggregationwindow": {
 "doi": "10.1145/3580305.3599551",
@@ -7205,6 +7446,11 @@
 "pdf": null,
 "title": "Addressing Shortcomings in Fair Graph Learning Datasets: Towards a New Benchmark"
 },
+"kdd|2024|adeeppredictionframeworkformultisourceinformationviaheterogeneousgnn": {
+"doi": "10.1145/3637528.3671966",
+"pdf": null,
+"title": "A Deep Prediction Framework for Multi-Source Information via Heterogeneous GNN"
+},
 "kdd|2024|adsnetcrossdomainltvpredictionwithanadaptivesiamesenetworkinadvertising": {
 "doi": "10.1145/3637528.3671612",
 "pdf": null,
@@ -7214,6 +7460,11 @@
 "doi": "10.1145/3637528.3671607",
 "pdf": null,
 "title": "Ads Recommendation in a Collapsed and Entangled World"
+},
+"kdd|2024|advancingmoleculeinvariantrepresentationviaprivilegedsubstructureidentification": {
+"doi": "10.1145/3637528.3671886",
+"pdf": null,
+"title": "Advancing Molecule Invariant Representation via Privileged Substructure Identification"
 },
 "kdd|2024|afastexactalgorithmtoenumeratemaximalpseudocliquesinlargesparsegraphs": {
 "doi": "10.1145/3637528.3672066",
@@ -7288,6 +7539,11 @@
 "pdf": null,
 "title": "A Novel Feature Space Augmentation Method to Improve Classification Performance and Evaluation Reliability"
 },
+"kdd|2024|anovelprompttuningforgraphtransformerstailoringpromptstographtopologies": {
+"doi": "10.1145/3637528.3671804",
+"pdf": null,
+"title": "A Novel Prompt Tuning for Graph Transformers: Tailoring Prompts to Graph Topologies"
+},
 "kdd|2024|anunsupervisedlearningframeworkcombinedwithheuristicsforthemaximumminimalcutproblem": {
 "doi": "10.1145/3637528.3671704",
 "pdf": null,
@@ -7302,6 +7558,11 @@
 "doi": "10.1145/3637528.3671984",
 "pdf": null,
 "title": "A Population-to-individual Tuning Framework for Adapting Pretrained LM to On-device User Intent Prediction"
+},
+"kdd|2024|approximatematrixmultiplicationoverslidingwindows": {
+"doi": "10.1145/3637528.3671819",
+"pdf": null,
+"title": "Approximate Matrix Multiplication over Sliding Windows"
 },
 "kdd|2024|approximatingmemorizationusinglosssurfacegeometryfordatasetpruningandsummarization": {
 "doi": "10.1145/3637528.3671985",
@@ -7328,6 +7589,11 @@
 "pdf": null,
 "title": "Asynchronous Vertical Federated Learning for Kernelized AUC Maximization"
 },
+"kdd|2024|attackinggraphneuralnetworkswithbitflipsweisfeilerandlemangoindifferent": {
+"doi": "10.1145/3637528.3671890",
+"pdf": null,
+"title": "Attacking Graph Neural Networks with Bit Flips: Weisfeiler and Leman Go Indifferent"
+},
 "kdd|2024|auctionswithllmsummaries": {
 "doi": "10.1145/3637528.3672022",
 "pdf": null,
@@ -7342,6 +7608,11 @@
 "doi": "10.1145/3637528.3671891",
 "pdf": null,
 "title": "A Uniformly Bounded Correlation Function for Spatial Point Patterns"
+},
+"kdd|2024|automaticmultitasklearningframeworkwithneuralarchitecturesearchinrecommendations": {
+"doi": "10.1145/3637528.3671715",
+"pdf": null,
+"title": "Automatic Multi-Task Learning Framework with Neural Architecture Search in Recommendations"
 },
 "kdd|2024|autowebglmalargelanguagemodelbasedwebnavigatingagent": {
 "doi": "10.1145/3637528.3671620",
@@ -7392,6 +7663,11 @@
 "doi": "10.1145/3637528.3672037",
 "pdf": null,
 "title": "BitLINK: Temporal Linkage of Address Clusters in Bitcoin Blockchain"
+},
+"kdd|2024|bivariatedecisiontreessmallerinterpretablemoreaccurate": {
+"doi": "10.1145/3637528.3671903",
+"pdf": null,
+"title": "Bivariate Decision Trees: Smaller, Interpretable, More Accurate"
 },
 "kdd|2024|bokabayesianoptimizationbasedknowledgeamalgamationformultiunknowndomaintextclassification": {
 "doi": "10.1145/3637528.3671963",
@@ -7473,6 +7749,11 @@
 "pdf": null,
 "title": "CAT: Interpretable Concept-based Taylor Additive Models"
 },
+"kdd|2024|causalestimationofexposureshiftswithneuralnetworksandanapplicationtoinformairqualitystandardsintheus": {
+"doi": "10.1145/3637528.3671761",
+"pdf": null,
+"title": "Causal Estimation of Exposure Shifts with Neural Networks and an Application to Inform Air Quality Standards in the US"
+},
 "kdd|2024|causalmachinelearningforcosteffectiveallocationofdevelopmentaid": {
 "doi": "10.1145/3637528.3671551",
 "pdf": null,
@@ -7482,6 +7763,11 @@
 "doi": "10.1145/3637528.3671972",
 "pdf": null,
 "title": "Causal Subgraph Learning for Generalizable Inductive Relation Prediction"
+},
+"kdd|2024|cercfrrobustcounterfactualregressionforconsensusenabledtreatmenteffectestimation": {
+"doi": "10.1145/3637528.3672054",
+"pdf": null,
+"title": "CE-RCFR: Robust Counterfactual Regression for Consensus-Enabled Treatment Effect Estimation"
 },
 "kdd|2024|certifiedrobustnessonvisualgraphmatchingviasearchingoptimalsmoothingrange": {
 "doi": "10.1145/3637528.3671852",
@@ -7528,6 +7814,11 @@
 "pdf": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671938",
 "title": "CoLiDR: Co ncept L earn i ng using Aggregated D isentangled R epresentations"
 },
+"kdd|2024|comalcontrastiveactivelearningformultilabeltextclassification": {
+"doi": "10.1145/3637528.3671754",
+"pdf": null,
+"title": "CoMAL: Contrastive Active Learning for Multi-Label Text Classification"
+},
 "kdd|2024|cometnftpricepredictionwithwalletprofiling": {
 "doi": "10.1145/3637528.3671621",
 "pdf": null,
@@ -7568,6 +7859,11 @@
 "pdf": null,
 "title": "Conformal Counterfactual Inference under Hidden Confounding"
 },
+"kdd|2024|conformalizedlinkpredictionongraphneuralnetworks": {
+"doi": "10.1145/3637528.3672061",
+"pdf": null,
+"title": "Conformalized Link Prediction on Graph Neural Networks"
+},
 "kdd|2024|consistencyanddiscrepancybasedcontrastivetripartitegraphlearningforrecommendations": {
 "doi": "10.1145/3637528.3672056",
 "pdf": null,
@@ -7582,6 +7878,11 @@
 "doi": "10.1145/3637528.3671924",
 "pdf": null,
 "title": "Continual Collaborative Distillation for Recommender System"
+},
+"kdd|2024|controllablemultibehaviorrecommendationforingameskinswithlargesequentialmodel": {
+"doi": "10.1145/3637528.3671572",
+"pdf": null,
+"title": "Controllable Multi-Behavior Recommendation for In-Game Skins with Large Sequential Model"
 },
 "kdd|2024|controltrajcontrollabletrajectorygenerationwithtopologyconstraineddiffusionmodel": {
 "doi": "10.1145/3637528.3671866",
@@ -7681,6 +7982,11 @@
 "pdf": null,
 "title": "Deep Bag-of-Words Model: An Efficient and Interpretable Relevance Architecture for Chinese E-Commerce"
 },
+"kdd|2024|deepensembleshapecalibrationmultifieldposthoccalibrationinonlineadvertising": {
+"doi": "10.1145/3637528.3671529",
+"pdf": null,
+"title": "Deep Ensemble Shape Calibration: Multi-Field Post-hoc Calibration in Online Advertising"
+},
 "kdd|2024|densesubgraphdiscoverymeetsstrongtriadicclosure": {
 "doi": "10.1145/3637528.3671697",
 "pdf": null,
@@ -7726,10 +8032,20 @@
 "pdf": null,
 "title": "Diffusion Model-based Mobile Traffic Generation with Open Data for Network Planning and Optimization"
 },
+"kdd|2024|dipdnnpreservinginverseconsistencyandapproximationefficiencyforinvertiblelearning": {
+"doi": "10.1145/3637528.3672036",
+"pdf": null,
+"title": "DipDNN: Preserving Inverse Consistency and Approximation Efficiency for Invertible Learning"
+},
 "kdd|2024|discotowardsharmoniousdisentanglementandcollaborationbetweentabularandsemanticspaceforrecommendation": {
 "doi": "10.1145/3637528.3672008",
 "pdf": null,
 "title": "DisCo: Towards Harmonious Disentanglement and Collaboration between Tabular and Semantic Space for Recommendation"
+},
+"kdd|2024|disentangledmultiinterestrepresentationlearningforsequentialrecommendation": {
+"doi": "10.1145/3637528.3671800",
+"pdf": null,
+"title": "Disentangled Multi-interest Representation Learning for Sequential Recommendation"
 },
 "kdd|2024|distributedharmonizationfederatedclusteredbatcheffectadjustmentandgeneralization": {
 "doi": "10.1145/3637528.3671590",
@@ -7781,6 +8097,11 @@
 "pdf": null,
 "title": "DPSW-Sketch: A Differentially Private Sketch Framework for Frequency Estimation over Sliding Windows"
 },
+"kdd|2024|dualassessmentdrivenpruningiterativeoptimizinglayerwisesparsityforlargelanguagemodel": {
+"doi": "10.1145/3637528.3671780",
+"pdf": null,
+"title": "Dual-Assessment Driven Pruning: Iterative Optimizing Layer-wise Sparsity for Large Language Model"
+},
 "kdd|2024|duedynamicuncertaintyawareexplanationsupervisionvia3dimputation": {
 "doi": "10.1145/3637528.3671641",
 "pdf": null,
@@ -7816,6 +8137,16 @@
 "pdf": null,
 "title": "DyPS: Dynamic Parameter Sharing in Multi-Agent Reinforcement Learning for Spatio-Temporal Resource Allocation"
 },
+"kdd|2024|eagertwostreamgenerativerecommenderwithbehaviorsemanticcollaboration": {
+"doi": "10.1145/3637528.3671775",
+"pdf": null,
+"title": "EAGER: Two-Stream Generative Recommender with Behavior-Semantic Collaboration"
+},
+"kdd|2024|ecovalanefficientdatavaluationframeworkformachinelearning": {
+"doi": "10.1145/3637528.3672068",
+"pdf": null,
+"title": "EcoVal: An Efficient Data Valuation Framework for Machine Learning"
+},
 "kdd|2024|eeg2repenhancingselfsupervisedeegrepresentationthroughinformativemaskedinputs": {
 "doi": "10.1145/3637528.3671600",
 "pdf": null,
@@ -7835,6 +8166,11 @@
 "doi": "10.1145/3637528.3671783",
 "pdf": null,
 "title": "Effective Generation of Feasible Solutions for Integer Programming via Guided Diffusion"
+},
+"kdd|2024|efficientandeffectiveanchoreddensestsubgraphsearchaconvexprogrammingbasedapproach": {
+"doi": "10.1145/3637528.3671727",
+"pdf": null,
+"title": "Efficient and Effective Anchored Densest Subgraph Search: A Convex-programming based Approach"
 },
 "kdd|2024|efficientandeffectiveimplicitdynamicgraphneuralnetwork": {
 "doi": "10.1145/3637528.3672026",
@@ -7886,6 +8222,11 @@
 "pdf": null,
 "title": "Enabling Collaborative Test-Time Adaptation in Dynamic Environment via Federated Learning"
 },
+"kdd|2024|enhancingasymmetricwebsearchthroughquestionanswergenerationandranking": {
+"doi": "10.1145/3637528.3671517",
+"pdf": null,
+"title": "Enhancing Asymmetric Web Search through Question-Answer Generation and Ranking"
+},
 "kdd|2024|enhancingcontrastivelearningongraphswithnodesimilarity": {
 "doi": "10.1145/3637528.3671898",
 "pdf": null,
@@ -7925,6 +8266,16 @@
 "doi": "10.1145/3637528.3671571",
 "pdf": null,
 "title": "ERASE: Benchmarking Feature Selection Methods for Deep Recommender Systems"
+},
+"kdd|2024|estimatedjudgereliabilitiesforweightedbradleyterrylucearenotreliable": {
+"doi": "10.1145/3637528.3671907",
+"pdf": null,
+"title": "Estimated Judge Reliabilities for Weighted Bradley-Terry-Luce Are Not Reliable"
+},
+"kdd|2024|evadingcommunitydetectionviacounterfactualneighborhoodsearch": {
+"doi": "10.1145/3637528.3671896",
+"pdf": null,
+"title": "Evading Community Detection via Counterfactual Neighborhood Search"
 },
 "kdd|2024|expanderhierarchiesfornormalizedcutsongraphs": {
 "doi": "10.1145/3637528.3671978",
@@ -7996,10 +8347,20 @@
 "pdf": null,
 "title": "Fast Computation for the Forest Matrix of an Evolving Graph"
 },
+"kdd|2024|fastcomputationofkemenysconstantfordirectedgraphs": {
+"doi": "10.1145/3637528.3671859",
+"pdf": null,
+"title": "Fast Computation of Kemeny's Constant for Directed Graphs"
+},
 "kdd|2024|fastmultidimensionalpartialfouriertransformwithautomatichyperparameterselection": {
 "doi": "10.1145/3637528.3671667",
 "pdf": null,
 "title": "Fast Multidimensional Partial Fourier Transform with Automatic Hyperparameter Selection"
+},
+"kdd|2024|fastqueryofbiharmonicdistanceinnetworks": {
+"doi": "10.1145/3637528.3671856",
+"pdf": null,
+"title": "Fast Query of Biharmonic Distance in Networks"
 },
 "kdd|2024|fastunsuperviseddeepoutliermodelselectionwithhypernetworks": {
 "doi": "10.1145/3637528.3672003",
@@ -8021,6 +8382,11 @@
 "pdf": null,
 "title": "Federated Graph Learning with Structure Proxy Alignment"
 },
+"kdd|2024|federatedscopellmacomprehensivepackageforfinetuninglargelanguagemodelsinfederatedlearning": {
+"doi": "10.1145/3637528.3671573",
+"pdf": null,
+"title": "FederatedScope-LLM: A Comprehensive Package for Fine-tuning Large Language Models in Federated Learning"
+},
 "kdd|2024|fedgtpexploitinginterclientspatialdependencyinfederatedgraphbasedtrafficprediction": {
 "doi": "10.1145/3637528.3671613",
 "pdf": null,
@@ -8036,10 +8402,20 @@
 "pdf": null,
 "title": "FedRoLA: Robust Federated Learning Against Model Poisoning via Layer-based Aggregation"
 },
+"kdd|2024|fedsacdynamicsubmodelallocationforcollaborativefairnessinfederatedlearning": {
+"doi": "10.1145/3637528.3671748",
+"pdf": null,
+"title": "FedSAC: Dynamic Submodel Allocation for Collaborative Fairness in Federated Learning"
+},
 "kdd|2024|fedsecurityabenchmarkforattacksanddefensesinfederatedlearningandfederatedllms": {
 "doi": "10.1145/3637528.3671545",
 "pdf": null,
 "title": "FedSecurity: A Benchmark for Attacks and Defenses in Federated Learning and Federated LLMs"
+},
+"kdd|2024|flaimaimbasedsyntheticdatagenerationinthefederatedsetting": {
+"doi": "10.1145/3637528.3671990",
+"pdf": null,
+"title": "FLAIM: AIM-based Synthetic Data Generation in the Federated Setting"
 },
 "kdd|2024|fleaaddressingdatascarcityandlabelskewinfederatedlearningviaprivacypreservingfeatureaugmentation": {
 "doi": "10.1145/3637528.3671899",
@@ -8071,6 +8447,11 @@
 "pdf": null,
 "title": "Fredformer: Frequency Debiased Transformer for Time Series Forecasting"
 },
+"kdd|2024|frequantareinforcementlearningbasedadaptiveportfoliooptimizationwithmultifrequencydecomposition": {
+"doi": "10.1145/3637528.3671668",
+"pdf": null,
+"title": "FreQuant: A Reinforcement-Learning based Adaptive Portfolio Optimization with Multi-frequency Decomposition"
+},
 "kdd|2024|frnetfrequencybasedrotationnetworkforlongtermtimeseriesforecasting": {
 "doi": "10.1145/3637528.3671713",
 "pdf": null,
@@ -8090,6 +8471,11 @@
 "doi": "10.1145/3637528.3671834",
 "pdf": null,
 "title": "FUGNN: Harmonizing Fairness and Utility in Graph Neural Networks"
+},
+"kdd|2024|fusionsffuseheterogeneousmodalitiesinavectorquantizedframeworkforrobustsolarpowerforecasting": {
+"doi": "10.1145/3637528.3671509",
+"pdf": null,
+"title": "FusionSF: Fuse Heterogeneous Modalities in a Vector Quantized Framework for Robust Solar Power Forecasting"
 },
 "kdd|2024|futureimpactdecompositioninrequestlevelrecommendations": {
 "doi": "10.1145/3637528.3671506",
@@ -8116,10 +8502,20 @@
 "pdf": null,
 "title": "Generative Pretrained Hierarchical Transformer for Time Series Forecasting"
 },
+"kdd|2024|geogenerativeengineoptimization": {
+"doi": "10.1145/3637528.3671900",
+"pdf": null,
+"title": "GEO: Generative Engine Optimization"
+},
 "kdd|2024|geometricviewofsoftdecorrelationinselfsupervisedlearning": {
 "doi": "10.1145/3637528.3671914",
 "pdf": null,
 "title": "Geometric View of Soft Decorrelation in Self-Supervised Learning"
+},
+"kdd|2024|geomixtowardsgeometryawaredataaugmentation": {
+"doi": "10.1145/3637528.3671700",
+"pdf": null,
+"title": "GeoMix: Towards Geometry-Aware Data Augmentation"
 },
 "kdd|2024|ginaranendtoendmultivariatetimeseriesforecastingmodelsuitableforvariablemissing": {
 "doi": "10.1145/3637528.3672055",
@@ -8161,6 +8557,11 @@
 "pdf": null,
 "title": "Graph Bottlenecked Social Recommendation"
 },
+"kdd|2024|graphcondensationforopenworldgraphlearning": {
+"doi": "10.1145/3637528.3671917",
+"pdf": null,
+"title": "Graph Condensation for Open-World Graph Learning"
+},
 "kdd|2024|graphcrosssupervisedlearningviageneralizedknowledge": {
 "doi": "10.1145/3637528.3671830",
 "pdf": null,
@@ -8175,6 +8576,11 @@
 "doi": "10.1145/3637528.3672044",
 "pdf": null,
 "title": "Graph Mamba: Towards Learning on Graphs with State Space Models"
+},
+"kdd|2024|graphstormallinonegraphmachinelearningframeworkforindustryapplications": {
+"doi": "10.1145/3637528.3671603",
+"pdf": null,
+"title": "GraphStorm: All-in-one Graph Machine Learning Framework for Industry Applications"
 },
 "kdd|2024|graphwizaninstructionfollowinglanguagemodelforgraphproblems": {
 "miss": true
@@ -8234,6 +8640,11 @@
 "pdf": null,
 "title": "Hierarchical Neural Constructive Solver for Real-world TSP Scenarios"
 },
+"kdd|2024|hifglahierarchicalframeworkforcrosssilocrossdevicefederatedgraphlearning": {
+"doi": "10.1145/3637528.3671660",
+"pdf": null,
+"title": "HiFGL: A Hierarchical Framework for Cross-silo Cross-device Federated Graph Learning"
+},
 "kdd|2024|highdimensionaldistributedsparseclassificationwithscalablecommunicationefficientglobalupdates": {
 "doi": "10.1145/3637528.3672038",
 "pdf": null,
@@ -8248,6 +8659,11 @@
 "doi": "10.1145/3637528.3671789",
 "pdf": null,
 "title": "How Powerful is Graph Filtering for Recommendation"
+},
+"kdd|2024|howtoavoidjumpingtoconclusionsmeasuringtherobustnessofoutstandingfactsinknowledgegraphs": {
+"doi": "10.1145/3637528.3671763",
+"pdf": null,
+"title": "How to Avoid Jumping to Conclusions: Measuring the Robustness of Outstanding Facts in Knowledge Graphs"
 },
 "kdd|2024|hyperlocaldeformabletransformersfortextspottingonhistoricalmaps": {
 "doi": "10.1145/3637528.3671589",
@@ -8283,6 +8699,16 @@
 "doi": "10.1145/3637528.3671703",
 "pdf": null,
 "title": "Improving Multi-modal Recommender Systems by Denoising and Aligning Multi-modal Content and User Feedback"
+},
+"kdd|2024|improvingrobustnessofhyperbolicneuralnetworksbylipschitzanalysis": {
+"doi": "10.1145/3637528.3671875",
+"pdf": null,
+"title": "Improving Robustness of Hyperbolic Neural Networks by Lipschitz Analysis"
+},
+"kdd|2024|improvingtheconsistencyincrosslingualcrossmodalretrievalwith1tokcontrastivelearning": {
+"doi": "10.1145/3637528.3671787",
+"pdf": null,
+"title": "Improving the Consistency in Cross-Lingual Cross-Modal Retrieval with 1-to-K Contrastive Learning"
 },
 "kdd|2024|imputeformerlowranknessinducedtransformersforgeneralizablespatiotemporalimputation": {
 "doi": "10.1145/3637528.3671751",
@@ -8324,6 +8750,11 @@
 "pdf": null,
 "title": "Interpretable Transformer Hawkes Processes: Unveiling Complex Interactions in Social Networks"
 },
+"kdd|2024|investigatingoutofdistributiongeneralizationofgnnsanarchitectureperspective": {
+"doi": "10.1145/3637528.3671792",
+"pdf": null,
+"title": "Investigating Out-of-Distribution Generalization of GNNs: An Architecture Perspective"
+},
 "kdd|2024|irregulartraffictimeseriesforecastingbasedonasynchronousspatiotemporalgraphconvolutionalnetworks": {
 "doi": "10.1145/3637528.3671665",
 "pdf": null,
@@ -8353,6 +8784,11 @@
 "doi": "10.1145/3637528.3671746",
 "pdf": null,
 "title": "Joint Auction in the Online Advertising Market"
+},
+"kdd|2024|killingtwobirdswithonestonecrossmodalreinforcedpromptingforgraphandlanguagetasks": {
+"doi": "10.1145/3637528.3671742",
+"pdf": null,
+"title": "Killing Two Birds with One Stone: Cross-modal Reinforced Prompting for Graph and Language Tasks"
 },
 "kdd|2024|knowgrowprotectusingmlforassetprotectionbypreventingoverdraftfees": {
 "miss": true
@@ -8392,6 +8828,11 @@
 "pdf": null,
 "title": "Large Language Model-driven Meta-structure Discovery in Heterogeneous Information Network"
 },
+"kdd|2024|largelanguagemodelsmeetcollaborativefilteringanefficientallroundllmbasedrecommendersystem": {
+"doi": "10.1145/3637528.3671931",
+"pdf": null,
+"title": "Large Language Models meet Collaborative Filtering: An Efficient All-round LLM-based Recommender System"
+},
 "kdd|2024|largelanguagemodelwithcurriculumreasoningforvisualconceptrecognition": {
 "doi": "10.1145/3637528.3671653",
 "pdf": null,
@@ -8412,6 +8853,11 @@
 "pdf": null,
 "title": "LARP: Language Audio Relational Pre-training for Cold-Start Playlist Continuation"
 },
+"kdd|2024|lascaalargescalestablecustomersegmentationapproachtocreditriskassessment": {
+"doi": "10.1145/3637528.3671550",
+"pdf": null,
+"title": "LASCA: A Large-Scale Stable Customer Segmentation Approach to Credit Risk Assessment"
+},
 "kdd|2024|latentdiffusionbaseddataaugmentationforcontinuoustimedynamicgraphmodel": {
 "doi": "10.1145/3637528.3671863",
 "pdf": null,
@@ -8426,6 +8872,11 @@
 "doi": "10.1145/3637528.3671970",
 "pdf": null,
 "title": "Learning Attributed Graphlets: Predictive Graph Mining by Graphlets with Trainable Attribute"
+},
+"kdd|2024|learningcausalnetworksfromepisodicdata": {
+"doi": "10.1145/3637528.3671999",
+"pdf": null,
+"title": "Learning Causal Networks from Episodic Data"
 },
 "kdd|2024|learningflexibletimewindowedgrangercausalityintegratingheterogeneousinterventionaltimeseriesdata": {
 "doi": "10.1145/3637528.3672023",
@@ -8522,6 +8973,11 @@
 "pdf": null,
 "title": "Lookahead: An Inference Acceleration Framework for Large Language Model with Lossless Generation Accuracy"
 },
+"kdd|2024|lowrankmultidictionaryselectionatscale": {
+"doi": "10.1145/3637528.3671723",
+"pdf": null,
+"title": "Low Rank Multi-Dictionary Selection at Scale"
+},
 "kdd|2024|lpformeranadaptivegraphtransformerforlinkprediction": {
 "doi": "10.1145/3637528.3672025",
 "pdf": null,
@@ -8552,6 +9008,16 @@
 "pdf": null,
 "title": "MAML-en-LLM: Model Agnostic Meta-Training of LLMs for Improved In-Context Learning"
 },
+"kdd|2024|marlptimeseriesforecastingcontrolforagriculturalmanagedaquiferrecharge": {
+"doi": "10.1145/3637528.3671533",
+"pdf": null,
+"title": "MARLP: Time-series Forecasting Control for Agricultural Managed Aquifer Recharge"
+},
+"kdd|2024|marryingdialoguesystemswithdatavisualizationinteractivedatavisualizationgenerationfromnaturallanguageconversations": {
+"doi": "10.1145/3637528.3671935",
+"pdf": null,
+"title": "Marrying Dialogue Systems with Data Visualization: Interactive Data Visualization Generation from Natural Language Conversations"
+},
 "kdd|2024|maskedlogonetfastandaccurate3dimageanalysisformedicaldomain": {
 "doi": "10.1145/3637528.3672069",
 "pdf": null,
@@ -8576,6 +9042,16 @@
 "doi": "10.1145/3637528.3671592",
 "pdf": null,
 "title": "Measuring an LLM's Proficiency at using APIs: A Query Generation Strategy"
+},
+"kdd|2024|memmapanadaptiveandlatentmemorystructurefordynamicgraphlearning": {
+"doi": "10.1145/3637528.3672060",
+"pdf": null,
+"title": "MemMap: An Adaptive and Latent Memory Structure for Dynamic Graph Learning"
+},
+"kdd|2024|metaclusteringofneuralbandits": {
+"doi": "10.1145/3637528.3671691",
+"pdf": null,
+"title": "Meta Clustering of Neural Bandits"
 },
 "kdd|2024|metricdecompositioninabtests": {
 "doi": "10.1145/3637528.3671556",
@@ -8632,6 +9108,11 @@
 "pdf": null,
 "title": "Money Never Sleeps: Maximizing Liquidity Mining Yields in Decentralized Finance"
 },
+"kdd|2024|motifconsistentcounterfactualswithadversarialrefinementforgraphlevelanomalydetection": {
+"doi": "10.1145/3637528.3672050",
+"pdf": null,
+"title": "Motif-Consistent Counterfactuals with Adversarial Refinement for Graph-level Anomaly Detection"
+},
 "kdd|2024|mspipeefficienttemporalgnntrainingviastalenessawarepipeline": {
 "doi": "10.1145/3637528.3671844",
 "pdf": null,
@@ -8666,6 +9147,11 @@
 "doi": "10.1145/3637528.3671549",
 "pdf": null,
 "title": "Multi-task Conditional Attention Network for Conversion Prediction in Logistics Advertising"
+},
+"kdd|2024|multitasklearningforroutingproblemwithcrossproblemzeroshotgeneralization": {
+"doi": "10.1145/3637528.3672040",
+"pdf": null,
+"title": "Multi-Task Learning for Routing Problem with Cross-Problem Zero-Shot Generalization"
 },
 "kdd|2024|multitaskneurallinearbanditforexplorationinrecommendersystems": {
 "doi": "10.1145/3637528.3671649",
@@ -8717,6 +9203,11 @@
 "pdf": null,
 "title": "Neural Retrievers are Biased Towards LLM-Generated Content"
 },
+"kdd|2024|neurocutaneuralapproachforrobustgraphpartitioning": {
+"doi": "10.1145/3637528.3671815",
+"pdf": null,
+"title": "NeuroCut: A Neural Approach for Robust Graph Partitioning"
+},
 "kdd|2024|noisylabelremovalforpartialmultilabellearning": {
 "doi": "10.1145/3637528.3671677",
 "pdf": null,
@@ -8726,6 +9217,11 @@
 "doi": "10.1145/3637528.3671645",
 "pdf": null,
 "title": "Non-autoregressive Generative Models for Reranking Recommendation"
+},
+"kdd|2024|nudgerankdigitalalgorithmicnudgingforpersonalizedhealth": {
+"doi": "10.1145/3637528.3671562",
+"pdf": null,
+"title": "NudgeRank: Digital Algorithmic Nudging for Personalized Health"
 },
 "kdd|2024|oagbenchahumancuratedbenchmarkforacademicgraphmining": {
 "doi": "10.1145/3637528.3672354",
@@ -8737,6 +9233,11 @@
 "pdf": null,
 "title": "Offline Imitation Learning with Model-based Reverse Augmentation"
 },
+"kdd|2024|offlinereinforcementlearningforoptimizingproductionbiddingpolicies": {
+"doi": "10.1145/3637528.3671555",
+"pdf": null,
+"title": "Offline Reinforcement Learning for Optimizing Production Bidding Policies"
+},
 "kdd|2024|onearlydetectionofhallucinationsinfactualquestionanswering": {
 "doi": "10.1145/3637528.3671796",
 "pdf": null,
@@ -8746,6 +9247,11 @@
 "doi": "10.1145/3637528.3672029",
 "pdf": null,
 "title": "One Fits All: Learning Fair Graph Neural Networks for Various Sensitive Attributes"
+},
+"kdd|2024|onfindingbiobjectiveparetooptimalfraudpreventionrulesetsforfintechapplications": {
+"doi": "10.1145/3637528.3671521",
+"pdf": null,
+"title": "On Finding Bi-objective Pareto-optimal Fraud Prevention Rule Sets for Fintech Applications"
 },
 "kdd|2024|onlinedriftdetectionwithmaximumconceptdiscrepancy": {
 "doi": "10.1145/3637528.3672016",
@@ -8797,6 +9303,11 @@
 "pdf": null,
 "title": "Optimizing Novelty of Top-k Recommendations using Large Language Models and Reinforcement Learning"
 },
+"kdd|2024|optimizingooddetectioninmoleculargraphsanovelapproachwithdiffusionmodels": {
+"doi": "10.1145/3637528.3671785",
+"pdf": null,
+"title": "Optimizing OOD Detection in Molecular Graphs: A Novel Approach with Diffusion Models"
+},
 "kdd|2024|optimizingsmartphoneappusagepredictionaclickthroughraterankingapproach": {
 "doi": "10.1145/3637528.3671567",
 "pdf": null,
@@ -8806,6 +9317,11 @@
 "doi": "10.1145/3637528.3671988",
 "pdf": null,
 "title": "ORCDF: An Oversmoothing-Resistant Cognitive Diagnosis Framework for Student Learning in Online Education Systems"
+},
+"kdd|2024|orthogonalitymattersinvarianttimeseriesrepresentationforoutofdistributionclassification": {
+"doi": "10.1145/3637528.3671768",
+"pdf": null,
+"title": "Orthogonality Matters: Invariant Time Series Representation for Out-of-distribution Classification"
 },
 "kdd|2024|pailperformancebasedadversarialimitationlearningengineforcarbonneutraloptimization": {
 "doi": "10.1145/3637528.3671611",
@@ -8907,6 +9423,11 @@
 "pdf": null,
 "title": "Predicting Long-term Dynamics of Complex Networks via Identifying Skeleton in Hyperbolic Space"
 },
+"kdd|2024|pretrainandrefinetowardshigherefficiencyinkagnosticcommunitydetectionwithoutqualitydegradation": {
+"doi": "10.1145/3637528.3671686",
+"pdf": null,
+"title": "Pre-train and Refine: Towards Higher Efficiency in K-Agnostic Community Detection without Quality Degradation"
+},
 "kdd|2024|pretrainedkpianomalydetectionmodelbasedondisentangledtransformer": {
 "miss": true
 },
@@ -8914,6 +9435,11 @@
 "doi": "10.1145/3637528.3671952",
 "pdf": null,
 "title": "Pre-Training and Prompting for Few-Shot Node Classification on Text-Attributed Graphs"
+},
+"kdd|2024|pretrainingidentificationofgraphwinningticketsinadaptivespatialtemporalgraphneuralnetworks": {
+"doi": "10.1145/3637528.3671912",
+"pdf": null,
+"title": "Pre-Training Identification of Graph Winning Tickets in Adaptive Spatial-Temporal Graph Neural Networks"
 },
 "kdd|2024|pretrainingwithtransferableattentionforaddressingmarketshiftsincrossmarketsequentialrecommendation": {
 "doi": "10.1145/3637528.3671698",
@@ -8955,6 +9481,11 @@
 "pdf": null,
 "title": "Promoting Fairness and Priority in Selecting k -Winners Using IRV"
 },
+"kdd|2024|promptperturbationinretrievalaugmentedgenerationbasedlargelanguagemodels": {
+"doi": "10.1145/3637528.3671932",
+"pdf": null,
+"title": "Prompt Perturbation in Retrieval-Augmented Generation based Large Language Models"
+},
 "kdd|2024|propagationstructureawaregraphtransformerforrobustandinterpretablefakenewsdetection": {
 "doi": "10.1145/3637528.3672024",
 "pdf": null,
@@ -8969,6 +9500,11 @@
 "doi": "10.1145/3637528.3671718",
 "pdf": null,
 "title": "Provable Adaptivity of Adam under Non-uniform Smoothness"
+},
+"kdd|2024|psmcprovableandscalablealgorithmsformotifconductancebasedgraphclustering": {
+"doi": "10.1145/3637528.3671666",
+"pdf": null,
+"title": "PSMC: Provable and Scalable Algorithms for Motif Conductance Based Graph Clustering"
 },
 "kdd|2024|qgrlquaterniongraphrepresentationlearningforheterogeneousfeaturedataclustering": {
 "doi": "10.1145/3637528.3671839",
@@ -9025,6 +9561,11 @@
 "pdf": null,
 "title": "ReCTSi: Resource-efficient Correlated Time Series Imputation via Decoupled Pattern Learning and Completeness-aware Attentions"
 },
+"kdd|2024|refoundcraftingafoundationmodelforurbanregionunderstandinguponlanguageandvisualfoundations": {
+"doi": "10.1145/3637528.3671992",
+"pdf": null,
+"title": "ReFound: Crafting a Foundation Model for Urban Region Understanding upon Language and Visual Foundations"
+},
 "kdd|2024|reimagininggraphclassificationfromaprototypeviewwithoptimaltransportalgorithmandtheorem": {
 "doi": "10.1145/3637528.3671696",
 "pdf": null,
@@ -9055,6 +9596,11 @@
 "pdf": null,
 "title": "Repeat-Aware Neighbor Sampling for Dynamic Graph Learning"
 },
+"kdd|2024|representationlearningofgeometrictrees": {
+"doi": "10.1145/3637528.3671688",
+"pdf": null,
+"title": "Representation Learning of Geometric Trees"
+},
 "kdd|2024|representationlearningoftemporalgraphswithstructuralroles": {
 "doi": "10.1145/3637528.3671854",
 "pdf": null,
@@ -9074,6 +9620,11 @@
 "doi": "10.1145/3637528.3671888",
 "pdf": null,
 "title": "Resilient k-Clustering"
+},
+"kdd|2024|resurrectinglabelpropagationforgraphswithheterophilyandlabelnoise": {
+"doi": "10.1145/3637528.3671774",
+"pdf": null,
+"title": "Resurrecting Label Propagation for Graphs with Heterophily and Label Noise"
 },
 "kdd|2024|rethinkingfairgraphneuralnetworksfromrebalancing": {
 "doi": "10.1145/3637528.3671826",
@@ -9120,6 +9671,11 @@
 "pdf": null,
 "title": "RHiOTS: A Framework for Evaluating Hierarchical Time Series Forecasting Algorithms"
 },
+"kdd|2024|riglaunifiedreciprocalapproachfortracingtheindependentandgrouplearningprocesses": {
+"doi": "10.1145/3637528.3671711",
+"pdf": null,
+"title": "RIGL: A Unified Reciprocal Approach for Tracing the Independent and Group Learning Processes"
+},
 "kdd|2024|rjuameddqaamultimodalbenchmarkformedicaldocumentquestionansweringandclinicalreasoning": {
 "doi": "10.1145/3637528.3671644",
 "pdf": null,
@@ -9160,6 +9716,11 @@
 "pdf": null,
 "title": "RPMixer: Shaking Up Time Series Forecasting with Random Projections for Large Spatial-Temporal Data"
 },
+"kdd|2024|scalablealgorithmforfindingbalancedsubgraphswithtoleranceinsignednetworks": {
+"doi": "10.1145/3637528.3671674",
+"pdf": null,
+"title": "Scalable Algorithm for Finding Balanced Subgraphs with Tolerance in Signed Networks"
+},
 "kdd|2024|scalabledifferentiablecausaldiscoveryinthepresenceoflatentconfounderswithskeletonposterior": {
 "doi": "10.1145/3637528.3672031",
 "pdf": null,
@@ -9190,6 +9751,11 @@
 "pdf": null,
 "title": "SEBot: Structural Entropy Guided Multi-View Contrastive learning for Social Bot Detection"
 },
+"kdd|2024|sefraudgraphbasedselfexplainablefrauddetectionviainterpretativemasklearning": {
+"doi": "10.1145/3637528.3671534",
+"pdf": null,
+"title": "SEFraud: Graph-based Self-Explainable Fraud Detection via Interpretative Mask Learning"
+},
 "kdd|2024|selfconsistentdeepgeometriclearningforheterogeneousmultisourcespatialpointdataprediction": {
 "doi": "10.1145/3637528.3671737",
 "pdf": null,
@@ -9209,6 +9775,11 @@
 "doi": "10.1145/3637528.3671958",
 "pdf": null,
 "title": "Self-Supervised Denoising through Independent Cascade Graph Augmentation for Robust Social Recommendation"
+},
+"kdd|2024|selfsupervisedlearningforgraphdatasetcondensation": {
+"doi": "10.1145/3637528.3671682",
+"pdf": null,
+"title": "Self-Supervised Learning for Graph Dataset Condensation"
 },
 "kdd|2024|selfsupervisedlearningoftimeseriesrepresentationviadiffusionprocessandimputationinterpolationforecastingmask": {
 "doi": "10.1145/3637528.3671673",
@@ -9244,6 +9815,11 @@
 "doi": "10.1145/3637528.3671747",
 "pdf": null,
 "title": "Shopping Trajectory Representation Learning with Pre-training for E-commerce Customer Understanding and Recommendation"
+},
+"kdd|2024|sigeosuboneshotnasviageometryoflosslandscape": {
+"doi": "10.1145/3637528.3671712",
+"pdf": null,
+"title": "SiGeo: Sub-One-Shot NAS via Geometry of Loss Landscape"
 },
 "kdd|2024|simdiffsimpledenoisingprobabilisticlatentdiffusionmodelfordataaugmentationonmultimodalknowledgegraph": {
 "doi": "10.1145/3637528.3671769",
@@ -9303,6 +9879,11 @@
 "pdf": null,
 "title": "Subspace Selection based Prompt Tuning with Nonconvex Nonsmooth Black-Box Optimization"
 },
+"kdd|2024|synthesizingmultimodalelectronichealthrecordsviapredictivediffusionmodels": {
+"doi": "10.1145/3637528.3671836",
+"pdf": null,
+"title": "Synthesizing Multimodal Electronic Health Records via Predictive Diffusion Models"
+},
 "kdd|2024|taccotaskguidedcoclusteringofclinicalconceptsandpatientvisitsfordiseasesubtypingbasedonehrdata": {
 "doi": "10.1145/3637528.3671594",
 "pdf": null,
@@ -9333,6 +9914,11 @@
 "pdf": null,
 "title": "Television Discourse Decoded: Comprehensive Multimodal Analytics at Scale"
 },
+"kdd|2024|temporalprototypeawarelearningforactivevoltagecontrolonpowerdistributionnetworks": {
+"doi": "10.1145/3637528.3671790",
+"pdf": null,
+"title": "Temporal Prototype-Aware Learning for Active Voltage Control on Power Distribution Networks"
+},
 "kdd|2024|temporalupliftmodelingforonlinemarketing": {
 "doi": "10.1145/3637528.3671560",
 "pdf": null,
@@ -9356,6 +9942,11 @@
 "pdf": null,
 "title": "The Snowflake Hypothesis: Training and Powering GNN with One Node One Receptive Field"
 },
+"kdd|2024|timeawareattentionbasedtransformertaatforcloudcomputingsystemfailureprediction": {
+"doi": "10.1145/3637528.3671547",
+"pdf": null,
+"title": "Time-Aware Attention-Based Transformer (TAAT) for Cloud Computing System Failure Prediction"
+},
 "kdd|2024|tntllmtextminingatscalewithlargelanguagemodels": {
 "doi": "10.1145/3637528.3671647",
 "pdf": null,
@@ -9366,10 +9957,20 @@
 "pdf": null,
 "title": "Top-Down Bayesian Posterior Sampling for Sum-Product Networks"
 },
+"kdd|2024|topologyawareembeddingmemoryforcontinuallearningonexpandingnetworks": {
+"doi": "10.1145/3637528.3671732",
+"pdf": null,
+"title": "Topology-aware Embedding Memory for Continual Learning on Expanding Networks"
+},
 "kdd|2024|topologydrivenmultiviewclusteringviatensorialrefinedsigmoidrankminimization": {
 "doi": "10.1145/3637528.3672070",
 "pdf": null,
 "title": "Topology-Driven Multi-View Clustering via Tensorial Refined Sigmoid Rank Minimization"
+},
+"kdd|2024|topologymonitorablecontrastivelearningondynamicgraphs": {
+"doi": "10.1145/3637528.3671777",
+"pdf": null,
+"title": "Topology-monitorable Contrastive Learning on Dynamic Graphs"
 },
 "kdd|2024|towardsadaptiveneighborhoodforadvancingtemporalinteractiongraphmodeling": {
 "doi": "10.1145/3637528.3671877",
@@ -9410,6 +10011,11 @@
 "doi": "10.1145/3637528.3671558",
 "pdf": null,
 "title": "TrajRecovery: An Efficient Vehicle Trajectory Recovery Framework based on Urban-Scale Traffic Camera Records"
+},
+"kdd|2024|transportationmarketplacerateforecastusingsignaturetransform": {
+"doi": "10.1145/3637528.3671637",
+"pdf": null,
+"title": "Transportation Marketplace Rate Forecast Using Signature Transform"
 },
 "kdd|2024|trinitysyncretizingmultilongtaillongterminterestsallinone": {
 "doi": "10.1145/3637528.3671651",
@@ -9466,6 +10072,11 @@
 "pdf": null,
 "title": "UniST: A Prompt-Empowered Universal Model for Urban Spatio-Temporal Prediction"
 },
+"kdd|2024|unravelingblockmaximaforecastingmodelswithcounterfactualexplanation": {
+"doi": "10.1145/3637528.3671923",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671923",
+"title": "Unraveling Block Maxima Forecasting Models with Counterfactual Explanation"
+},
 "kdd|2024|unsupervisedalignmentofhypergraphswithdifferentscales": {
 "doi": "10.1145/3637528.3671955",
 "pdf": null,
@@ -9506,6 +10117,11 @@
 "pdf": null,
 "title": "Uplift Modelling via Gradient Boosting"
 },
+"kdd|2024|urbanfocusedmultitaskofflinereinforcementlearningwithcontrastivedatasharing": {
+"doi": "10.1145/3637528.3671823",
+"pdf": null,
+"title": "Urban-Focused Multi-Task Offline Reinforcement Learning with Contrastive Data Sharing"
+},
 "kdd|2024|urbangptspatiotemporallargelanguagemodels": {
 "doi": "10.1145/3637528.3671578",
 "pdf": null,
@@ -9520,6 +10136,11 @@
 "doi": "10.1145/3637528.3672021",
 "pdf": null,
 "title": "User Welfare Optimization in Recommender Systems with Competing Content Creators"
+},
+"kdd|2024|usingselfsupervisedlearningcanimprovemodelfairness": {
+"doi": "10.1145/3637528.3671991",
+"pdf": null,
+"title": "Using Self-supervised Learning Can Improve Model Fairness"
 },
 "kdd|2024|valuinganengagementsurfaceusingalargescaledynamiccausalmodel": {
 "doi": "10.1145/3637528.3671604",
