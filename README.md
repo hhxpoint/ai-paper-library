@@ -15,7 +15,7 @@
 严格口径（不编造标签）：
 
 1. **只收正式录用论文**。PaperCopilot（`ai-paper-lists` 社区列表）来源严格按 status/track 白名单过滤，拒绝 `Reject` / `Desk Reject` / `Withdraw` / `Workshop` / `Findings`（混在 ICLR track 字段里时）。ICLR 2017–2018 官方虚拟日程或列表里标 `Workshop` 的投稿一律剔除。
-2. **主轨道与特殊轨道区分**。缺省 `tr` 字段表示主轨道；Findings、Industry Track、Demo Track、IJCAI 专题轨道（AI and Social Good、AI4Tech、Survey Track 等）、KDD Applied Data Science / Datasets & Benchmarks、SIGGRAPH Technical Paper 等如实写入 `tr`，前端提供「仅主轨道」开关。ACL 系列排除 SRW、Tutorials、Front Matter；IJCAI 排除 Sister Conferences Best Papers（转载获奖论文，不属于本届新录用）、Journal Track、Doctoral Consortium、Workshop、Tutorial。
+2. **主轨道与特殊轨道区分**。缺省 `tr` 字段表示主轨道；Findings、Industry Track、Demo Track、IJCAI 专题轨道（AI and Social Good、AI4Tech、Survey Track 等）、KDD Applied Data Science / Datasets & Benchmarks / AI for Sciences / Blue Sky Ideas 等如实写入 `tr`（SIGGRAPH Technical Paper / TOG Paper 属于正会主轨道，写入 `pr` 而 `tr` 缺省），前端提供「仅主轨道」开关。ACL 系列排除 SRW、Tutorials、Front Matter；IJCAI 排除 Sister Conferences Best Papers（转载获奖论文，不属于本届新录用）、Journal Track、Doctoral Consortium、Workshop、Tutorial。
 3. **奖项只精确挂靠已有基线，绝不凭奖项凭空建条目**。来源包括：
    - ACL Anthology XML 原生 `<award>` 标签；
    - 官方 `/{prefix}/{year}/awards_detail` 页与 ICLR 官方博客 WP API（Outstanding Paper / Honorable Mention）；
@@ -63,7 +63,7 @@ data/exports/<v>.csv          每会全量 CSV
 
 流程：`pytest` 离线测试 → `PAPER_PROXY="" python -u -m scripts.build --jobs 6` → `git add data cache`（绝不用 `git add -A`）→ `[skip ci]` 提交推送（含 rebase + 有限重试）。退出码 `0`（全部通过）和 `2`（部分分片触发守卫保留旧缓存）都会提交已成功的分片与更新后的 `failedShards`；仅非 `0/2` 的致命错误阻止提交。
 
-**防崩塌守卫**：任何 `venue-year` 抓取结果若为空、低于 `minYearCount`、非当年分片数量跌到上一版 72% 以下，或可用链接比例低于 85%，拒绝覆盖旧分片；沿用旧缓存并在 `manifest.json` 标记 `status: "stale_cache"`、写入 `failedShards`，进程以退出码 `2` 结束（Action 标红报警，且不提交损坏数据）。全量运行时若某会总量低于 `minTotal` 同样返回退出码 `2`。
+**防崩塌守卫**：任何 `venue-year` 抓取结果若为空、低于 `minYearCount`、非当年分片数量跌到上一版 72% 以下，或可用链接比例低于 85%，拒绝覆盖旧分片；沿用旧缓存并在 `manifest.json` 标记 `status: "stale_cache"`、写入 `failedShards`，进程以退出码 `2` 结束（Action 仍提交未受损的新分片并保留失败年份旧缓存，不提交损坏数据）。全量运行时若某会总量低于 `minTotal` 同样返回退出码 `2`。
 
 主站通过固定 commit SHA 定时同步快照，保证页面引用的数据永远自洽。
 
@@ -97,5 +97,5 @@ python -u -m scripts.build --venues iclr,acl --years 2025 --skip-doi-fill
 6. **正则源码编辑转义**：在 Bash heredoc 非 raw Python 字符串里写 `\b` 会变成控制字符 `\x08` 写进源码且静默失配。正则修改一律用编辑器或 `r'...'` 原始字符串脚本文件。
 7. **Crossref 429 假阴性缓存污染（重大教训）**：并发 10 路 `query.bibliographic` 会把共享代理出口 IP 打进 429（空响应体 JSON 解析报错）。若 `except Exception` 后返回 `None` 并写 `self.data[k] = {}`，瞬时失败会被永久当成「查无此文」缓存。修复：`_lookup_one` 返回 `(key, value, completed)`，`completed=False` 绝不写入缓存；未命中显式写 `{"miss": true}`，旧 `{}` 条目自动重查；ACM 系强制加 `filter=prefix:10.1145` 并降为 4 并发 `prefer="direct"`。本机共享代理补 DOI 不可靠，批量补 DOI 放到 GitHub Actions 干净直连 IP 执行；本地 `--skip-doi-fill` 仅做本地正命中缓存回填（`max_new_per_run=0`）零网络请求。
 8. **DBLP 网页抓取不可用**：DBLP 对自动化请求返回 HTTP 202 Anubis 人机验证 HTML，不能当 JSON/CSV 数据源直连，补 DOI 走 Crossref API 官方接口。
-9. **SIGGRAPH PaperCopilot 行缺 `site` 只有 `url_paper`**：导致 `url` 全空被 `has_link >= 0.95` 守卫整批拒收。`pc_record_from_row` 用 `site or openreview or url_paper` 兜底真实会议日程链接，先保证有真实主页可追溯，DOI/PDF 由后续 Crossref 缓存补齐。
+9. **SIGGRAPH PaperCopilot 行缺 `site` 只有 `url_paper`（另注：`status=Poster` 行为跨海报场次重复条目，只收 `Technical Paper` / `TOG Paper`；KDD 2026 从官网 `/papers/` 内嵌 `cycle*Papers` 双轮数组解析，共 1408 篇全带 DOI）**：导致 `url` 全空被 `has_link >= 0.95` 守卫整批拒收。`pc_record_from_row` 用 `site or openreview or url_paper` 兜底真实会议日程链接，先保证有真实主页可追溯，DOI/PDF 由后续 Crossref 缓存补齐。
 10. **PMLR PDF 真实托管域名**：ICML PMLR 论文 PDF 托管在 `raw.githubusercontent.com/mlresearch/vXXX/main/assets/...pdf` 而非 `proceedings.mlr.press` 子路径，推导时必须替换正确主机。
