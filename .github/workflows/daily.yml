@@ -39,6 +39,14 @@ jobs:
       - name: Offline unit tests
         run: python -m pytest tests/ -q
 
+      - name: Restore HTTP cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/http
+          key: http-cache-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            http-cache-${{ runner.os }}-
+
       - name: Build library shards
         id: build
         env:
@@ -57,6 +65,13 @@ jobs:
             exit "$code"
           fi
           exit 0
+
+      - name: Save HTTP cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/http
+          key: http-cache-${{ runner.os }}-${{ github.run_id }}
 
       - name: Commit and push updated data
         if: success()
