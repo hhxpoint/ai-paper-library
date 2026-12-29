@@ -1,0 +1,77 @@
+name: daily-bibliotheca
+
+on:
+  schedule:
+    - cron: '37 2 * * *'
+  workflow_dispatch:
+    inputs:
+      venues:
+        description: 'Comma-separated venue ids (empty = all 15 venues)'
+        required: false
+        default: ''
+      skip_doi:
+        description: 'Skip Crossref DOI fill'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-bibliotheca
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Offline unit tests
+        run: python -m pytest tests/ -q
+
+      - name: Build library shards
+        id: build
+        env:
+          PAPER_PROXY: ""
+          PYTHONIOENCODING: utf-8
+        run: |
+          ARGS="--jobs 6"
+          if [ -n "${{ inputs.venues }}" ]; then ARGS="$ARGS --venues ${{ inputs.venues }}"; fi
+          if [ "${{ inputs.skip_doi }}" = "true" ]; then ARGS="$ARGS --skip-doi-fill"; fi
+          set +e
+          python -u -m scripts.build $ARGS
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 0 = all shards fresh ok; 2 = partial failure with previous shards preserved (still publishable)
+          if [ "$code" != "0" ] && [ "$code" != "2" ]; then
+            exit "$code"
+          fi
+          exit 0
+
+      - name: Commit and push updated data
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data cache
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git commit -m "data: daily bibliotheca refresh $(date -u +%Y-%m-%d) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && break
+            sleep 5
+          done
+          git fetch origin main
+          [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]

@@ -1,0 +1,2602 @@
+{
+"acmmm|2024|256metaverserecordingdataset": {},
+"acmmm|2024|3dgresgeneralized3dreferringexpressionsegmentation": {},
+"acmmm|2024|3dhumanposeestimationfrommultipledynamicviewsviasingleviewpretrainingwithprocrustesalignment": {},
+"acmmm|2024|3dreconstructionandnovelviewsynthesisofindoorenvironmentsbasedonadualneuralradiancefield": {},
+"acmmm|2024|3dscenedeocclusioninneuralradiancefieldsaframeworkforobstacleremovalandrealisticinpainting": {},
+"acmmm|2024|4dgaussiansplattingwithscaleawareresidualfieldandadaptiveoptimizationforrealtimerenderingoftemporallycomplexdynamicscenes": {},
+"acmmm|2024|accurateandlightweightlearningforspecificdomainimagetextretrieval": {},
+"acmmm|2024|achievingresolutionagnosticdnnbasedimagewatermarkinganovelperspectiveofimplicitneuralrepresentation": {},
+"acmmm|2024|ada2ienhancingmodalitybalanceformultimodalconversationalemotionrecognition": {
+"doi": "10.1145/3664647.3681648",
+"pdf": null,
+"title": "Ada2I: Enhancing Modality Balance for Multimodal Conversational Emotion Recognition"
+},
+"acmmm|2024|adacoderadaptivepromptcompressionforprogrammaticvisualquestionanswering": {},
+"acmmm|2024|adaidactivedomainadaptionforintrusiondetection": {},
+"acmmm|2024|adapmtladaptivepruningframeworkformultitasklearningmodel": {
+"doi": "10.1145/3664647.3681426",
+"pdf": null,
+"title": "AdapMTL: Adaptive Pruning Framework for Multitask Learning Model"
+},
+"acmmm|2024|adaptiveinstancewisemultiviewclustering": {},
+"acmmm|2024|adaptivelybuildingavideolanguagemodelforvideocaptioningandretrievalwithoutmassivevideopretraining": {},
+"acmmm|2024|adaptivemultimodalitypromptlearning": {},
+"acmmm|2024|adaptivepruningofchannelspatialdependabilityinconvolutionalneuralnetworks": {},
+"acmmm|2024|adaptivequeryselectionforcamouflagedinstancesegmentation": {
+"doi": "10.1145/3664647.3680749",
+"pdf": null,
+"title": "Adaptive Query Selection for Camouflaged Instance Segmentation"
+},
+"acmmm|2024|addganadaptivedomaingeneralizationframeworkforcrossplanemrisegmentation": {
+"doi": "10.1145/3664647.3680632",
+"pdf": null,
+"title": "ADDG: An Adaptive Domain Generalization Framework for Cross-Plane MRI Segmentation"
+},
+"acmmm|2024|adescriptivebasketballhighlightdatasetforautomaticcommentarygeneration": {
+"doi": "10.1145/3664647.3681178",
+"pdf": null,
+"title": "A Descriptive Basketball Highlight Dataset for Automatic Commentary Generation"
+},
+"acmmm|2024|advancing3dobjectgroundingbeyondasingle3dscene": {},
+"acmmm|2024|advancingmultigrainedalignmentforcontrastivelanguageaudiopretraining": {},
+"acmmm|2024|advancingmultimodallargelanguagemodelswithquantizationawarescalelearningforefficientadaptation": {},
+"acmmm|2024|advancingquantizationstepsestimationatwostreamnetworkapproachforenhancingrobustness": {},
+"acmmm|2024|advancingsemanticedgedetectionthroughcrossmodalknowledgelearning": {},
+"acmmm|2024|adversarialexamplequalityassessmentalargescaledatasetandstrongbaseline": {
+"doi": "10.1145/3664647.3681101",
+"pdf": null,
+"title": "Adversarial Example Quality Assessment: A Large-scale Dataset and Strong Baseline"
+},
+"acmmm|2024|adversarialexpertsmodelforblackboxdomainadaptation": {
+"doi": "10.1145/3664647.3681123",
+"pdf": null,
+"title": "Adversarial Experts Model for Black-box Domain Adaptation"
+},
+"acmmm|2024|advqdetdetectingquerybasedadversarialattackswithadversarialcontrastiveprompttuning": {},
+"acmmm|2024|aesexperttowardsmultimodalityfoundationmodelforimageaestheticsperception": {},
+"acmmm|2024|aesstyleraestheticguideduniversalstyletransfer": {},
+"acmmm|2024|affinity3dpropagatinginstancelevelsemanticaffinityforzeroshotpointcloudsemanticsegmentation": {},
+"acmmm|2024|ageneralframeworktoboost3dgsinitializationfortextto3dgenerationbylexicalrichness": {
+"doi": "10.1145/3664647.3680740",
+"pdf": null,
+"title": "A General Framework to Boost 3D GS Initialization for Text-to-3D Generation by Lexical Richness"
+},
+"acmmm|2024|aigcsconfuseaitooinvestigatingandexplainingsyntheticimageinducedhallucinationsinlargevisionlanguagemodels": {},
+"acmmm|2024|align2conceptlanguageguidedinterpretableimagerecognitionbyvisualprototypeandtextualconceptalignment": {},
+"acmmm|2024|aligniqaaligningimagequalityassessmentmodelswithdiversehumanpreferencesviacustomizableguidance": {
+"doi": "10.1145/3664647.3681511",
+"pdf": null,
+"title": "Align-IQA: Aligning Image Quality Assessment Models with Diverse Human Preferences via Customizable Guidance"
+},
+"acmmm|2024|allriversrunintotheseaunifiedmodalitybraininspiredemotionalcentralmechanism": {},
+"acmmm|2024|amgembeddingaselfsupervisedembeddingapproachforaudioidentification": {},
+"acmmm|2024|anactivemaskedattentionframeworkformanytomanycrossdomainrecommendations": {
+"doi": "10.1145/3664647.3681435",
+"pdf": null,
+"title": "An Active Masked Attention Framework for Many-to-Many Cross-Domain Recommendations"
+},
+"acmmm|2024|anatomicalpriorguidedspatialcontrastivelearningforfewshotmedicalimagesegmentation": {},
+"acmmm|2024|anentailmenttreegenerationapproachformultimodalmultihopquestionansweringwithmixtureofexpertsanditerativefeedbackmechanism": {
+"doi": "10.1145/3664647.3681479",
+"pdf": null,
+"title": "An Entailment Tree Generation Approach for Multimodal Multi-Hop Question Answering with Mixture-of-Experts and Iterative Feedback Mechanism"
+},
+"acmmm|2024|anindepthstudyofbandwidthallocationacrossmediasourcesinvideoconferencing": {
+"doi": "10.1145/3664647.3681007",
+"pdf": null,
+"title": "An In-depth Study of Bandwidth Allocation across Media Sources in Video Conferencing"
+},
+"acmmm|2024|aninversepartialoptimaltransportframeworkformusicguidedtrailergeneration": {
+"doi": "10.1145/3664647.3680751",
+"pdf": null,
+"title": "An Inverse Partial Optimal Transport Framework for Music-guided Trailer Generation"
+},
+"acmmm|2024|anitalkeranimatevividanddiversetalkingfacesthroughidentitydecoupledfacialmotionencoding": {},
+"acmmm|2024|anlightweightanchorbasedincrementalframeworktomultiviewclustering": {},
+"acmmm|2024|anovelconfidenceguidedtrainingmethodforconditionalganswithauxiliaryclassifier": {},
+"acmmm|2024|aplugandplaymethodforrarehumanobjectinteractionsdetectionbybridgingdomaingap": {},
+"acmmm|2024|aprogressiveskipreasoningfusionmethodformultimodalclassification": {
+"doi": "10.1145/3664647.3681437",
+"pdf": null,
+"title": "A Progressive Skip Reasoning Fusion Method for Multi-Modal Classification"
+},
+"acmmm|2024|araliveautomaticrewardadaptionforlearningbasedlivevideostreaming": {},
+"acmmm|2024|arehandcraftedfiltershelpfulforattributingaigeneratedimages": {},
+"acmmm|2024|asampledrivenselectionframeworktowardsgraphcontrastivenetworkswithreinforcementlearning": {
+"doi": "10.1145/3664647.3680644",
+"pdf": null,
+"title": "A Sample-driven Selection Framework: Towards Graph Contrastive Networks with Reinforcement Learning"
+},
+"acmmm|2024|asimpleandprovableapproachforlearningonnoisylabeledmultimodalmedicalimages": {},
+"acmmm|2024|aspectbasedmultimodalminingunveilingsentimentscomplaintsandbeyondinusergeneratedcontent": {},
+"acmmm|2024|attentivelinguistictrackingindiffusionmodelsfortrainingfreetextguidedimageediting": {},
+"acmmm|2024|attributedrivendisentangledrepresentationlearningformultimodalrecommendation": {},
+"acmmm|2024|audiodeepfakedetectionwithselfsupervisedxlsrandslsclassifier": {
+"doi": "10.1145/3664647.3681345",
+"pdf": null,
+"title": "Audio Deepfake Detection with Self-Supervised XLS-R and SLS Classifier"
+},
+"acmmm|2024|audiodrivenidentitymanipulationforfaceinpainting": {
+"doi": "10.1145/3664647.3680975",
+"pdf": null,
+"title": "Audio-Driven Identity Manipulation for Face Inpainting"
+},
+"acmmm|2024|aunifiedunderstandingofadversarialvulnerabilityregardingunimodalmodelsandvisionlanguagepretrainingmodels": {},
+"acmmm|2024|autoacdalargescaledatasetforaudiolanguagerepresentationlearning": {},
+"acmmm|2024|autom3lanautomatedmultimodalmachinelearningframeworkwithlargelanguagemodels": {
+"doi": "10.1145/3664647.3680665",
+"pdf": null,
+"title": "AutoM 3 L: An Automated Multimodal Machine Learning Framework with Large Language Models"
+},
+"acmmm|2024|automaticandalignedanchorlearningstrategyformultiviewclustering": {
+"doi": "10.1145/3664647.3681273",
+"pdf": null,
+"title": "Automatic and Aligned Anchor Learning Strategy for Multi-View Clustering"
+},
+"acmmm|2024|autosfxautomaticsoundeffectgenerationforvideos": {
+"doi": "10.1145/3664647.3681109",
+"pdf": null,
+"title": "AutoSFX: Automatic Sound Effect Generation for Videos"
+},
+"acmmm|2024|avdeepfake1malargescalellmdrivenaudiovisualdeepfakedataset": {},
+"acmmm|2024|avhashjointaudiovisualhashingforvideoretrieval": {},
+"acmmm|2024|axiomvisionaccuracyguaranteedadaptivevisualmodelselectionforperspectiveawarevideoanalytics": {},
+"acmmm|2024|backdoorattacksonbimodalsalientobjectdetectionwithrgbthermaldata": {
+"doi": "10.1145/3664647.3681096",
+"pdf": null,
+"title": "Backdoor Attacks on Bimodal Salient Object Detection with RGB-Thermal Data"
+},
+"acmmm|2024|balancedmultirelationalgraphclustering": {},
+"acmmm|2024|bcscnreducingdomaingapthroughbeziercurvebasisbasedsparsecodingnetworkforsingleimagesuperresolution": {},
+"acmmm|2024|beyonddirectrelationshipsexploringmultiorderlabelpairdependenciesforknowledgedistillation": {},
+"acmmm|2024|beyondtheknownambiguityawaremultiviewlearning": {},
+"acmmm|2024|bidirectionaltaskguidednetworkforfewshotfinegrainedimageclassification": {
+"doi": "10.1145/3664647.3680593",
+"pdf": null,
+"title": "Bi-directional Task-Guided Network for Few-Shot Fine-Grained Image Classification"
+},
+"acmmm|2024|bilateraladaptivecrossmodalfusionpromptlearningforclip": {
+"doi": "10.1145/3664647.3681218",
+"pdf": null,
+"title": "Bilateral Adaptive Cross-Modal Fusion Prompt Learning for CLIP"
+},
+"acmmm|2024|blindvideobitdepthexpansion": {},
+"acmmm|2024|boostingaudiovisualquestionansweringviakeysemanticawarecues": {},
+"acmmm|2024|boostingsemisupervisedcrowdcountingwithscalebasedactivelearning": {
+"doi": "10.1145/3664647.3680976",
+"pdf": null,
+"title": "Boosting Semi-supervised Crowd Counting with Scale-based Active Learning"
+},
+"acmmm|2024|boostingspeechrecognitionrobustnesstomodalitydistortionwithcontrastaugmentedprompts": {},
+"acmmm|2024|boundaryawareperiodicitybasedsparsificationstrategyforultralongtimeseriesforecasting": {},
+"acmmm|2024|brainramcrossmodalityretrievalaugmentedimagereconstructionfromhumanbrainactivity": {},
+"acmmm|2024|breakingmodalitygapinrgbttrackingcoupledknowledgedistillation": {},
+"acmmm|2024|bridgingfourierandspatialspectraldomainsforhyperspectralimagedenoising": {
+"doi": "10.1145/3664647.3681461",
+"pdf": null,
+"title": "Bridging Fourier and Spatial-Spectral Domains for Hyperspectral Image Denoising"
+},
+"acmmm|2024|bridginggapsincontentandknowledgeformultimodalentitylinking": {
+"doi": "10.1145/3664647.3681661",
+"pdf": null,
+"title": "Bridging Gaps in Content and Knowledge for Multimodal Entity Linking"
+},
+"acmmm|2024|bridgingthegapsketchawareinterpolationnetworkforhighqualityanimationsketchinbetweening": {},
+"acmmm|2024|bridgingthemodalitygapdimensioninformationalignmentandsparsespatialconstraintforimagetextmatching": {
+"doi": "10.1145/3664647.3681424",
+"pdf": null,
+"title": "Bridging the Modality Gap: Dimension Information Alignment and Sparse Spatial Constraint for Image-Text Matching"
+},
+"acmmm|2024|bsbprwkvbackgroundsuppressionwithboundarypreservationforefficientmedicalimagesegmentation": {},
+"acmmm|2024|buildingtrustindecisionwithconformalizedmultiviewdeepclassification": {},
+"acmmm|2024|cadtranslatoraneffectivedrivefortextto3dparametriccomputeraideddesigngenerativemodeling": {},
+"acmmm|2024|calibratingpromptfromhistoryforcontinualvisionlanguageretrievalandgrounding": {
+"doi": "10.1145/3664647.3681387",
+"pdf": null,
+"title": "Calibrating Prompt from History for Continual Vision-Language Retrieval and Grounding"
+},
+"acmmm|2024|calibrbevmulticameracalibrationviareversedbirdseyeviewrepresentationsforautonomousdriving": {},
+"acmmm|2024|cantorinspiringmultimodalchainofthoughtofmllm": {},
+"acmmm|2024|capnetcartoonanimalparsingwithspatiallearningandstructuralmodeling": {},
+"acmmm|2024|capsadaptercaptionbasedmultimodaladapterinzeroshotclassification": {
+"doi": "10.1145/3664647.3681566",
+"pdf": null,
+"title": "CapS-Adapter: Caption-based MultiModal Adapter in Zero-Shot Classification"
+},
+"acmmm|2024|caterpillarapuremlparchitecturewithshiftedpillarsconcatenation": {},
+"acmmm|2024|causaldrivenlargelanguagemodelswithfaithfulreasoningforknowledgequestionanswering": {},
+"acmmm|2024|causalvisualsemanticcorrelationforzeroshotlearning": {
+"doi": "10.1145/3664647.3680694",
+"pdf": null,
+"title": "Causal Visual-semantic Correlation for Zero-shot Learning"
+},
+"acmmm|2024|cefdetcognitiveeffectivenessnetworkbasedonfuzzyinferenceforactiondetection": {},
+"acmmm|2024|chainofvisualperceptionharnessingmultimodallargelanguagemodelsforzeroshotcamouflagedobjectdetection": {},
+"acmmm|2024|channelspatialsupportquerycrossattentionforfinegrainedfewshotimageclassification": {},
+"acmmm|2024|cirpcrossitemrelationalpretrainingformultimodalproductbundling": {
+"doi": "10.1145/3664647.3681349",
+"pdf": null,
+"title": "CIRP: Cross-Item Relational Pre-training for Multimodal Product Bundling"
+},
+"acmmm|2024|classbalancematterstoactiveclassincrementallearning": {
+"doi": "10.1145/3664647.3680822",
+"pdf": null,
+"title": "Class Balance Matters to Active Class-Incremental Learning"
+},
+"acmmm|2024|clickdiffclicktoinducesemanticcontactmapforcontrollablegraspgenerationwithdiffusionmodels": {
+"doi": "10.1145/3664647.3680597",
+"pdf": null,
+"title": "ClickDiff: Click to Induce Semantic Contact Map for Controllable Grasp Generation with Diffusion Models"
+},
+"acmmm|2024|clifvqaenhancingvideoqualityassessmentbyincorporatinghighlevelsemanticinformationrelatedtohumanfeelings": {
+"doi": "10.1145/3664647.3680930",
+"pdf": null,
+"title": "CLiF-VQA: Enhancing Video Quality Assessment by Incorporating High-Level Semantic Information related to Human Feelings"
+},
+"acmmm|2024|clip2udamakingfrozencliprewardunsuperviseddomainadaptationin3dsemanticsegmentation": {},
+"acmmm|2024|clusterdrivenpersonalizedfederatedrecommendationwithinterestawaregraphconvolutionnetworkformultimedia": {},
+"acmmm|2024|clusterphysfacialcluesclusteringtowardsefficientremotephysiologicalmeasurement": {},
+"acmmm|2024|cmtcotrainingmeanteacherforunsuperviseddomainadaptationon3dobjectdetection": {},
+"acmmm|2024|cocolccolorfulnesscontrollablelanguagebasedcolorization": {},
+"acmmm|2024|codeswapsymmetricallyfaceswappingbasedonpriorcodebook": {},
+"acmmm|2024|cognitionsupervisedsaliencydetectioncontrastingeegsignalsandvisualstimuli": {},
+"acmmm|2024|coinalightweightandeffectiveframeworkforstoryvisualizationandcontinuation": {
+"doi": "10.1145/3664647.3680873",
+"pdf": null,
+"title": "CoIn: A Lightweight and Effective Framework for Story Visualization and Continuation"
+},
+"acmmm|2024|collaborativetrainingoftinylargevisionlanguagemodels": {},
+"acmmm|2024|colvocolonoscopicvisualodometryconsideringgeometricandphotometricconsistency": {},
+"acmmm|2024|comonascorestructuresguidedmultiobjectiveneuralarchitecturesearchformultimodalclassification": {},
+"acmmm|2024|conditionaldiffusionmodelforopenendedvideoquestionanswering": {},
+"acmmm|2024|consistent123oneimagetohighlyconsistent3dassetusingcaseawarediffusionpriors": {
+"doi": "10.1145/3664647.3680994",
+"pdf": null,
+"title": "Consistent123: One Image to Highly Consistent 3D Asset Using Case-Aware Diffusion Priors"
+},
+"acmmm|2024|consistentavatarlearningtodiffusefullyconsistenttalkingheadavatarwithtemporalguidance": {},
+"acmmm|2024|contextawareindoorpointcloudobjectgenerationthroughuserinstructions": {},
+"acmmm|2024|contrastivegraphdistributionalignmentforpartiallyviewalignedclustering": {
+"doi": "10.1145/3664647.3681048",
+"pdf": null,
+"title": "Contrastive Graph Distribution Alignment for Partially View-Aligned Clustering"
+},
+"acmmm|2024|controllablemusicloopsgenerationwithmidiandtextviamultistagecrossattentionandinstrumentawarereinforcementlearning": {},
+"acmmm|2024|controllableproceduralgenerationoflandscapes": {},
+"acmmm|2024|convertandspeakzeroshotaccentconversionwithminimumsupervision": {},
+"acmmm|2024|coplparameterefficientcollaborativepromptlearningforaudiovisualtasks": {},
+"acmmm|2024|cotuningalargesmallmodelcollaboratingdistillationframeworkforbettermodelgeneralization": {},
+"acmmm|2024|counterfactuallyaugmentedeventmatchingfordebiasedtemporalsentencegrounding": {},
+"acmmm|2024|coverseparablefixedneuralnetworksteganographyviadeepgenerativemodels": {},
+"acmmm|2024|crashcrashrecognitionandanticipationsystemharnessingwithcontextawareandtemporalfocusattentions": {},
+"acmmm|2024|crestcrossmodalresonancethroughevidentialdeeplearningforenhancedzeroshotlearning": {},
+"acmmm|2024|crossclassdomainadaptivesemanticsegmentationwithvisuallanguagemodels": {},
+"acmmm|2024|crossmodalcoherenceenhancedfeedbackpromptingfornewscaptioning": {},
+"acmmm|2024|crossmodalfewshot3dpointcloudsemanticsegmentationviaviewsynthesis": {
+"doi": "10.1145/3664647.3681428",
+"pdf": null,
+"title": "Crossmodal Few-shot 3D Point Cloud Semantic Segmentation via View Synthesis"
+},
+"acmmm|2024|crosstaskknowledgetransferforsemisupervisedjoint3dgroundingandcaptioning": {},
+"acmmm|2024|crossviewmutuallearningforsemisupervisedmedicalimagesegmentation": {},
+"acmmm|2024|csoconstraintguidedspaceoptimizationforactivescenemapping": {
+"doi": "10.1145/3664647.3681066",
+"pdf": null,
+"title": "CSO: Constraint-Guided Space Optimization for Active Scene Mapping"
+},
+"acmmm|2024|ct2cqamultimodalquestionansweringoverchinesetexttableandchart": {},
+"acmmm|2024|customizingtexttoimagegenerationwithinvertedinteraction": {
+"doi": "10.1145/3664647.3680621",
+"pdf": null,
+"title": "Customizing Text-to-Image Generation with Inverted Interaction"
+},
+"acmmm|2024|customnetobjectcustomizationwithvariableviewpointsintexttoimagediffusionmodels": {
+"doi": "10.1145/3664647.3681396",
+"pdf": null,
+"title": "CustomNet: Object Customization with Variable-Viewpoints in Text-to-Image Diffusion Models"
+},
+"acmmm|2024|d3unetdualdomaincollaborativeoptimizationdeepunfoldingnetworkforimagecompressivesensing": {
+"doi": "10.1145/3664647.3681532",
+"pdf": null,
+"title": "D 3 U-Net: Dual-Domain Collaborative Optimization Deep Unfolding Network for Image Compressive Sensing"
+},
+"acmmm|2024|dac2d3dretrievalwithnoisylabelsviadivideandconqueralignmentandcorrection": {
+"doi": "10.1145/3664647.3680859",
+"pdf": null,
+"title": "DAC: 2D-3D Retrieval with Noisy Labels via Divide-and-Conquer Alignment and Correction"
+},
+"acmmm|2024|dancecamanimatorkeyframebasedcontrollable3ddancecamerasynthesis": {
+"doi": "10.1145/3664647.3680980",
+"pdf": null,
+"title": "DanceCamAnimator: Keyframe-Based Controllable 3D Dance Camera Synthesis"
+},
+"acmmm|2024|datagenerationschemeforthermalmodalitywithedgeguidedadversarialconditionaldiffusionmodel": {
+"doi": "10.1145/3664647.3680922",
+"pdf": null,
+"title": "Data Generation Scheme for Thermal Modality with Edge-Guided Adversarial Conditional Diffusion Model"
+},
+"acmmm|2024|deblurringneuralradiancefieldswitheventdrivenbundleadjustment": {},
+"acmmm|2024|decipheringperceptualqualityincoloredpointcloudprioritizinggeometryortexturedistortion": {},
+"acmmm|2024|decoderonlyllmsarebettercontrollersfordiffusionmodels": {
+"doi": "10.1145/3664647.3680725",
+"pdf": null,
+"title": "Decoder-Only LLMs are Better Controllers for Diffusion Models"
+},
+"acmmm|2024|decoderpretrainingwithonlytextforscenetextrecognition": {},
+"acmmm|2024|decodingurbanindustrialcomplexityenhancingknowledgedriveninsightsviaindustryscopegpt": {},
+"acmmm|2024|decouplingheterogeneousfeaturesforrobust3dinteractinghandposesestimation": {},
+"acmmm|2024|deepincompletemultiviewnetworksemisupervisedmultilabellearningwithunbiasedloss": {
+"doi": "10.1145/3664647.3681414",
+"pdf": null,
+"title": "Deep Incomplete Multi-View Network Semi-Supervised Multi-Label Learning with Unbiased Loss"
+},
+"acmmm|2024|deeplyfusingsemanticsandinteractionsforitemrepresentationlearningviatopologydrivenpretraining": {
+"doi": "10.1145/3664647.3681639",
+"pdf": null,
+"title": "Deeply Fusing Semantics and Interactions for Item Representation Learning via Topology-driven Pre-training"
+},
+"acmmm|2024|deeppointmap2accurateandrobustlidarvisualslamwithneuraldescriptors": {},
+"acmmm|2024|deformablenerfusingrecursivelysubdividedtetrahedra": {
+"doi": "10.1145/3664647.3681019",
+"pdf": null,
+"title": "Deformable NeRF using Recursively Subdivided Tetrahedra"
+},
+"acmmm|2024|deitalkspeechdriven3dfacialanimationwithdynamicemotionalintensitymodeling": {
+"doi": "10.1145/3664647.3681359",
+"pdf": null,
+"title": "DEITalk: Speech-Driven 3D Facial Animation with Dynamic Emotional Intensity Modeling"
+},
+"acmmm|2024|derddatafreeadversarialrobustnessdistillationthroughselfadversarialteachergroup": {},
+"acmmm|2024|designingspatialvisualizationandinteractionsofimmersivesankeydiagraminvirtualreality": {},
+"acmmm|2024|detachedandinteractivemultimodallearning": {},
+"acmmm|2024|detectingmultimodalsituationswithinsufficientcontextandabstainingfrombaselesspredictions": {},
+"acmmm|2024|devilisindetailslocalityaware3dabdominalctvolumegenerationfororgansegmentation": {},
+"acmmm|2024|dfmvcdeepfairmultiviewclustering": {},
+"acmmm|2024|differentialperceptiveandretrievalaugmentedmllmforchangecaptioning": {},
+"acmmm|2024|diffgluediffusionaidedimagefeaturematching": {},
+"acmmm|2024|diffharmonyenhancingimageharmonizationwithharmonyvaeandinverseharmonizationmodel": {},
+"acmmm|2024|difftvidentitypreservedthermaltovisiblefacetranslationviafeaturealignmentanddualstageconditions": {},
+"acmmm|2024|diffusionfacialforgerydetection": {},
+"acmmm|2024|diffusionposteriorproximalsamplingforimagerestoration": {},
+"acmmm|2024|digaholeandfillinsandadversaryandhidingdecoupledsteganography": {},
+"acmmm|2024|diggingintocontrastivelearningforrobustdepthestimationwithdiffusionmodels": {},
+"acmmm|2024|digintodetailedstructureskeycontextencodingandsemanticbaseddecodingforpointcloudcompletion": {},
+"acmmm|2024|discontrolfaceaddingdisentangledcontroltodiffusionautoencoderforoneshotexplicitfacialimageediting": {},
+"acmmm|2024|disentangledmultimodalprivilegedknowledgedistillationfordepressionrecognitionwithincompletemultimodaldata": {
+"doi": "10.1145/3664647.3681227",
+"pdf": null,
+"title": "Disentangled-Multimodal Privileged Knowledge Distillation for Depression Recognition with Incomplete Multimodal Data"
+},
+"acmmm|2024|dissectingtemporalunderstandingintexttoaudioretrieval": {},
+"acmmm|2024|distilledcrosscombinationtransformerforimagecaptioningwithdualrefinedvisualfeatures": {},
+"acmmm|2024|distributionconsistencyguidedhashingforcrossmodalretrieval": {
+"doi": "10.1145/3664647.3680633",
+"pdf": null,
+"title": "Distribution Consistency Guided Hashing for Cross-Modal Retrieval"
+},
+"acmmm|2024|diverseconsensusespairedwithmotionestimationbasedmultimodelfitting": {},
+"acmmm|2024|diversitymattersusercentricmultiinterestlearningforconversationalmovierecommendation": {
+"doi": "10.1145/3664647.3680909",
+"pdf": null,
+"title": "Diversity Matters: User-Centric Multi-Interest Learning for Conversational Movie Recommendation"
+},
+"acmmm|2024|divideandconquerisolatingnormalabnormalattributesinknowledgegraphenhancedradiologyreportgeneration": {},
+"acmmm|2024|dmfourlliedualstageandmultibranchfouriernetworkforlowlightimageenhancement": {},
+"acmmm|2024|dntextspotterarbitraryshapedscenetextspottingviaimproveddenoisingtraining": {},
+"acmmm|2024|documentregistrationtowardsautomatedlabelingofpixellevelalignmentbetweenwarpedflatdocuments": {},
+"acmmm|2024|dollmsunderstandvisualanomaliesuncoveringllmscapabilitiesinzeroshotanomalydetection": {},
+"acmmm|2024|domainconditionedtransformerforfullytesttimeadaptation": {},
+"acmmm|2024|domainknowledgeenhancedvisionlanguagepretrainedmodelfordynamicfacialexpressionrecognition": {},
+"acmmm|2024|domainsharedandspecificpromptlearningforincrementalmonoculardepthestimation": {},
+"acmmm|2024|dopradecodingoveraccumulationpenalizationandreallocationinspecificweightinglayer": {
+"doi": "10.1145/3664647.3681076",
+"pdf": null,
+"title": "DOPRA: Decoding Over-accumulation Penalization and Re-allocation in Specific Weighting Layer"
+},
+"acmmm|2024|dpodualperturbationoptimizationfortesttimeadaptationin3dobjectdetection": {},
+"acmmm|2024|dqformerqueryingtransformerwithdynamicmodalitypriorityforcognitivealignedmultimodalemotionrecognitioninconversation": {},
+"acmmm|2024|dqgdatabasequestiongenerationforexacttextbasedimageretrieval": {},
+"acmmm|2024|dragentitytrajectoryguidedvideogenerationusingentityandpositionalrelationships": {
+"doi": "10.1145/3664647.3681567",
+"pdf": null,
+"title": "DragEntity:Trajectory Guided Video Generation using Entity and Positional Relationships"
+},
+"acmmm|2024|drclipclipdrivenuniversalframeworkforzeroshotsketchimageretrieval": {},
+"acmmm|2024|dreamboothboostingsubjectdrivengenerationviaregionlevelreferencespacking": {},
+"acmmm|2024|dreamvtoncustomizing3dvirtualtryonwithpersonalizeddiffusionmodels": {
+"doi": "10.1145/3664647.3681391",
+"pdf": null,
+"title": "DreamVTON: Customizing 3D Virtual Try-on with Personalized Diffusion Models"
+},
+"acmmm|2024|drivingsceneunderstandingwithtrafficsceneassistedtopologygraphtransformer": {},
+"acmmm|2024|drmfdegradationrobustmultimodalimagefusionviacomposablediffusionprior": {
+"doi": "10.1145/3664647.3681064",
+"pdf": null,
+"title": "DRMF: Degradation-Robust Multi-Modal Image Fusion via Composable Diffusion Prior"
+},
+"acmmm|2024|dualcriterionqualitylossforblindimagequalityassessment": {},
+"acmmm|2024|dualfedenjoyingbothgeneralizationandpersonalizationinfederatedlearningviahierachicalrepresentations": {
+"doi": "10.1145/3664647.3681260",
+"pdf": null,
+"title": "DualFed: Enjoying both Generalization and Personalization in Federated Learning via Hierachical Representations"
+},
+"acmmm|2024|dualheadgenreinstancetransformernetworkforarbitrarystyletransfer": {},
+"acmmm|2024|dualhybridattentionnetworkforspecularhighlightremoval": {},
+"acmmm|2024|dualmodelingdecoupledistillationforunsupervisedanomalydetection": {},
+"acmmm|2024|dualresolutionfusionmodelingforunsupervisedcrossresolutionpersonreidentification": {},
+"acmmm|2024|dualstreamperceptiondrivenblindqualityassessmentforstereoscopicomnidirectionalimages": {},
+"acmmm|2024|dualviewpyramidnetworkforvideoframeinterpolation": {},
+"acmmm|2024|dvfadvancingrobustandaccuratefinegrainedimageretrievalwithretrievalguidelines": {},
+"acmmm|2024|dynamicevidencedecouplingfortrustedmultiviewlearning": {},
+"acmmm|2024|dynamicmixedprototypemodelforincrementaldeepfakedetection": {},
+"acmmm|2024|dysarldynamicstructureawarerepresentationlearningformultimodalknowledgegraphreasoning": {},
+"acmmm|2024|e3genefficientexpressiveandeditableavatarsgeneration": {
+"doi": "10.1145/3664647.3681409",
+"pdf": null,
+"title": "E 3 Gen: Efficient, Expressive and Editable Avatars Generation"
+},
+"acmmm|2024|ecavatar3davatarfacialanimationwithcontrollableidentityandemotion": {},
+"acmmm|2024|echoaudioefficientandhighqualitytexttoaudiogenerationwithminimalinferencesteps": {},
+"acmmm|2024|effectiveoptimizationofrootselectiontowardsimprovedexplanationofdeepclassifiers": {},
+"acmmm|2024|efficientdualconfoundingeliminatingforweaklysupervisedtemporalactionlocalization": {},
+"acmmm|2024|efficientfacesuperresolutionviawaveletbasedfeatureenhancementnetwork": {
+"doi": "10.1145/3664647.3681088",
+"pdf": null,
+"title": "Efficient Face Super-Resolution via Wavelet-based Feature Enhancement Network"
+},
+"acmmm|2024|efficientperceivinglocaldetailsviaadaptivespatialfrequencyinformationintegrationformultifocusimagefusion": {},
+"acmmm|2024|eggestureentropyguidedvectorquantizedvariationalautoencoderforcospeechgesturegeneration": {},
+"acmmm|2024|eglcredgestructureguidanceandscaleadaptiveattentionforiterativestereomatching": {},
+"acmmm|2024|egocentricvehicledensevideocaptioning": {},
+"acmmm|2024|embodiedcontrastivelearningwithgeometricconsistencyandbehavioralawarenessforobjectnavigation": {},
+"acmmm|2024|embodiedlaserattackleveragingscenepriorstoachieveagentbasedrobustnoncontactattacks": {
+"doi": "10.1145/3664647.3680659",
+"pdf": null,
+"title": "Embodied Laser Attack:Leveraging Scene Priors to Achieve Agent-based Robust Non-contact Attacks"
+},
+"acmmm|2024|embracingadaptationaneffectivedynamicdefensestrategyagainstadversarialexamples": {
+"doi": "10.1145/3664647.3680580",
+"pdf": null,
+"title": "Embracing Adaptation: An Effective Dynamic Defense Strategy Against Adversarial Examples"
+},
+"acmmm|2024|embracingdomaingradientconflictsdomaingeneralizationusingdomaingradientequilibrium": {},
+"acmmm|2024|emotionrecognitioninhmdsamultitaskapproachusingphysiologicalsignalsandoccludedfaces": {},
+"acmmm|2024|emphasizingsemanticconsistencyofsalientpostureforspeechdrivengesturegeneration": {},
+"acmmm|2024|emvccenhancedmultiviewcontrastiveclusteringforhyperspectralimages": {},
+"acmmm|2024|enablingsynergisticfullbodycontrolinpromptbasedcospeechmotiongeneration": {},
+"acmmm|2024|engaginglivevideocommentsgeneration": {},
+"acmmm|2024|enhancedexpertswithuncertaintyawareroutingformultimodalsentimentanalysis": {},
+"acmmm|2024|enhancingadaptivedeepnetworksforimageclassificationviauncertaintyawaredecisionfusion": {},
+"acmmm|2024|enhancingimageswithcoupledlowresolutionandultradarkdegradationsatrilevellearningframework": {},
+"acmmm|2024|enhancingmodelinterpretabilitywithlocalattributionoverglobalexploration": {},
+"acmmm|2024|enhancingmultiviewgraphneuralnetworkwithcrossviewconfluentmessagepassing": {},
+"acmmm|2024|enhancingrobustnessinlearningwithnoisylabelsanasymmetriccotrainingapproach": {},
+"acmmm|2024|enhancingtransformerbasedsemanticmatchingforfewshotlearningthroughweaklycontrastivepretraining": {
+"doi": "10.1145/3664647.3681307",
+"pdf": null,
+"title": "Enhancing Transformer-based Semantic Matching for Few-shot Learning through Weakly Contrastive Pre-training"
+},
+"acmmm|2024|enhancingunderwaterimagesviaasymmetricmultiscaleinvertiblenetworks": {},
+"acmmm|2024|enhancingunsupervisedvisibleinfraredpersonreidentificationwithbidirectionalconsistencygradualmatching": {},
+"acmmm|2024|epluflsidefficientpseudolabelsdrivenunderwaterforwardlookingsonarimagesobjectdetection": {},
+"acmmm|2024|equilibrateddiffusionfrequencyawaretextualembeddingforequilibratedimagecustomization": {},
+"acmmm|2024|erlmrharnessingthepowerofeulerfeaturerepresentationsforbalancedmultimodallearning": {
+"doi": "10.1145/3664647.3681215",
+"pdf": null,
+"title": "ERL-MR: Harnessing the Power of Euler Feature Representations for Balanced Multi-modal Learning"
+},
+"acmmm|2024|estimatingthesemanticdensityofvisualmedia": {
+"doi": "10.1145/3664647.3681594",
+"pdf": null,
+"title": "Estimating the Semantic Density of Visual Media"
+},
+"acmmm|2024|eventguidedrollingshuttercorrectionwithtimeawarecrossattentions": {
+"doi": "10.1145/3664647.3680640",
+"pdf": null,
+"title": "Event-Guided Rolling Shutter Correction with Time-Aware Cross-Attentions"
+},
+"acmmm|2024|eventidintrinsicdecompositionusinganeventcamera": {},
+"acmmm|2024|eventtrafficforecastingwithsparsemultimodaldata": {
+"doi": "10.1145/3664647.3680706",
+"pdf": null,
+"title": "Event Traffic Forecasting with Sparse Multimodal Data"
+},
+"acmmm|2024|explicitgranularityandimplicitscalecorrespondencelearningforpointsupervisedvideomomentlocalization": {
+"doi": "10.1145/3664647.3680774",
+"pdf": null,
+"title": "Explicit Granularity and Implicit Scale Correspondence Learning for Point-Supervised Video Moment Localization"
+},
+"acmmm|2024|explorehybridmodelingformovinginfraredsmalltargetdetection": {},
+"acmmm|2024|exploringdeepersegmentanythingmodelwithdepthperceptionforcamouflagedobjectdetection": {},
+"acmmm|2024|exploringinextremelydarklowlightvideoenhancementwithrealevents": {},
+"acmmm|2024|exploringtherobustnessofdecisionlevelthroughadversarialattacksonllmbasedembodiedmodels": {},
+"acmmm|2024|exploringtheuseofabusivegenerativeaimodelsoncivitai": {
+"doi": "10.1145/3664647.3681052",
+"pdf": null,
+"title": "Exploring the Use of Abusive Generative AI Models on Civitai"
+},
+"acmmm|2024|exposurecompletingfortemporallyconsistentneuralhighdynamicrangevideorendering": {},
+"acmmm|2024|f3dgsfactorizedcoordinatesandrepresentationsfor3dgaussiansplatting": {},
+"acmmm|2024|facialpulseanefficientrnnbaseddepressiondetectionviatemporalfaciallandmarks": {
+"doi": "10.1145/3664647.3681546",
+"pdf": null,
+"title": "FacialPulse: An Efficient RNN-based Depression Detection via Temporal Facial Landmarks"
+},
+"acmmm|2024|farfusionv2ageometrybasedradarcamerafusionmethodonthegroundforroadsidefarrange3dobjectdetection": {
+"doi": "10.1145/3664647.3681128",
+"pdf": null,
+"title": "FARFusion V2: A Geometry-based Radar-Camera Fusion Method on the Ground for Roadside Far-Range 3D Object Detection"
+},
+"acmmm|2024|fastandscalableincompletemultiviewclusteringwithdualityoptimalgraphfiltering": {},
+"acmmm|2024|fastelasticnetmultiviewclusteringageometricinterpretationperspective": {},
+"acmmm|2024|fc4dfsfrequencycontrolledflexible4dfacialexpressionsynthesizing": {},
+"acmmm|2024|fedcafefederatedcrossmodalhashingwithadaptivefeatureenhancement": {},
+"acmmm|2024|federatedfuzzycmeanswithschattenpnormminimization": {
+"doi": "10.1145/3664647.3681557",
+"pdf": null,
+"title": "Federated Fuzzy C-means with Schatten- p Norm Minimization"
+},
+"acmmm|2024|federatedmorozovregularizationforshortcutlearninginprivacypreservinglearningwithwatermarkedimagedata": {
+"doi": "10.1145/3664647.3681480",
+"pdf": null,
+"title": "Federated Morozov Regularization for Shortcut Learning in Privacy Preserving Learning with Watermarked Image Data"
+},
+"acmmm|2024|fedevalfairaprivacypreservingandstatisticallygroundedfederatedfairnessevaluationframework": {
+"doi": "10.1145/3664647.3681545",
+"pdf": null,
+"title": "FedEvalFair: A Privacy-Preserving and Statistically Grounded Federated Fairness Evaluation Framework"
+},
+"acmmm|2024|fedslsexploringfederatedaggregationinsaliencylatentspace": {},
+"acmmm|2024|fewshotjointmultimodalentityrelationextractionviaknowledgeenhancedcrossmodalpromptmodel": {},
+"acmmm|2024|fewshotsemanticsegmentationviaperceptualattentionandspatialcontrol": {
+"doi": "10.1145/3664647.3681338",
+"pdf": null,
+"title": "Few-shot Semantic Segmentation via Perceptual Attention and Spatial Control"
+},
+"acmmm|2024|findfinetuninginitialnoisedistributionwithpolicyoptimizationfordiffusionmodels": {},
+"acmmm|2024|finegrainedsemanticalignmentwithtransferredpersonsamfortextbasedpersonretrieval": {},
+"acmmm|2024|fkaowladvancingmultimodalfakenewsdetectionthroughknowledgeaugmentedlvlms": {},
+"acmmm|2024|flashspeechefficientzeroshotspeechsynthesis": {},
+"acmmm|2024|flexirtowardsflexibleandmanipulableimagerestoration": {},
+"acmmm|2024|flip80m80millionvisuallinguisticpairsforfaciallanguageimagepretraining": {},
+"acmmm|2024|fmclipflexiblemodalclipforfaceantispoofing": {},
+"acmmm|2024|foctfewshotindustrialanomalydetectionwithforegroundawareonlineconditionaltransport": {
+"doi": "10.1145/3664647.3680771",
+"pdf": null,
+"title": "FOCT: Few-shot Industrial Anomaly Detection with Foreground-aware Online Conditional Transport"
+},
+"acmmm|2024|foregroundharmonizationandshadowgenerationforcompositeimage": {
+"doi": "10.1145/3664647.3681355",
+"pdf": null,
+"title": "Foreground Harmonization and Shadow Generation for Composite Image"
+},
+"acmmm|2024|fractionalcorrespondenceframeworkindetectiontransformer": {},
+"acmmm|2024|fradeforgeryawareaudiodistilledmultimodallearningfordeepfakedetection": {},
+"acmmm|2024|freeenhancetuningfreeimageenhancementviacontentconsistentnoisinganddenoisingprocess": {},
+"acmmm|2024|freehandsketchgenerationfrommechanicalcomponents": {},
+"acmmm|2024|freelunchframelevelcontrastivelearningwithtextperceiverforrobustscenetextrecognitioninlightweightmodels": {},
+"acmmm|2024|freepihtrainingfreepainterlyimageharmonizationwithdiffusionmodel": {},
+"acmmm|2024|frequencyawareganforimperceptibletransferattackon3dpointclouds": {},
+"acmmm|2024|frequencyguidancemattersskeletalactionrecognitionbyfrequencyawaremixedtransformer": {
+"doi": "10.1145/3664647.3681009",
+"pdf": null,
+"title": "Frequency Guidance Matters: Skeletal Action Recognition by Frequency-Aware Mixed Transformer"
+},
+"acmmm|2024|fromquestiontoexplorationcanclassictesttimeadaptationstrategiesbeeffectivelyappliedinsemanticsegmentation": {
+"doi": "10.1145/3664647.3680910",
+"pdf": null,
+"title": "From Question to Exploration: Can Classic Test-Time Adaptation Strategies Be Effectively Applied in Semantic Segmentation?"
+},
+"acmmm|2024|fromspeakertodubbermoviedubbingwithprosodyanddurationconsistencylearning": {
+"doi": "10.1145/3664647.3680777",
+"pdf": null,
+"title": "From Speaker to Dubber: Movie Dubbing with Prosody and Duration Consistency Learning"
+},
+"acmmm|2024|fslquickboostminimalcostensembleforfewshotlearning": {
+"doi": "10.1145/3664647.3681446",
+"pdf": null,
+"title": "FSL-QuickBoost: Minimal-Cost Ensemble for Few-Shot Learning"
+},
+"acmmm|2024|fsvfgtowardsimmersivefullscenevolumetricvideostreamingwithadaptivefeaturegrid": {
+"doi": "10.1145/3664647.3680908",
+"pdf": null,
+"title": "FSVFG: Towards Immersive Full-Scene Volumetric Video Streaming with Adaptive Feature Grid"
+},
+"acmmm|2024|ftferfeaturetopologyfusionbasedexperiencereplaymethodforcontinualgraphlearning": {},
+"acmmm|2024|fuseyourlatentsvideoeditingwithmultisourcelatentdiffusionmodels": {
+"doi": "10.1145/3664647.3680683",
+"pdf": null,
+"title": "Fuse Your Latents: Video Editing with Multi-source Latent Diffusion Models"
+},
+"acmmm|2024|futuremotiondynamicmodelingviahybridsupervisionformultipersonmotionpredictionuncertaintyreduction": {
+"doi": "10.1145/3664647.3681528",
+"pdf": null,
+"title": "Future Motion Dynamic Modeling via Hybrid Supervision for Multi-Person Motion Prediction Uncertainty Reduction"
+},
+"acmmm|2024|gallerygptanalyzingpaintingswithlargemultimodalmodels": {},
+"acmmm|2024|ganbasedsymmetricembeddingcostsadjustmentforenhancingimagesteganographicsecurity": {
+"doi": "10.1145/3664647.3681311",
+"pdf": null,
+"title": "GAN-based Symmetric Embedding Costs Adjustment for Enhancing Image Steganographic Security"
+},
+"acmmm|2024|gaussiansplattingwithneuralbasisextension": {
+"doi": "10.1145/3664647.3681694",
+"pdf": null,
+"title": "Gaussian Splatting with Neural Basis Extension"
+},
+"acmmm|2024|gaussiantalkerrealtimetalkingheadsynthesiswith3dgaussiansplatting": {},
+"acmmm|2024|gdrgmamachineunlearningviadirectionrectifiedandmagnitudeadjustedgradients": {
+"doi": "10.1145/3664647.3680775",
+"pdf": null,
+"title": "GDR-GMA: Machine Unlearning via Direction-Rectified and Magnitude-Adjusted Gradients"
+},
+"acmmm|2024|generalizednewseventdiscoveryviadynamicaugmentationandentropyoptimization": {},
+"acmmm|2024|generalizedsourcefreedomainadaptivesegmentationviareliableknowledgepropagation": {
+"doi": "10.1145/3664647.3680567",
+"pdf": null,
+"title": "Generalized Source-Free Domain-adaptive Segmentation via Reliable Knowledge Propagation"
+},
+"acmmm|2024|generalizingispmodelbyunsupervisedrawtorawmapping": {},
+"acmmm|2024|generatingactionconditionedpromptsforopenvocabularyvideoactionrecognition": {
+"doi": "10.1145/3664647.3680690",
+"pdf": null,
+"title": "Generating Action-conditioned Prompts for Open-vocabulary Video Action Recognition"
+},
+"acmmm|2024|generatingpromptsinlatentspaceforrehearsalfreecontinuallearning": {
+"doi": "10.1145/3664647.3681003",
+"pdf": null,
+"title": "Generating Prompts in Latent Space for Rehearsal-free Continual Learning"
+},
+"acmmm|2024|generativeactivelearningforimagesynthesispersonalization": {
+"doi": "10.1145/3664647.3680773",
+"pdf": null,
+"title": "Generative Active Learning for Image Synthesis Personalization"
+},
+"acmmm|2024|generativeexpressiveconversationalspeechsynthesis": {},
+"acmmm|2024|generativemotionstylizationofcrossstructurecharacterswithincanonicalmotionspace": {},
+"acmmm|2024|generativemultimodaldataaugmentationforlowresourcemultimodalnamedentityrecognition": {},
+"acmmm|2024|generativetextsteganographywithlargelanguagemodel": {
+"doi": "10.1145/3664647.3680562",
+"pdf": null,
+"title": "Generative Text Steganography with Large Language Model"
+},
+"acmmm|2024|gensegnetageneralsegmentationframeworkforanynucleusinimmunohistochemistryimages": {
+"doi": "10.1145/3664647.3681441",
+"pdf": null,
+"title": "GeNSeg-Net: A General Segmentation Framework for Any Nucleus in Immunohistochemistry Images"
+},
+"acmmm|2024|genudchighquality3dmeshgenerationwithunsigneddualcontouringrepresentation": {
+"doi": "10.1145/3664647.3681241",
+"pdf": null,
+"title": "GenUDC: High Quality 3D Mesh Generation With Unsigned Dual Contouring Representation"
+},
+"acmmm|2024|geoformerlearningpointcloudcompletionwithtriplaneintegratedtransformer": {
+"doi": "10.1145/3664647.3680842",
+"pdf": null,
+"title": "GeoFormer: Learning Point Cloud Completion with Tri-Plane Integrated Transformer"
+},
+"acmmm|2024|ggeditorlocallyediting3davatarswithmultimodallargelanguagemodelguidance": {},
+"acmmm|2024|gistimprovingparameterefficientfinetuningviaknowledgeinteraction": {
+"doi": "10.1145/3664647.3680843",
+"pdf": null,
+"title": "GIST: Improving Parameter Efficient Fine-Tuning via Knowledge Interaction"
+},
+"acmmm|2024|goalgroundedtexttoimagesynthesiswithjointlayoutalignmenttuning": {},
+"acmmm|2024|goifind3dgaussiansofinterestwithanoptimizableopenvocabularysemanticspacehyperplane": {
+"doi": "10.1145/3664647.3680852",
+"pdf": null,
+"title": "GOI: Find 3D Gaussians of Interest with an Optimizable Open-vocabulary Semantic-space Hyperplane"
+},
+"acmmm|2024|gpdvvtopreservinggarmentdetailsinvideovirtualtryon": {},
+"acmmm|2024|gpt4videoaunifiedmultimodallargelanguagemodelforlnstructionfollowedunderstandingandsafetyawaregeneration": {},
+"acmmm|2024|gracegradientbasedactivelearningwithcurriculumenhancementformultimodalsentimentanalysis": {
+"doi": "10.1145/3664647.3681617",
+"pdf": null,
+"title": "GRACE: GRadient-based Active Learning with Curriculum Enhancement for Multimodal Sentiment Analysis"
+},
+"acmmm|2024|graphbasedconsistencylearningforcontrastivemultiviewclustering": {},
+"acmmm|2024|graphconvolutionalsemisupervisedcrossmodalhashing": {
+"doi": "10.1145/3664647.3680732",
+"pdf": null,
+"title": "Graph Convolutional Semi-Supervised Cross-Modal Hashing"
+},
+"acmmm|2024|graphlearnergraphnodeclusteringwithfullylearnableaugmentation": {
+"doi": "10.1145/3664647.3680602",
+"pdf": null,
+"title": "GraphLearner: Graph Node Clustering with Fully Learnable Augmentation"
+},
+"acmmm|2024|grformergroupedresidualselfattentionforlightweightsingleimagesuperresolution": {
+"doi": "10.1145/3664647.3681554",
+"pdf": null,
+"title": "GRFormer: Grouped Residual Self-Attention for Lightweight Single Image Super-Resolution"
+},
+"acmmm|2024|groupawareparameterefficientupdatingforcontentadaptiveneuralvideocompression": {
+"doi": "10.1145/3664647.3680943",
+"pdf": null,
+"title": "Group-aware Parameter-efficient Updating for Content-Adaptive Neural Video Compression"
+},
+"acmmm|2024|gs2gnesfgeometrysemanticssynergyforgeneralizableneuralsemanticfields": {
+"doi": "10.1145/3664647.3681156",
+"pdf": null,
+"title": "GS 2 -GNeSF: Geometry-Semantics Synergy for Generalizable Neural Semantic Fields"
+},
+"acmmm|2024|gslamotatrackletandquerygraphbasedsimultaneouslocatingmappingandmultipleobjecttrackingsystem": {},
+"acmmm|2024|hallupievaluatinghallucinationinmultimodallargelanguagemodelswithinperturbedinputs": {
+"doi": "10.1145/3664647.3681251",
+"pdf": null,
+"title": "Hallu-PI: Evaluating Hallucination in Multi-modal Large Language Models within Perturbed Inputs"
+},
+"acmmm|2024|handrefinerrefiningmalformedhandsingeneratedimagesbydiffusionbasedconditionalinpainting": {},
+"acmmm|2024|harmonicnerfgeometryinformedsyntheticviewaugmentationfor3dscenereconstructionindrivingscenarios": {
+"doi": "10.1145/3664647.3680851",
+"pdf": null,
+"title": "HarmonicNeRF: Geometry-Informed Synthetic View Augmentation for 3D Scene Reconstruction in Driving Scenarios"
+},
+"acmmm|2024|harmonyeverythingmaskedautoencodersforvideoharmonization": {},
+"acmmm|2024|harmonyindiversityimprovingallinoneimagerestorationviamultitaskcollaboration": {},
+"acmmm|2024|hazespace2madatasetforhazeawaresingleimagedehazing": {
+"doi": "10.1145/3664647.3681382",
+"pdf": null,
+"title": "HazeSpace2M: A Dataset for Haze Aware Single Image Dehazing"
+},
+"acmmm|2024|hcanethazeconcentrationawarenetworkforrealscenedehazingwithcodebookpriors": {
+"doi": "10.1145/3664647.3681314",
+"pdf": null,
+"title": "HcaNet: Haze-concentration-aware Network for Real-scene Dehazing with Codebook Priors"
+},
+"acmmm|2024|headsetoffenablingphotorealisticvideoconferencingoneconomicalvrheadsets": {},
+"acmmm|2024|hearingthemomentwithmetaechofromphysicaltovirtualinsynchronizedsoundrecording": {},
+"acmmm|2024|heterogeneityawarefederateddeepmultiviewclusteringtowardsdiversefeaturerepresentations": {},
+"acmmm|2024|heterogeneousgraphguidedcontrastivelearningforspatiallyresolvedtranscriptomicsdata": {
+"doi": "10.1145/3664647.3680941",
+"pdf": null,
+"title": "Heterogeneous Graph Guided Contrastive Learning for Spatially Resolved Transcriptomics Data"
+},
+"acmmm|2024|heterophilicgraphinvariantlearningforoutofdistributionoffrauddetection": {},
+"acmmm|2024|hi3dpursuinghighresolutionimageto3dgenerationwithvideodiffusionmodels": {},
+"acmmm|2024|hidemiahiddenwaveletminingforprivacyenhancingmedicalimageanalysis": {
+"doi": "10.1145/3664647.3680806",
+"pdf": null,
+"title": "HideMIA: Hidden Wavelet Mining for Privacy-Enhancing Medical Image Analysis"
+},
+"acmmm|2024|hierarchicaldebiasingandnoisycorrectionforcrossdomainvideotuberetrieval": {
+"doi": "10.1145/3664647.3681632",
+"pdf": null,
+"title": "Hierarchical Debiasing and Noisy Correction for Cross-domain Video Tube Retrieval"
+},
+"acmmm|2024|hierarchicalmultilabellearningforincrementalmultilingualtextrecognition": {
+"doi": "10.1145/3664647.3681350",
+"pdf": null,
+"title": "Hierarchical Multi-label Learning for Incremental Multilingual Text Recognition"
+},
+"acmmm|2024|hierarchicalperceptualandpredictiveanalogyinferencenetworkforabstractvisualreasoning": {},
+"acmmm|2024|highlightremoverspatiallyvalidpixellearningforimagespecularhighlightremoval": {},
+"acmmm|2024|highlyefficientnoreference4kvideoqualityassessmentwithfullpixelcoveringsamplingandtrainingstrategy": {
+"doi": "10.1145/3664647.3680907",
+"pdf": null,
+"title": "Highly Efficient No-reference 4K Video Quality Assessment with Full-Pixel Covering Sampling and Training Strategy"
+},
+"acmmm|2024|hinerneuralrepresentationforhyperspectralimage": {
+"doi": "10.1145/3664647.3681643",
+"pdf": null,
+"title": "HINER: Neural Representation for Hyperspectral Image"
+},
+"acmmm|2024|hivghierarchicalmultimodalfinegrainedmodulationforvisualgrounding": {
+"doi": "10.1145/3664647.3681071",
+"pdf": null,
+"title": "HiVG: Hierarchical Multimodal Fine-grained Modulation for Visual Grounding"
+},
+"acmmm|2024|hmradapteralightweightadapterwithdualpathcrossaugmentationforexpressivehumanmeshrecovery": {},
+"acmmm|2024|hogdaboostingsemisupervisedgraphdomainadaptationviahighorderstructureguidedadaptivefeaturealignmen": {},
+"acmmm|2024|holisticcamultralucidandsanitypreservingvisualinterpretationinholisticstageofcnns": {
+"doi": "10.1145/3664647.3681707",
+"pdf": null,
+"title": "Holistic-CAM: Ultra-lucid and Sanity Preserving Visual Interpretation in Holistic Stage of CNNs"
+},
+"acmmm|2024|hssurfanovelhighfrequencysurfaceshellradiancefieldtoimprovelargescalescenerendering": {},
+"acmmm|2024|huntingblemisheslanguageguidedhighfidelityfaceretouchingtransformerwithlimitedpaireddata": {},
+"acmmm|2024|hybridcostvolumeformemoryefficientopticalflow": {},
+"acmmm|2024|hydrodynamicsinformedneuralnetworkforsimulatingdensecrowdmotionpatterns": {},
+"acmmm|2024|hypergraphguidedintraandintercategoryrelationmodelingforfinegrainedvisualrecognition": {
+"doi": "10.1145/3664647.3680589",
+"pdf": null,
+"title": "Hypergraph-guided Intra- and Inter-category Relation Modeling for Fine-grained Visual Recognition"
+},
+"acmmm|2024|hypertimehyperparameteroptimizationforcombatingtemporaldistributionshifts": {},
+"acmmm|2024|ibmeaexploringvariationalinformationbottleneckformultimodalentityalignment": {},
+"acmmm|2024|icmapperinstancecentricspatiotemporalmodelingforonlinevectorizedmapconstruction": {
+"doi": "10.1145/3664647.3681285",
+"pdf": null,
+"title": "IC-Mapper: Instance-Centric Spatio-Temporal Modeling for Online Vectorized Map Construction"
+},
+"acmmm|2024|icondmtextguidediconsetexpansionusingdiffusionmodels": {},
+"acmmm|2024|icontrol3daninteractivesystemforcontrollable3dscenegeneration": {},
+"acmmm|2024|identitydrivenmultimediaforgerydetectionviareferenceassistance": {},
+"acmmm|2024|ifgarmentsreconstructingyourintersectionfreemultilayeredgarmentsfrommonocularvideos": {},
+"acmmm|2024|igspadinverting3dgaussiansplattingforposeagnosticanomalydetection": {
+"doi": "10.1145/3664647.3681619",
+"pdf": null,
+"title": "IGSPAD: Inverting 3D Gaussian Splatting for Pose-agnostic Anomaly Detection"
+},
+"acmmm|2024|illuminationdistributionpriorforlowlightimageenhancement": {},
+"acmmm|2024|imagefreepretrainingforlowlevelvision": {},
+"acmmm|2024|imbalancedmultiinstancemultilabellearningviacodingensembleandadaptivethresholds": {
+"doi": "10.1145/3664647.3680911",
+"pdf": null,
+"title": "Imbalanced Multi-instance Multi-label Learning via Coding Ensemble and Adaptive Thresholds"
+},
+"acmmm|2024|importanceawaresharedparametersubspacelearningfordomainincrementallearning": {},
+"acmmm|2024|improvinginteractioncomfortinauthoringtaskinarhrithroughdynamicduallayerinteractionadjustment": {},
+"acmmm|2024|improvingopenworldclassificationwithdisentangledforegroundandbackgroundfeatures": {},
+"acmmm|2024|improvingthetrainingoftheganswithlimiteddataviadualadaptivenoiseinjection": {
+"doi": "10.1145/3664647.3681509",
+"pdf": null,
+"title": "Improving the Training of the GANs with Limited Data via Dual Adaptive Noise Injection"
+},
+"acmmm|2024|incontextlearningforzeroshotmedicalreportgeneration": {},
+"acmmm|2024|incrementallearningviarobustparameterposteriorfusion": {
+"doi": "10.1145/3664647.3681164",
+"pdf": null,
+"title": "Incremental Learning via Robust Parameter Posterior Fusion"
+},
+"acmmm|2024|inferring3doccupancyfieldsthroughimplicitreasoningonsilhouetteimages": {},
+"acmmm|2024|informationdiffusionpredictionwithgraphneuralordinarydifferentialequationnetwork": {},
+"acmmm|2024|informationfusionwithknowledgedistillationforfinegrainedremotesensingobjectdetection": {
+"doi": "10.1145/3664647.3681684",
+"pdf": null,
+"title": "Information Fusion with Knowledge Distillation for Fine-grained Remote Sensing Object Detection"
+},
+"acmmm|2024|informativepointclouddatasetextractionforclassificationviagradientbasedpointsmoving": {
+"doi": "10.1145/3664647.3680767",
+"pdf": null,
+"title": "Informative Point cloud Dataset Extraction for Classification via Gradient-based Points Moving"
+},
+"acmmm|2024|inmunetadvancingmultimodalintentdetectionviainformationbottleneckandmultisensoryprocessing": {
+"doi": "10.1145/3664647.3681623",
+"pdf": null,
+"title": "InMu-Net: Advancing Multi-modal Intent Detection via Information Bottleneck and Multi-sensory Processing"
+},
+"acmmm|2024|innerflearninginterpretableradiancefieldsforgeneralizable3dscenerepresentationandrendering": {
+"doi": "10.1145/3664647.3681393",
+"pdf": null,
+"title": "InNeRF: Learning Interpretable Radiance Fields for Generalizable 3D Scene Representation and Rendering"
+},
+"acmmm|2024|instancelevelpanoramicaudiovisualsaliencydetectionandranking": {},
+"acmmm|2024|insvpefficientinstancevisualpromptingfromimageitself": {},
+"acmmm|2024|integratingcontentsemanticsworldknowledgetodetectstressfromvideos": {},
+"acmmm|2024|integratingstickersintomultimodaldialoguesummarizationanoveldatasetandapproachforenhancingsocialmediainteraction": {},
+"acmmm|2024|interactivesegmentationbyconsideringfirstclickintentionalambiguity": {},
+"acmmm|2024|interpretablematchingofopticalsarimageviadynamicallyconditioneddiffusionmodels": {},
+"acmmm|2024|introducingcommonnullspaceofgradientsforgradientprojectionmethodsincontinuallearning": {},
+"acmmm|2024|investigatingconceptualblendingofadiffusionmodelforimprovingnonwordtoimagegeneration": {},
+"acmmm|2024|ittakestwoaccurategaitrecognitioninthewildviacrossgranularityalignment": {},
+"acmmm|2024|jointmotionmutuallearningforposeestimationinvideo": {
+"doi": "10.1145/3664647.3681179",
+"pdf": null,
+"title": "Joint-Motion Mutual Learning for Pose Estimation in Video"
+},
+"acmmm|2024|kebrknowledgeenhancedselfsupervisedbalancedrepresentationformultimodalsentimentanalysis": {},
+"acmmm|2024|labeltextaidedhierarchicalsemanticsminingforpanoramicactivityrecognition": {
+"doi": "10.1145/3664647.3681329",
+"pdf": null,
+"title": "Label Text-aided Hierarchical Semantics Mining for Panoramic Activity Recognition"
+},
+"acmmm|2024|lanecmktboostingmonocular3dlanedetectionwithcrossmodalknowledgetransfer": {
+"doi": "10.1145/3664647.3681038",
+"pdf": null,
+"title": "LaneCMKT: Boosting Monocular 3D Lane Detection with Cross-Modal Knowledge Transfer"
+},
+"acmmm|2024|lanevilbenchmarkingtherobustnessoflanedetectiontoenvironmentalillusions": {},
+"acmmm|2024|languagedriveninteractiveshadowdetection": {},
+"acmmm|2024|languageguidedvisualpromptcompensationformultimodalremotesensingimageclassificationwithmodalityabsence": {},
+"acmmm|2024|laplacianmatrixlearningforpointcloudattributecompressionwithternarysearchbasedadaptiveblockpartition": {},
+"acmmm|2024|largemultimodalitymodelassistedaigeneratedimagequalityassessment": {
+"doi": "10.1145/3664647.3681471",
+"pdf": null,
+"title": "Large Multi-modality Model Assisted AI-Generated Image Quality Assessment"
+},
+"acmmm|2024|largepointtogaussianmodelforimageto3dgeneration": {},
+"acmmm|2024|ldaaquadaptivequeryguidedupsamplingvialocaldeformableattention": {
+"doi": "10.1145/3664647.3680789",
+"pdf": null,
+"title": "LDA-AQU: Adaptive Query-guided Upsampling via Local Deformable Attention"
+},
+"acmmm|2024|learnablenegativeproposalsusingdualsignedcrossentropylossforweaklysupervisedvideomomentlocalization": {},
+"acmmm|2024|learningdualenhancedrepresentationforcontrastivemultiviewclustering": {},
+"acmmm|2024|learningfromconcealedlabels": {
+"doi": "10.1145/3664647.3680627",
+"pdf": null,
+"title": "Learning from Concealed Labels"
+},
+"acmmm|2024|learningfromdistinctionmitigatingbackdoorsusingalowcapacitymodel": {
+"doi": "10.1145/3664647.3680968",
+"pdf": null,
+"title": "Learning from Distinction: Mitigating Backdoors Using a Low-Capacity Model"
+},
+"acmmm|2024|learninggeometryconsistentneuralradiancefieldsfromsparseandunposedviews": {},
+"acmmm|2024|learninginorderasequentialstrategytolearninvariantfeaturesformultimodalsentimentanalysis": {
+"doi": "10.1145/3664647.3681056",
+"pdf": null,
+"title": "Learning in Order! A Sequential Strategy to Learn Invariant Features for Multimodal Sentiment Analysis"
+},
+"acmmm|2024|learningoptimalcombinationpatternsforlightweightstereoimagesuperresolution": {
+"doi": "10.1145/3664647.3680816",
+"pdf": null,
+"title": "Learning Optimal Combination Patterns for Lightweight Stereo Image Super-Resolution"
+},
+"acmmm|2024|learningrealisticsketchingadualagentreinforcementlearningapproach": {},
+"acmmm|2024|learningspectraldecompositedtokensfordomaingeneralizedsemanticsegmentation": {
+"doi": "10.1145/3664647.3680906",
+"pdf": null,
+"title": "Learning Spectral-Decomposited Tokens for Domain Generalized Semantic Segmentation"
+},
+"acmmm|2024|learningtocorrectionexplainablefeedbackgenerationforvisualcommonsensereasoningdistractor": {
+"doi": "10.1145/3664647.3681590",
+"pdf": null,
+"title": "Learning to Correction: Explainable Feedback Generation for Visual Commonsense Reasoning Distractor"
+},
+"acmmm|2024|learningtohandlelargeobstructionsinvideoframeinterpolation": {},
+"acmmm|2024|learningunknownsfromunknownsdiversifiednegativeprototypesgeneratorforfewshotopensetrecognition": {},
+"acmmm|2024|learningwithalignmentstacklingtheinterandintradomainshiftsforcrossmultidomainfacialexpressionrecognition": {},
+"acmmm|2024|letmefinishmysentencevideotemporalgroundingwithholistictextunderstanding": {},
+"acmmm|2024|leveragingknowledgeofmodalityexpertsforincompletemultimodallearning": {
+"doi": "10.1145/3664647.3681683",
+"pdf": null,
+"title": "Leveraging Knowledge of Modality Experts for Incomplete Multimodal Learning"
+},
+"acmmm|2024|leveragingrgbpressureforwholebodyhumantohumanoidmotionimitation": {},
+"acmmm|2024|leveragingweakcrossmodalguidanceforcoherencemodellingviaiterativelearning": {},
+"acmmm|2024|lidarnerfnovellidarviewsynthesisvianeuralradiancefields": {},
+"acmmm|2024|linkthiefcombininggeneralizedstructureknowledgewithnodesimilarityforlinkstealingattackagainstgnn": {
+"doi": "10.1145/3664647.3681381",
+"pdf": null,
+"title": "LinkThief: Combining Generalized Structure Knowledge with Node Similarity for Link Stealing Attack against GNN"
+},
+"acmmm|2024|listenformerresponsivelisteningheadgenerationwithnonautoregressivetransformers": {},
+"acmmm|2024|litegfmalightweightselfsupervisedmonoculardepthestimationframeworkforartifactsreductionviaguidedimagefiltering": {},
+"acmmm|2024|llavaultralargechineselanguageandvisionassistantforultrasound": {},
+"acmmm|2024|loformerlocalfrequencytransformerforimagedeblurring": {},
+"acmmm|2024|lovdlargeopenvocabularyobjectdetection": {},
+"acmmm|2024|lowrankpromptinteractionforcontinualvisionlanguageretrieval": {},
+"acmmm|2024|lumosoptimizinglive360degreevideoupstreamingviaspatialtemporalintegratedneuralenhancement": {
+"doi": "10.1145/3664647.3681305",
+"pdf": null,
+"title": "Lumos: Optimizing Live 360-degree Video Upstreaming via Spatial-Temporal Integrated Neural Enhancement"
+},
+"acmmm|2024|mageditlocalizedimageeditingincomplexscenariosviaunderlinemaskbasedunderlineattentionadjustedunderlineguidance": {},
+"acmmm|2024|magiccartoon3dposeandshapeestimationforbipedalcartooncharacters": {},
+"acmmm|2024|magicclothingcontrollablegarmentdrivenimagesynthesis": {},
+"acmmm|2024|magicfightpersonalizedmartialartscombatvideogeneration": {
+"doi": "10.1145/3664647.3680849",
+"pdf": null,
+"title": "MagicFight: Personalized Martial Arts Combat Video Generation"
+},
+"acmmm|2024|magicrethinkingdynamicconvolutiondesignformedicalimagesegmentation": {},
+"acmmm|2024|magicvfxvisualeffectssynthesisinjustminutes": {},
+"acmmm|2024|majlamodelagnosticjointlearningframeworkformusicsourceseparationandpitchestimation": {},
+"acmmm|2024|makeprivacyrenewablegeneratingprivacypreservingfacessupportingcancelablebiometricrecognition": {},
+"acmmm|2024|makinglargelanguagemodelsperformbetterinknowledgegraphcompletion": {},
+"acmmm|2024|mamba3denhancinglocalfeaturesfor3dpointcloudanalysisviastatespacemodel": {},
+"acmmm|2024|mambagestureenhancingcospeechgesturegenerationwithmambaanddisentangledmultimodalityfusion": {
+"doi": "10.1145/3664647.3680625",
+"pdf": null,
+"title": "MambaGesture: Enhancing Co-Speech Gesture Generation with Mamba and Disentangled Multi-Modality Fusion"
+},
+"acmmm|2024|mambatrackasimplebaselineformultipleobjecttrackingwithstatespacemodel": {
+"doi": "10.1145/3664647.3680944",
+"pdf": null,
+"title": "MambaTrack: A Simple Baseline for Multiple Object Tracking with State Space Model"
+},
+"acmmm|2024|mappingformerlearningcrossmodalfeaturemappingforvisibletoinfraredimagetranslation": {},
+"acmmm|2024|maskedsnakeattentionforfundusimagerestorationwithvesselpreservation": {},
+"acmmm|2024|materialseg3dsegmentingdensematerialsfrom2dpriorsfor3dassets": {},
+"acmmm|2024|maximizingfeaturedistributionvarianceforrobustneuralnetworks": {},
+"acmmm|2024|mb2cmultimodalbidirectionalcycleconsistencyforlearningrobustvisualneuralrepresentations": {},
+"acmmm|2024|mddrmultimodaldualattentionaggregationfordepressionrecognition": {},
+"acmmm|2024|medicalreportgenerationviamultimodalspatiotemporalfusion": {},
+"acmmm|2024|megasurfscalablelargesceneneuralsurfacereconstruction": {},
+"acmmm|2024|meshcentricgaussiansplattingforhumanavatarmodellingwithrealtimedynamicmeshreconstruction": {
+"doi": "10.1145/3664647.3680821",
+"pdf": null,
+"title": "Mesh-Centric Gaussian Splatting for Human Avatar Modelling with Real-time Dynamic Mesh Reconstruction"
+},
+"acmmm|2024|metadragonboatexploringpaddlingtechniquesofvirtualdragonboatinginametaversecampus": {},
+"acmmm|2024|micmrethinkingunsupervisedpretrainingforenhancedfewshotlearning": {
+"doi": "10.1145/3664647.3680647",
+"pdf": null,
+"title": "MICM: Rethinking Unsupervised Pretraining for Enhanced Few-shot Learning"
+},
+"acmmm|2024|minetweaklysupervisedcamouflagedobjectdetectionthroughmutualinteractionbetweenregionandedgecues": {
+"doi": "10.1145/3664647.3680891",
+"pdf": null,
+"title": "MiNet: Weakly-Supervised Camouflaged Object Detection through Mutual Interaction between Region and Edge Cues"
+},
+"acmmm|2024|mitigatecatastrophicrememberingviacontinualknowledgepurificationfornoisylifelongpersonreidentification": {},
+"acmmm|2024|mitigatingsampleselectionbiaswithrobustdomainadaptioninmultimediarecommendation": {},
+"acmmm|2024|mitigatingworldbiasesamultimodalmultiviewdebiasingframeworkforfakenewsvideodetection": {
+"doi": "10.1145/3664647.3681673",
+"pdf": null,
+"title": "Mitigating World Biases: A Multimodal Multi-View Debiasing Framework for Fake News Video Detection"
+},
+"acmmm|2024|mixedprototypecorrectionforcausalinferenceinmedicalimageclassification": {
+"doi": "10.1038/s41598-025-15920-x",
+"pdf": "https://www.nature.com/articles/s41598-025-15920-x.pdf",
+"title": "Mixed prototype correction for causal inference in medical image classification"
+},
+"acmmm|2024|mmheadtowardsfinegrainedmultimodal3dfacialanimation": {},
+"acmmm|2024|mmldmmultimodallatentdiffusionmodelforsoundingvideogeneration": {},
+"acmmm|2024|mobamixtureofbidirectionaladapterformultimodalsarcasmdetection": {},
+"acmmm|2024|modalenhancedsemanticmodelingforfinegrained3dhumanmotionretrieval": {},
+"acmmm|2024|modelingeventlevelcausalrepresentationforvideoclassification": {},
+"acmmm|2024|modelxraydetectingbackdooredmodelsviadecisionboundary": {
+"doi": "10.1145/3664647.3681075",
+"pdf": null,
+"title": "Model X-ray : Detecting Backdoored Models via Decision Boundary"
+},
+"acmmm|2024|monocularhumanobjectreconstructioninthewild": {},
+"acmmm|2024|mos2mixtureofscaleandshiftexpertsfortextonlyvideocaptioning": {},
+"acmmm|2024|movingcolorseamlessfusionoffinegrainedvideocolorenhancement": {
+"doi": "10.1145/3664647.3681130",
+"pdf": null,
+"title": "MovingColor: Seamless Fusion of Fine-grained Video Color Enhancement"
+},
+"acmmm|2024|mplugpaperowlscientificdiagramanalysiswiththemultimodallargelanguagemodel": {
+"doi": "10.1145/3664647.3681294",
+"pdf": null,
+"title": "mPLUG-PaperOwl: Scientific Diagram Analysis with the Multimodal Large Language Model"
+},
+"acmmm|2024|mtsnetjointfeatureadaptationandenhancementfortextguidedmultiviewmartianterrainsegmentation": {},
+"acmmm|2024|multicolorimagecolorizationbylearningfrommultiplecolorspaces": {
+"doi": "10.1145/3664647.3680726",
+"pdf": null,
+"title": "MultiColor: Image Colorization by Learning from Multiple Color Spaces"
+},
+"acmmm|2024|multigrainedcorrespondencelearningofaudiolanguagemodelsforfewshotaudiorecognition": {
+"doi": "10.1145/3664647.3681389",
+"pdf": null,
+"title": "Multi-grained Correspondence Learning of Audio-language Models for Few-shot Audio Recognition"
+},
+"acmmm|2024|multigranularityhandactiondetection": {
+"doi": "10.1145/3664647.3680723",
+"pdf": null,
+"title": "Multi-Granularity Hand Action Detection"
+},
+"acmmm|2024|multihateclipamultilingualbenchmarkdatasetforhatefulvideodetectiononyoutubeandbilibili": {},
+"acmmm|2024|multiinstancemultilabellearningfortextmotionretrieval": {},
+"acmmm|2024|multilabellearningwithblockdiagonallabels": {},
+"acmmm|2024|multimodalautoregressivemodelingviavisualtokens": {
+"doi": "10.1145/3664647.3681685",
+"pdf": null,
+"title": "Multi-modal Auto-regressive Modeling via Visual Tokens"
+},
+"acmmm|2024|multimodalawaremultiintentionlearningforrecommendation": {},
+"acmmm|2024|multimodalcontextualinteractionsofentitiesamodalitycircularfusionapproachforlinkprediction": {
+"doi": "10.1145/3664647.3681696",
+"pdf": null,
+"title": "Multimodal Contextual Interactions of Entities: A Modality Circular Fusion Approach for Link Prediction"
+},
+"acmmm|2024|multimodaldenoisingdiffusionpretrainingforwholeslideimageclassification": {},
+"acmmm|2024|multimodaldiffusionmodelforrecommendation": {},
+"acmmm|2024|multimodalemotionrecognitioncalibrationinconversations": {},
+"acmmm|2024|multimodalfusionviahypergraphautoencoderandcontrastivelearningforemotionrecognitioninconversation": {
+"doi": "10.1145/3664647.3681633",
+"pdf": null,
+"title": "Multimodal Fusion via Hypergraph Autoencoder and Contrastive Learning for Emotion Recognition in Conversation"
+},
+"acmmm|2024|multimodalinductiveframeworkfortextvideoretrieval": {},
+"acmmm|2024|multimodalinplaceprompttuningforopensetobjectdetection": {
+"doi": "10.1145/3664647.3681275",
+"pdf": null,
+"title": "Multimodal Inplace Prompt Tuning for Open-set Object Detection"
+},
+"acmmm|2024|multimodalitycolearningforefficientskeletonbasedactionrecognition": {
+"doi": "10.1145/3664647.3681015",
+"pdf": null,
+"title": "Multi-Modality Co-Learning for Efficient Skeleton-based Action Recognition"
+},
+"acmmm|2024|multimodalllmenhancedcrosslingualcrossmodalretrieval": {
+"doi": "10.1145/3664647.3680886",
+"pdf": null,
+"title": "Multimodal LLM Enhanced Cross-lingual Cross-modal Retrieval"
+},
+"acmmm|2024|multimodallowlightimageenhancementwithdepthinformation": {},
+"acmmm|2024|multimodalphysiologicalsignalsrepresentationlearningviamultiscalecontrastingfordepressionrecognition": {},
+"acmmm|2024|multimodalunlearnableexamplesprotectingdataagainstmultimodalcontrastivelearning": {},
+"acmmm|2024|multiscaleanddetailenhancedsegmentanythingmodelforsalientobjectdetection": {},
+"acmmm|2024|multiviewfeatureextractionviatunablepromptsisenoughforimagemanipulationlocalization": {
+"doi": "10.1145/3664647.3681137",
+"pdf": null,
+"title": "Multi-view Feature Extraction via Tunable Prompts is Enough for Image Manipulation Localization"
+},
+"acmmm|2024|multiviewselfsupervisedcontrastivelearningformultivariatetimeseries": {},
+"acmmm|2024|muscatamultimodalmusiccollectionforautomatictranscriptionofrealrecordingsandimagescores": {},
+"acmmm|2024|mvpbevmultiviewperspectiveimagegenerationfrombevwithtesttimecontrollabilityandgeneralizability": {},
+"acmmm|2024|mvpnetmultiviewdepthimageguidedcrossmodaldistillationnetworkforpointcloudupsampling": {},
+"acmmm|2024|naturallanguageinducedadversarialimages": {},
+"acmmm|2024|neighbordoesmatterglobalpositivenegativesamplingforvisionlanguagepretraining": {},
+"acmmm|2024|newjobnewgendermeasuringthesocialbiasinimagegenerationmodels": {},
+"acmmm|2024|nonoverlappedmultiviewweaklabellearningguidedbymultiplecorrelations": {
+"doi": "10.1145/3664647.3680913",
+"pdf": null,
+"title": "Non-Overlapped Multi-View Weak-Label Learning Guided by Multiple Correlations"
+},
+"acmmm|2024|nonuniformtimestepsamplingtowardsfasterdiffusionmodeltraining": {},
+"acmmm|2024|notallfrequenciesarecreatedequaltowardsadynamicfusionoffrequenciesintimeseriesforecasting": {
+"doi": "10.1145/3664647.3681210",
+"pdf": null,
+"title": "Not All Frequencies Are Created Equal: Towards a Dynamic Fusion of Frequencies in Time-Series Forecasting"
+},
+"acmmm|2024|notallpairsareequalhierarchicallearningforaverageprecisionorientedvideoretrieval": {},
+"acmmm|2024|novachartalargescaledatasettowardschartunderstandingandgenerationofmultimodallargelanguagemodels": {},
+"acmmm|2024|objbluracurriculumlearningapproachwithprogressiveobjectlevelblurringforimprovedlayouttoimagegeneration": {
+"doi": "10.1145/3664647.3680742",
+"pdf": null,
+"title": "ObjBlur: A Curriculum Learning Approach With Progressive Object-Level Blurring for Improved Layout-to-Image Generation"
+},
+"acmmm|2024|objectlevelpseudo3dliftingfordistanceawaretracking": {
+"doi": "10.1145/3664647.3680783",
+"pdf": null,
+"title": "Object-Level Pseudo-3D Lifting for Distance-Aware Tracking"
+},
+"acmmm|2024|observebeforegenerateemotioncauseawarevideocaptionformultimodalemotioncausegenerationinconversations": {},
+"acmmm|2024|omnistitchdepthawarestitchingframeworkforomnidirectionalvisionwithmultiplecameras": {},
+"acmmm|2024|onechartpurifythechartstructuralextractionviaoneauxiliarytoken": {
+"doi": "10.1145/3664647.3681167",
+"pdf": null,
+"title": "OneChart: Purify the Chart Structural Extraction via One Auxiliary Token"
+},
+"acmmm|2024|oneshotbutnotdegradedfederatedlearning": {
+"doi": "10.1145/3664647.3680715",
+"pdf": null,
+"title": "One-shot-but-not-degraded Federated Learning"
+},
+"acmmm|2024|oneshotincontextpartsegmentation": {},
+"acmmm|2024|oneshotsequentialfederatedlearningfornoniiddatabyenhancinglocalmodeldiversity": {},
+"acmmm|2024|ontheflypointfeaturerepresentationforpointcloudsanalysis": {},
+"acmmm|2024|openavemovingtowardsopensetaudiovisualeventlocalization": {
+"doi": "10.1145/3664647.3681232",
+"pdf": null,
+"title": "OpenAVE: Moving towards Open Set Audio-Visual Event Localization"
+},
+"acmmm|2024|opensetvideobasedfacialexpressionrecognitionwithhumanexpressionsensitiveprompting": {},
+"acmmm|2024|openvocabularyaudiovisualsemanticsegmentation": {},
+"acmmm|2024|openvocabularyvideoscenegraphgenerationviaunionawaresemanticalignment": {
+"doi": "10.1145/3664647.3681061",
+"pdf": null,
+"title": "Open-Vocabulary Video Scene Graph Generation via Union-aware Semantic Alignment"
+},
+"acmmm|2024|opticalflowguided6dofobjectposetrackingwithaneventcamera": {
+"doi": "10.1145/3664647.3680992",
+"pdf": null,
+"title": "Optical Flow-Guided 6DoF Object Pose Tracking with an Event Camera"
+},
+"acmmm|2024|osnerfondemandsemanticneuralradiancefieldsforfastandrobust3dobjectreconstruction": {},
+"acmmm|2024|overcomingspatialtemporalcatastrophicforgettingforfederatedclassincrementallearning": {
+"doi": "10.1145/3664647.3681384",
+"pdf": null,
+"title": "Overcoming Spatial-Temporal Catastrophic Forgetting for Federated Class-Incremental Learning"
+},
+"acmmm|2024|p2samprobabilisticallypromptedsamsareefficientsegmentatorforambiguousmedicalimages": {
+"doi": "10.1145/3664647.3680628",
+"pdf": null,
+"title": "P 2 SAM: Probabilistically Prompted SAMs Are Efficient Segmentator for Ambiguous Medical Images"
+},
+"acmmm|2024|pairpredenosingaugmentedimageretrievalmodelfordefendingadversarialpatches": {},
+"acmmm|2024|panosentapanopticsextupleextractionbenchmarkformultimodalconversationalaspectbasedsentimentanalysis": {
+"doi": "10.1145/3664647.3680705",
+"pdf": null,
+"title": "PanoSent: A Panoptic Sextuple Extraction Benchmark for Multimodal Conversational Aspect-based Sentiment Analysis"
+},
+"acmmm|2024|parameterefficientcomplementaryexpertlearningforlongtailedvisualrecognition": {
+"doi": "10.1145/3664647.3680799",
+"pdf": null,
+"title": "Parameter-Efficient Complementary Expert Learning for Long-Tailed Visual Recognition"
+},
+"acmmm|2024|partlevelreconstructionforselfsupervisedcategorylevel6dobjectposeestimationwithcoarsetofinecorrespondenceoptimization": {},
+"acmmm|2024|pathuppatchwisetimesteptrackingformulticlasslargepathologyimagesynthesisingdiffusionmodel": {
+"doi": "10.1145/3664647.3681295",
+"pdf": null,
+"title": "PathUp: Patch-wise Timestep Tracking for Multi-class Large Pathology Image Synthesising Diffusion Model"
+},
+"acmmm|2024|pbicultrahighdefinitionimagedemoireingviapatchbilateralcompensation": {},
+"acmmm|2024|pc2pseudoclassificationbasedpseudocaptioningfornoisycorrespondencelearningincrossmodalretrieval": {
+"doi": "10.1145/3664647.3680860",
+"pdf": null,
+"title": "PC 2 : Pseudo-Classification Based Pseudo-Captioning for Noisy Correspondence Learning in Cross-Modal Retrieval"
+},
+"acmmm|2024|peanadiffusionbasedpriorenhancedattentionnetworkforscenetextimagesuperresolution": {},
+"acmmm|2024|peneounifyinglineextractionlinegroupingandentitylinkingforendtoenddocumentpairextraction": {},
+"acmmm|2024|perceivebeforerespondimprovingstickerresponseselectionbyemotiondistillationandhardmining": {
+"doi": "10.1145/3664647.3680987",
+"pdf": null,
+"title": "Perceive before Respond: Improving Sticker Response Selection by Emotion Distillation and Hard Mining"
+},
+"acmmm|2024|perceplieanewpathtoperceptuallowlightimageenhancement": {},
+"acmmm|2024|perceptualdistortionbalancedimagesuperresolutionisamultiobjectiveoptimizationproblem": {},
+"acmmm|2024|perfrdiffpersonalisedweighteditingformultipleappropriatefacialreactiongeneration": {
+"doi": "10.1145/3664647.3680752",
+"pdf": null,
+"title": "PerFRDiff: Personalised Weight Editing for Multiple Appropriate Facial Reaction Generation"
+},
+"acmmm|2024|pffaaprototypebasedfeatureandfrequencyalterationattackforsemanticsegmentation": {},
+"acmmm|2024|pickanddrawtrainingfreesemanticguidancefortexttoimagepersonalization": {},
+"acmmm|2024|pimtphysicsbasedinteractivemotiontransitionforhybridcharacteranimation": {},
+"acmmm|2024|pixelfadeprivacypreservingpersonreidentificationwithnoiseguidedprogressivereplacement": {},
+"acmmm|2024|placiddreameradvancingharmonyintextto3dgeneration": {},
+"acmmm|2024|pointcloudreconstructionisinsufficienttolearn3drepresentations": {
+"doi": "10.1145/3664647.3680890",
+"pdf": null,
+"title": "Point Cloud Reconstruction Is Insufficient to Learn 3D Representations"
+},
+"acmmm|2024|pointgccuniversalselfsupervised3dscenepretrainingviageometrycolorcontrast": {},
+"acmmm|2024|portraitshadowremovalviaselfexemplarilluminationequalization": {
+"doi": "10.1145/3664647.3681000",
+"pdf": null,
+"title": "Portrait Shadow Removal via Self-Exemplar Illumination Equalization"
+},
+"acmmm|2024|pragprogressiveretrievalaugmentedgenerationforplanningonembodiedeverydaytask": {},
+"acmmm|2024|predictingtheunseenanoveldatasetforhiddenintentionlocalizationinpreabnormalanalysis": {},
+"acmmm|2024|primecomposerfasterprogressivelycombineddiffusionforimagecompositionwithattentionsteering": {},
+"acmmm|2024|priorknowledgeintegrationviallmencodingandpseudoeventregulationforvideomomentretrieval": {},
+"acmmm|2024|priormetadatadrivenrawreconstructioneliminatingtheneedforperimagemetadata": {},
+"acmmm|2024|prismprogressivedependencymaximizationforscaleinvariantimagematching": {
+"doi": "10.1145/3664647.3681209",
+"pdf": null,
+"title": "PRISM: PRogressive dependency maxImization for Scale-invariant image Matching"
+},
+"acmmm|2024|privategradientestimationisusefulforgenerativemodeling": {},
+"acmmm|2024|proactivedeepfakedetectionviatrainingfreelandmarkperceptualwatermarks": {},
+"acmmm|2024|probabilisticdistillationtransformermodellinguncertaintiesforvisualabductivereasoning": {},
+"acmmm|2024|probabilisticvisionlanguagerepresentationforweaklysupervisedtemporalactionlocalization": {},
+"acmmm|2024|product2imgpromptfreeecommerceproductbackgroundgenerationwithdiffusionmodelandselfimprovedlmm": {},
+"acmmm|2024|progressivelocalandnonlocalinteractivenetworkswithdeeplydiscriminativetrainingforimagederaining": {},
+"acmmm|2024|progressivepointclouddenoisingwithcrossstagecrosscoderadaptiveedgegraphconvolutionnetwork": {},
+"acmmm|2024|prompt2posterautomaticallyartisticchinesepostercreationfrompromptonly": {},
+"acmmm|2024|promptguidedimageadaptiveneuralimplicitlookuptablesforinterpretableimageenhancement": {},
+"acmmm|2024|promptingtoadaptfoundationalsegmentationmodels": {},
+"acmmm|2024|prototypeguideddualtransformerreasoningforvideoindividualcounting": {
+"doi": "10.1145/3664647.3681211",
+"pdf": null,
+"title": "Prototype-Guided Dual-Transformer Reasoning for Video Individual Counting"
+},
+"acmmm|2024|prtgsprecomputedradiancetransferofgaussiansplatsforrealtimehighqualityrelighting": {
+"doi": "10.1145/3664647.3680893",
+"pdf": null,
+"title": "PRTGS: Precomputed Radiance Transfer of Gaussian Splats for Real-Time High-Quality Relighting"
+},
+"acmmm|2024|psttlprototypebasedsoftlabelsandtesttimelearningforfewshotobjectdetection": {
+"doi": "10.1145/3664647.3681176",
+"pdf": null,
+"title": "PS-TTL: Prototype-based Soft-labels and Test-Time Learning for Few-shot Object Detection"
+},
+"acmmm|2024|ptsbenchacomprehensiveposttrainingsparsitybenchmarktowardsalgorithmsandmodels": {},
+"acmmm|2024|qncdquantizationnoisecorrectionfordiffusionmodels": {},
+"acmmm|2024|qsnnsquantizedspikingneuralnetworks": {},
+"acmmm|2024|querymatchaquerybasedcontrastivelearningframeworkforweaklysupervisedvisualgrounding": {},
+"acmmm|2024|qvdposttrainingquantizationforvideodiffusionmodels": {},
+"acmmm|2024|r2sfdimprovingsingleimagereflectionremovalusingsemanticfeaturedictionary": {},
+"acmmm|2024|r4dplanesremappingplanesfornovelviewsynthesisandselfsuperviseddecouplingofmonocularvideos": {
+"doi": "10.1145/3664647.3681281",
+"pdf": null,
+"title": "R4D-planes: Remapping Planes For Novel View Synthesis and Self-Supervised Decoupling of Monocular Videos"
+},
+"acmmm|2024|rainmambaenhancedlocalitylearningwithstatespacemodelsforvideoderaining": {},
+"acmmm|2024|rainyscapeunsupervisedrainyscenereconstructionusingdecoupledneuralrendering": {
+"doi": "10.1145/3664647.3681290",
+"pdf": null,
+"title": "RainyScape: Unsupervised Rainy Scene Reconstruction using Decoupled Neural Rendering"
+},
+"acmmm|2024|rateawarecompressionfornerfbasedvolumetricvideo": {
+"doi": "10.1145/3664647.3680970",
+"pdf": null,
+"title": "Rate-aware Compression for NeRF-based Volumetric Video"
+},
+"acmmm|2024|ravssrobustaudiovisualspeechseparationinmultispeakerscenarioswithmissingvisualcues": {
+"doi": "10.1145/3664647.3681261",
+"pdf": null,
+"title": "RAVSS: Robust Audio-Visual Speech Separation in Multi-Speaker Scenarios with Missing Visual Cues"
+},
+"acmmm|2024|rayformerimprovingquerybasedmulticamera3dobjectdetectionviaraycentricstrategies": {
+"doi": "10.1145/3664647.3681103",
+"pdf": null,
+"title": "RayFormer: Improving Query-Based Multi-Camera 3D Object Detection via Ray-Centric Strategies"
+},
+"acmmm|2024|rcaregionconditionedadaptationforvisualabductivereasoning": {
+"doi": "10.1145/3664647.3681244",
+"pdf": null,
+"title": "RCA: Region Conditioned Adaptation for Visual Abductive Reasoning"
+},
+"acmmm|2024|rdlnetanovelandaccuraterealworlddocumentlocalizationmethod": {},
+"acmmm|2024|realisticfullbodymotiongenerationfromsparsetrackingwithstatespacemodel": {},
+"acmmm|2024|realtimeparameterevaluationofhighspeedmicrofluidicdropletsusingcontinuousspikestreams": {},
+"acmmm|2024|reasonandexecutepromptingenhancingmultimodallargelanguagemodelsforsolvinggeometryquestions": {},
+"acmmm|2024|reconstructingunderstandingandanalyzingrelieftypeculturalheritagefromasingleoldphoto": {},
+"acmmm|2024|recordreasoningandcorrectingdiffusionforhoigeneration": {},
+"acmmm|2024|recosanovelbenchmarkforcrossmodalimagetextretrievalincomplexreallifescenarios": {
+"doi": "10.1145/3664647.3681671",
+"pdf": null,
+"title": "ReCoS: A Novel Benchmark for Cross-Modal Image-Text Retrieval in Complex Real-Life Scenarios"
+},
+"acmmm|2024|refmask3dlanguageguidedtransformerfor3dreferringsegmentation": {
+"doi": "10.1145/3664647.3680998",
+"pdf": null,
+"title": "RefMask3D: Language-Guided Transformer for 3D Referring Segmentation"
+},
+"acmmm|2024|refscalemultitemporalassistedimagerescalinginrepetitiveobservationscenarios": {
+"doi": "10.1145/3664647.3681254",
+"pdf": null,
+"title": "RefScale: Multi-temporal Assisted Image Rescaling in Repetitive Observation Scenarios"
+},
+"acmmm|2024|regionalattentionforshadowremoval": {},
+"acmmm|2024|regularizedcontrastivepartialmultiviewoutlierdetection": {},
+"acmmm|2024|relationaldiffusiondistillationforefficientimagegeneration": {},
+"acmmm|2024|reliablemodelwatermarkingdefendingagainsttheftwithoutcompromisingonevasion": {
+"doi": "10.1145/3664647.3681610",
+"pdf": null,
+"title": "Reliable Model Watermarking: Defending against Theft without Compromising on Evasion"
+},
+"acmmm|2024|relsceneabenchmarkandbaselineforspatialrelationsintextdriven3dscenegeneration": {},
+"acmmm|2024|reproducingthepastadatasetforbenchmarkinginscriptionrestoration": {
+"doi": "10.1145/3664647.3680587",
+"pdf": null,
+"title": "Reproducing the Past: A Dataset for Benchmarking Inscription Restoration"
+},
+"acmmm|2024|resistingoversmoothingingraphneuralnetworksviadualdimensionaldecoupling": {
+"doi": "10.1145/3664647.3681204",
+"pdf": null,
+"title": "Resisting Over-Smoothing in Graph Neural Networks via Dual-Dimensional Decoupling"
+},
+"acmmm|2024|restoringrealworlddegradedeventsimprovesdeblurringquality": {
+"doi": "10.1145/3664647.3680714",
+"pdf": null,
+"title": "Restoring Real-World Degraded Events Improves Deblurring Quality"
+},
+"acmmm|2024|resvrjointrescalingandviewportrenderingofomnidirectionalimages": {},
+"acmmm|2024|rethinkingtheeffectofuninformativeclassnameinpromptlearning": {},
+"acmmm|2024|rethinkingtheoneshotobjectdetectioncrossdomainobjectsearch": {},
+"acmmm|2024|retomevarecursivetokenmergingforvideodiffusionbasedunrestrictedadversarialattack": {},
+"acmmm|2024|reversedintimeanoveltemporalemphasizedbenchmarkforcrossmodalvideotextretrieval": {},
+"acmmm|2024|revisitingknowledgetracingasimpleandpowerfulmodel": {},
+"acmmm|2024|revisitingunsupervisedtemporalactionlocalizationtheprimacyofhighqualityactionnessandpseudolabels": {},
+"acmmm|2024|rewiterealisticwideangleandtelephotodualcamerafusiondatasetviabeamsplittercamerarig": {
+"doi": "10.1145/3664647.3680611",
+"pdf": null,
+"title": "ReWiTe: Realistic Wide-angle and Telephoto Dual Camera Fusion Dataset via Beam Splitter Camera Rig"
+},
+"acmmm|2024|rhkhrelationalhypergraphneuralnetworkforlinkpredictiononnaryknowledgehypergraph": {},
+"acmmm|2024|robustcontrastivecrossmodalhashingwithnoisylabels": {
+"doi": "10.1145/3664647.3680564",
+"pdf": null,
+"title": "Robust Contrastive Cross-modal Hashing with Noisy Labels"
+},
+"acmmm|2024|robustfaceadaptiveminingofnoiseandhardsamplesforrobustfacerecognitions": {},
+"acmmm|2024|robustmultimodalsentimentanalysisofimagetextpairsbydistributionbasedfeaturerecoveryandfusion": {},
+"acmmm|2024|robustprototypecompletionforincompletemultiviewclustering": {},
+"acmmm|2024|robustvariationalcontrastivelearningforpartiallyviewunalignedclustering": {},
+"acmmm|2024|rocorobustcooperativeperceptionbyiterativeobjectmatchingandposeadjustment": {},
+"acmmm|2024|rsnnrecurrentspikingneuralnetworksfordynamicspatialtemporalinformationprocessing": {
+"doi": "10.1145/3664647.3680573",
+"pdf": null,
+"title": "RSNN: Recurrent Spiking Neural Networks for Dynamic Spatial-Temporal Information Processing"
+},
+"acmmm|2024|s2tdfacereconstructadetailed3dfacewithcontrollabletexturefromasinglesketch": {},
+"acmmm|2024|safesdsafeandtraceablestablediffusionwithtextprompttriggerforinvisiblegenerativewatermarking": {
+"doi": "10.1145/3664647.3681418",
+"pdf": null,
+"title": "Safe-SD: Safe and Traceable Stable Diffusion with Text Prompt Trigger for Invisible Generative Watermarking"
+},
+"acmmm|2024|sammilaspatialcontextualawaremultipleinstancelearningapproachforwholeslideimageclassification": {
+"doi": "10.1145/3664647.3681534",
+"pdf": null,
+"title": "SAM-MIL: A Spatial Contextual Aware Multiple Instance Learning Approach for Whole Slide Image Classification"
+},
+"acmmm|2024|sarslamselfattentiverenderingbasedslamwithneuralpointcloudencoding": {},
+"acmmm|2024|sat3dimagedrivensemanticattributetransferin3d": {},
+"acmmm|2024|satostabletexttomotionframework": {
+"doi": "10.1145/3664647.3681034",
+"pdf": null,
+"title": "SATO: Stable Text-to-Motion Framework"
+},
+"acmmm|2024|satposeimprovingmonocular3dposeestimationwithspatialawaregroundtactility": {
+"doi": "10.1145/3664647.3681654",
+"pdf": null,
+"title": "SATPose: Improving Monocular 3D Pose Estimation with Spatial-aware Ground Tactility"
+},
+"acmmm|2024|scalablemultiviewunsupervisedfeatureselectionwithstructurelearningandfusion": {
+"doi": "10.1145/3664647.3681223",
+"pdf": null,
+"title": "Scalable Multi-view Unsupervised Feature Selection with Structure Learning and Fusion"
+},
+"acmmm|2024|scalablesuperresolutionneuraloperator": {},
+"acmmm|2024|scantd360scanpathpredictionbasedontimeseriesdiffusion": {},
+"acmmm|2024|sceneexpanderrealtimescenesynthesisforinteractivefloorplanediting": {
+"doi": "10.1145/3664647.3680798",
+"pdf": null,
+"title": "SceneExpander: Real-Time Scene Synthesis for Interactive Floor Plan Editing"
+},
+"acmmm|2024|scenephotographerobjectorientedphotographyforresidentialscenes": {},
+"acmmm|2024|scorebasedimagetoimagebrownianbridge": {},
+"acmmm|2024|screenabenchmarkforsituatedconversationalrecommendation": {},
+"acmmm|2024|sedssemanticallyenhanceddualstreamencoderforsignlanguageretrieval": {
+"doi": "10.1145/3664647.3681237",
+"pdf": null,
+"title": "SEDS: Semantically Enhanced Dual-Stream Encoder for Sign Language Retrieval"
+},
+"acmmm|2024|seeingbeyondwordsmultimodalaspectlevelcomplaintdetectioninecommercevideos": {},
+"acmmm|2024|selectionandreconstructionofkeylocalsanovelspecificdomainimagetextretrievalmethod": {},
+"acmmm|2024|selectivevisionlanguagesubspaceprojectionforfewshotclip": {
+"doi": "10.1145/3664647.3680885",
+"pdf": null,
+"title": "Selective Vision-Language Subspace Projection for Few-shot CLIP"
+},
+"acmmm|2024|selfadaptivefinegrainedmultimodaldataaugmentationforsemisupervisedmutimodalcoreferenceresolution": {},
+"acmmm|2024|selfderivedknowledgegraphcontrastivelearningforrecommendation": {},
+"acmmm|2024|selfsupervisedemotionrepresentationdisentanglementforspeechpreservingfacialexpressionmanipulation": {},
+"acmmm|2024|selfsupervisedvisualpreferencealignment": {},
+"acmmm|2024|semanticawareandqualityawareinteractionnetworkforblindvideoqualityassessment": {},
+"acmmm|2024|semanticawarejustnoticeabledifferencesforvvccompressedtextscreencontentimages": {},
+"acmmm|2024|semanticcodebooklearningfordynamicrecommendationmodels": {
+"doi": "10.1145/3664647.3680574",
+"pdf": null,
+"title": "Semantic Codebook Learning for Dynamic Recommendation Models"
+},
+"acmmm|2024|semanticdistillationfromneighborhoodforcomposedimageretrieval": {},
+"acmmm|2024|semgirsemanticguidedimageregenerationbasedmethodforaigeneratedimagedetectionandattribution": {},
+"acmmm|2024|semisupervisedcamouflagedobjectdetectionfromnoisydata": {},
+"acmmm|2024|semisupervisedvisibleinfraredpersonreidentificationviamodalityunificationandconfidenceguidance": {},
+"acmmm|2024|semnftasemanticallyenhanceddecentralizedmiddlewarefordigitalassetimmortality": {},
+"acmmm|2024|sentimentorientedsarcasmintegrationeffectiveenhancementofvideosentimentanalysiswithsarcasmassistance": {},
+"acmmm|2024|sfpspuriousfeaturetargetedpruningforoutofdistributiongeneralization": {
+"doi": "10.1145/3664647.3680969",
+"pdf": null,
+"title": "SFP: Spurious Feature-Targeted Pruning for Out-of-Distribution Generalization"
+},
+"acmmm|2024|shapleyvaluebasedcontrastivealignmentformultimodalinformationextraction": {},
+"acmmm|2024|siaovdshapeinvariantadapterforbridgingtheimageregiongapinopenvocabularydetection": {},
+"acmmm|2024|sibivitbinarizingvisiontransformerswithspatialinteraction": {},
+"acmmm|2024|siformerfeatureisolatedtransformerforefficientskeletonbasedsignlanguagerecognition": {},
+"acmmm|2024|simpliguardrobustmeshsimplificationinthewild": {},
+"acmmm|2024|sirlutsimulatedinfraredfusionguidedimageadaptive3dlookuptablesforlightweightimageenhancement": {
+"doi": "10.1145/3664647.3680918",
+"pdf": null,
+"title": "SIRLUT: Simulated Infrared Fusion Guided Image-adaptive 3D Lookup Tables for Lightweight Image Enhancement"
+},
+"acmmm|2024|sleepmgmultimodalgeneralizablesleepstagingwithintermodalbalanceofclassificationanddomaindiscrimination": {},
+"acmmm|2024|smartselfweightedmultimodalfusionfordiagnosticsofneurodegenerativedisorders": {},
+"acmmm|2024|sniffingthreateningopenworldobjectsinautonomousdrivingbyopenvocabularymodels": {},
+"acmmm|2024|soapenhancingspatiotemporalrelationandmotioninformationcapturingforfewshotactionrecognition": {
+"doi": "10.1145/3664647.3681062",
+"pdf": null,
+"title": "SOAP: Enhancing Spatio-Temporal Relation and Motion Information Capturing for Few-Shot Action Recognition"
+},
+"acmmm|2024|soilcontrastivesecondorderinterestlearningformultimodalrecommendation": {
+"doi": "10.1145/3664647.3681207",
+"pdf": null,
+"title": "SOIL: Contrastive Second-Order Interest Learning for Multimodal Recommendation"
+},
+"acmmm|2024|sparseformerdetectingobjectsinhrwshotsviasparsevisiontransformer": {
+"doi": "10.1145/3664647.3681043",
+"pdf": null,
+"title": "SparseFormer: Detecting Objects in HRW Shots via Sparse Vision Transformer"
+},
+"acmmm|2024|sparseinteractionsparsesemanticguidanceforradarandcamera3dobjectdetection": {},
+"acmmm|2024|sparsequerydenseenhancing3dobjectdetectionwithpseudopoints": {},
+"acmmm|2024|spatialtemporalcontextmodelforremotesensingimagerycompression": {},
+"acmmm|2024|spatiotemporalfinegrainedvideodescriptionforshortvideos": {
+"doi": "10.1145/3664647.3681333",
+"pdf": null,
+"title": "Spatiotemporal Fine-grained Video Description for Short Videos"
+},
+"acmmm|2024|spatiotemporalgraphguidedmultimodalnetworkforlivestreamingproductretrieval": {},
+"acmmm|2024|specgaussianwithlatentfeaturesahighqualitymodelingoftheviewdependentappearancefor3dgaussiansplatting": {},
+"acmmm|2024|speecheeanovelbenchmarkforspeecheventextraction": {
+"doi": "10.1145/3664647.3680669",
+"pdf": null,
+"title": "SpeechEE: A Novel Benchmark for Speech Event Extraction"
+},
+"acmmm|2024|speechreconstructionfromsilentlipandtonguearticulationbydiffusionmodelsandtextguidedpseudotargetgeneration": {},
+"acmmm|2024|spikegs3dgaussiansplattingfromspikestreamswithhighspeedcameramotion": {},
+"acmmm|2024|stablemofusiontowardsrobustandefficientdiffusionbasedmotiongenerationframework": {
+"doi": "10.1145/3664647.3681657",
+"pdf": null,
+"title": "StableMoFusion: Towards Robust and Efficient Diffusion-based Motion Generation Framework"
+},
+"acmmm|2024|starvpimprovinglongtermviewportpredictionin360videosviaspacealignedandtimevaryingfusion": {},
+"acmmm|2024|stayfocusedisallyouneedforadversarialrobustness": {},
+"acmmm|2024|streamableportraitvideoeditingwithprobabilisticpixelcorrespondence": {},
+"acmmm|2024|studentorientedteacherknowledgerefinementforknowledgedistillation": {
+"doi": "10.1145/3664647.3680595",
+"pdf": null,
+"title": "Student-Oriented Teacher Knowledge Refinement for Knowledge Distillation"
+},
+"acmmm|2024|stylizedfacepointfaciallandmarkdetectionforstylizedcharacters": {},
+"acmmm|2024|subjectiveandobjectivequalityofexperienceassessmentfor3dtalkingheads": {
+"doi": "10.1145/3664647.3680964",
+"pdf": null,
+"title": "Subjective and Objective Quality-of-Experience Assessment for 3D Talking Heads"
+},
+"acmmm|2024|superpixelbasedefficientsamplingforlearningneuralfieldsfromlargeinput": {
+"doi": "10.1145/3664647.3681299",
+"pdf": null,
+"title": "Superpixel-based Efficient Sampling for Learning Neural Fields from Large Input"
+},
+"acmmm|2024|suppressinguncertaintiesindegradationestimationforblindsuperresolution": {
+"doi": "10.1145/3664647.3681439",
+"pdf": null,
+"title": "Suppressing Uncertainties in Degradation Estimation for Blind Super-Resolution"
+},
+"acmmm|2024|sustainableselfevolutionadversarialtraining": {},
+"acmmm|2024|swaricalanintegratedhierarchicalapproachtolocalizingflyinglightspecks": {
+"doi": "10.1145/3664647.3681080",
+"pdf": null,
+"title": "Swarical: An Integrated Hierarchical Approach to Localizing Flying Light Specks"
+},
+"acmmm|2024|synctalkliphighlysynchronizedlipreadablespeakergenerationwithmultitasklearning": {
+"doi": "10.1145/3664647.3681386",
+"pdf": null,
+"title": "SyncTalklip: Highly Synchronized Lip-Readable Speaker Generation with Multi-Task Learning"
+},
+"acmmm|2024|synopgroundalargescaledatasetformultiparagraphvideogroundingfromtvdramasandsynopses": {
+"doi": "10.1145/3664647.3681042",
+"pdf": null,
+"title": "SynopGround: A Large-Scale Dataset for Multi-Paragraph Video Grounding from TV Dramas and Synopses"
+},
+"acmmm|2024|t2vindexeragenerativevideoindexerforefficienttextvideoretrieval": {
+"doi": "10.1145/3664647.3680673",
+"pdf": null,
+"title": "T2VIndexer: A Generative Video Indexer for Efficient Text-Video Retrieval"
+},
+"acmmm|2024|tagtreeguidedmultigrainedalignmentformultidomainshortvideorecommendation": {
+"doi": "10.1145/3664647.3681692",
+"pdf": null,
+"title": "Tag Tree-Guided Multi-grained Alignment for Multi-Domain Short Video Recommendation"
+},
+"acmmm|2024|tango2aligningdiffusionbasedtexttoaudiogenerativemodelsthroughdirectpreferenceoptimization": {},
+"acmmm|2024|taskadaptertaskspecificadaptationofimagemodelsforfewshotactionrecognition": {},
+"acmmm|2024|taskinteractionfreemultitasklearningwithefficienthierarchicalfeaturerepresentation": {
+"doi": "10.1145/3664647.3681183",
+"pdf": null,
+"title": "Task-Interaction-Free Multi-Task Learning with Efficient Hierarchical Feature Representation"
+},
+"acmmm|2024|taspersonalizedtextguidedaudiospatialization": {},
+"acmmm|2024|tdsdtextdrivenscenedecoupledweaklysupervisedvideoanomalydetection": {
+"doi": "10.1145/3664647.3680934",
+"pdf": null,
+"title": "TDSD: Text-Driven Scene-Decoupled Weakly Supervised Video Anomaly Detection"
+},
+"acmmm|2024|temporalenhancementforvideoaffectivecontentanalysis": {},
+"acmmm|2024|textgazegazecontrollablefacegenerationwithnaturallanguage": {
+"doi": "10.1145/3664647.3681252",
+"pdf": null,
+"title": "TextGaze: Gaze-Controllable Face Generation with Natural Language"
+},
+"acmmm|2024|textpromptcamouflagedinstancesegmentationwithgraduatedcamouflagelearning": {},
+"acmmm|2024|textregionmatchingformultilabelimagerecognitionwithmissinglabels": {},
+"acmmm|2024|tgcapvttopicguidedcontextawarepyramidvisiontransformerforstickeremotionrecognition": {},
+"acmmm|2024|thinkingtemporalautomaticwhitebalancedatasetsmodelsandbenchmarks": {
+"doi": "10.1145/3664647.3681410",
+"pdf": null,
+"title": "Thinking Temporal Automatic White Balance: Datasets, Models and Benchmarks"
+},
+"acmmm|2024|timelineandboundaryguideddiffusionnetworkforvideoshadowdetection": {},
+"acmmm|2024|towardexplainablephysicalaudiovisualcommonsensereasoning": {
+"doi": "10.1145/3664647.3681074",
+"pdf": null,
+"title": "Toward Explainable Physical Audiovisual Commonsense Reasoning"
+},
+"acmmm|2024|towardrobustlivestreamingoverleosatelliteconstellationsmeasurementanalysisandhandoverawareadaptation": {},
+"acmmm|2024|towardsartistlikepaintingagentswithmultigranularitysemanticalignment": {},
+"acmmm|2024|towardsdistortiondebiasedblindimagequalityassessment": {},
+"acmmm|2024|towardseffectivedatafreeknowledgedistillationviadiversediffusionaugmentation": {
+"doi": "10.1145/3664647.3680711",
+"pdf": null,
+"title": "Towards Effective Data-Free Knowledge Distillation via Diverse Diffusion Augmentation"
+},
+"acmmm|2024|towardseffectivefederatedgraphanomalydetectionviaselfboostedknowledgedistillation": {
+"doi": "10.1145/3664647.3681415",
+"pdf": null,
+"title": "Towards Effective Federated Graph Anomaly Detection via Self-boosted Knowledge Distillation"
+},
+"acmmm|2024|towardsendtoendexplainablefacialactionunitrecognitionviavisionlanguagejointlearning": {
+"doi": "10.1145/3664647.3681443",
+"pdf": null,
+"title": "Towards End-to-End Explainable Facial Action Unit Recognition via Vision-Language Joint Learning"
+},
+"acmmm|2024|towardsflexibleevaluationforgenerativevisualquestionanswering": {
+"doi": "10.1145/3664647.3681400",
+"pdf": null,
+"title": "Towards Flexible Evaluation for Generative Visual Question Answering"
+},
+"acmmm|2024|towardshighperformancespikingtransformersfromanntosnnconversion": {
+"doi": "10.1145/3664647.3680620",
+"pdf": null,
+"title": "Towards High-performance Spiking Transformers from ANN to SNN Conversion"
+},
+"acmmm|2024|towardshighresolution3danomalydetectionviagrouplevelfeaturecontrastivelearning": {},
+"acmmm|2024|towardslowlatencyeventbasedvisualrecognitionwithhybridstepwisedistillationspikingneuralnetworks": {},
+"acmmm|2024|towardsmedicalvisionlanguagecontrastivepretrainingviastudyorientedsemanticexploration": {
+"doi": "10.1145/3664647.3681531",
+"pdf": null,
+"title": "Towards Medical Vision-Language Contrastive Pre-training via Study-Oriented Semantic Exploration"
+},
+"acmmm|2024|towardsmultimodalaugmentedpretrainedlanguagemodelsviaselfbalancedexpectationmaximizationiteration": {},
+"acmmm|2024|towardsmultiviewconsistentgraphdiffusion": {
+"doi": "10.1145/3664647.3681258",
+"pdf": null,
+"title": "Towards Multi-view Consistent Graph Diffusion"
+},
+"acmmm|2024|towardsphotorealisticvideocolorizationviagatedcolorguidedimagediffusionmodels": {
+"doi": "10.1145/3664647.3681356",
+"pdf": null,
+"title": "Towards Photorealistic Video Colorization via Gated Color-Guided Image Diffusion Models"
+},
+"acmmm|2024|towardsrealtimevideocompressivesensingonmobiledevices": {},
+"acmmm|2024|towardsrobustnessprompttuningwithfullytesttimeadaptationforclipszeroshotgeneralization": {},
+"acmmm|2024|towardsrobustphysicalworldbackdoorattacksonlanedetection": {},
+"acmmm|2024|towardsstricterblackboxintegrityverificationofdeepneuralnetworkmodels": {
+"doi": "10.1145/3664647.3681691",
+"pdf": null,
+"title": "Towards Stricter Black-box Integrity Verification of Deep Neural Network Models"
+},
+"acmmm|2024|towardstrustworthymetashoppingstudyingmanipulativeaudiovisualdesignsinvirtualphysicalcommercialplatforms": {},
+"acmmm|2024|towardsvideobasedactivatedmusclegroupestimationinthewild": {
+"doi": "10.1145/3664647.3680630",
+"pdf": null,
+"title": "Towards Video-based Activated Muscle Group Estimation in the Wild"
+},
+"acmmm|2024|tracingtrainingprogressdynamicinfluencebasedselectionforactivelearning": {},
+"acmmm|2024|trackingforcedreferringvideoobjectsegmentation": {
+"doi": "10.1145/3664647.3680817",
+"pdf": null,
+"title": "Tracking-forced Referring Video Object Segmentation"
+},
+"acmmm|2024|trainingfreefeaturereconstructionwithsparseoptimizationforvisionlanguagemodels": {},
+"acmmm|2024|trainingpansharpeningnetworksatfullresolutionusingdegenerateinvariance": {},
+"acmmm|2024|trainingspatialfrequencyvisualpromptsandprobabilisticclustersforaccurateblackboxtransferlearning": {},
+"acmmm|2024|traj2formeralocalcontextawaresnapshotandsequentialdualfusiontransformerfortrajectoryclassification": {
+"doi": "10.1145/3664647.3681340",
+"pdf": null,
+"title": "Traj2Former: A Local Context-aware Snapshot and Sequential Dual Fusion Transformer for Trajectory Classification"
+},
+"acmmm|2024|transferableadversarialfacialimagesforprivacyprotection": {},
+"acmmm|2024|transferringtorealworldlayoutsadepthawareframeworkforsceneadaptation": {},
+"acmmm|2024|translatingmotiontonotationhandlabanotationforintuitiveandcomprehensivehandmovementdocumentation": {
+"doi": "10.1145/3664647.3680568",
+"pdf": null,
+"title": "Translating Motion to Notation: Hand Labanotation for Intuitive and Comprehensive Hand Movement Documentation"
+},
+"acmmm|2024|treerewardimprovediffusionmodelviatreestructuredfeedbacklearning": {},
+"acmmm|2024|trgareconsideringtheapplicationofgraphneuralnetworksintwoviewcorrespondencepruning": {
+"doi": "10.1145/3664647.3681139",
+"pdf": null,
+"title": "TrGa: Reconsidering the Application of Graph Neural Networks in Two-View Correspondence Pruning"
+},
+"acmmm|2024|triplealignmentstrategiesforzeroshotphrasegroundingunderweaksupervision": {
+"doi": "10.1145/3664647.3680897",
+"pdf": null,
+"title": "Triple Alignment Strategies for Zero-shot Phrase Grounding under Weak Supervision"
+},
+"acmmm|2024|tut4crstimeawareuserpreferencetrackingforconversationalrecommendationsystem": {
+"doi": "10.1145/3664647.3681259",
+"pdf": null,
+"title": "TUT4CRS: Time-aware User-preference Tracking for Conversational Recommendation System"
+},
+"acmmm|2024|tvprtexttovideopersonretrievalandanewbenchmark": {},
+"acmmm|2024|twoinonegosinglestageemotionrecognitionwithdecoupledsubjectcontexttransformer": {},
+"acmmm|2024|twoteachersarebetterthanonesemisupervisedellipticalobjectdetectionbydualteachercollaborativeguidance": {},
+"acmmm|2024|uncoveringcapabilitiesofmodelpruningingraphcontrastivelearning": {},
+"acmmm|2024|understandingandtacklingscatteringandreflectiveflareformobilecamerasystems": {},
+"acmmm|2024|understandingtheimpactofaigeneratedcontentonsocialmediathepixivcase": {},
+"acmmm|2024|uneraunifiedpredictionheadfornamedentityrecognitioninvisuallyrichdocuments": {},
+"acmmm|2024|unidenseunleashingdiffusionmodelswithmetaroutersforuniversalfewshotdenseprediction": {
+"doi": "10.1145/3664647.3680831",
+"pdf": null,
+"title": "UniDense: Unleashing Diffusion Models with Meta-Routers for Universal Few-Shot Dense Prediction"
+},
+"acmmm|2024|unidllorastylefinetuningforfashionimagetranslation": {
+"doi": "10.1145/3664647.3681459",
+"pdf": null,
+"title": "Uni-DlLoRA: Style Fine-Tuning for Fashion Image Translation"
+},
+"acmmm|2024|unigmunifyingmultiplepretrainedgraphmodelsviaadaptiveknowledgeaggregation": {},
+"acmmm|2024|unilpointcloudnoveltydetectionthroughmultimodalpretraining": {},
+"acmmm|2024|uniqunifieddecoderwithtaskspecificqueriesforefficientscenegraphgeneration": {},
+"acmmm|2024|unistyleunifiedstylemodelingforspeakingstylecaptioningandstylisticspeechsynthesis": {},
+"acmmm|2024|universalfrequencydomainperturbationforsinglesourcedomaingeneralization": {
+"doi": "10.1145/3664647.3681536",
+"pdf": null,
+"title": "Universal Frequency Domain Perturbation for Single-Source Domain Generalization"
+},
+"acmmm|2024|unleashingthepowerofgenericsegmentationmodelasimplebaselineforinfraredsmalltargetdetection": {},
+"acmmm|2024|unpairedphotorealisticimagederainingwithenergyinformeddiffusionmodel": {
+"doi": "10.1145/3664647.3680560",
+"pdf": null,
+"title": "Unpaired Photo-realistic Image Deraining with Energy-informed Diffusion Model"
+},
+"acmmm|2024|unsupervisedimagetovideoadaptationviacategoryawareflowmemorybankandrealisticvideogeneration": {
+"doi": "10.1145/3664647.3681063",
+"pdf": null,
+"title": "Unsupervised Image-to-Video Adaptation via Category-aware Flow Memory Bank and Realistic Video Generation"
+},
+"acmmm|2024|unveilingstructuralmemorizationstructuralmembershipinferenceattackfortexttoimagediffusionmodels": {
+"doi": "10.1145/3664647.3681170",
+"pdf": null,
+"title": "Unveiling Structural Memorization: Structural Membership Inference Attack for Text-to-Image Diffusion Models"
+},
+"acmmm|2024|urbancrossenhancingsatelliteimagetextretrievalwithcrossdomainadaptation": {},
+"acmmm|2024|uvmapidacontrollableandpersonalizeduvmapgenerativemodel": {},
+"acmmm|2024|v2amarkversatiledeepvisualaudiowatermarkingformanipulationlocalizationandcopyrightprotection": {
+"doi": "10.1145/3664647.3680904",
+"pdf": null,
+"title": "V 2 A-Mark: Versatile Deep Visual-Audio Watermarking for Manipulation Localization and Copyright Protection"
+},
+"acmmm|2024|vaccinemisinformationdetectioninxusingcooperativemultimodalframework": {},
+"acmmm|2024|vecafvisionlanguagecollaborativeactivefinetuningwithtrainingobjectiveawareness": {},
+"acmmm|2024|videoanomalydetectionviaprogressivelearningofmultipleproxytasks": {},
+"acmmm|2024|videobokehrenderingmakecasualvideographycinematic": {},
+"acmmm|2024|viewgapmatterscrossviewtopologyandinformationdecouplingformultiviewclustering": {},
+"acmmm|2024|virtualvisualguideddomainshadowfusionviamodalexchangingfordomainspecificmultimodalneuralmachinetranslation": {},
+"acmmm|2024|visuallinguisticcrossdomainfeaturelearningwithgroupattentionandgammacorrectgatedfusionforextractingcommonsenseknowledge": {},
+"acmmm|2024|visualquestionansweringdriveneyetrackingparadigmforidentifyingchildrenwithautismspectrumdisorder": {
+"doi": "10.1145/3664647.3681188",
+"pdf": null,
+"title": "Visual Question Answering Driven Eye Tracking Paradigm for Identifying Children with Autism Spectrum Disorder"
+},
+"acmmm|2024|visualsemanticdecompositionandpartialalignmentfordocumentbasedzeroshotlearning": {},
+"acmmm|2024|vlreadervisionandlanguagereconstructorisaneffectivescenetextrecognizer": {
+"doi": "10.1145/3664647.3681271",
+"pdf": null,
+"title": "VL-Reader: Vision and Language Reconstructor is an Effective Scene Text Recognizer"
+},
+"acmmm|2024|vmambascidynamicdeepunfoldingnetworkwithmambaforcompressivespectralimaging": {},
+"acmmm|2024|vocaptervotingbasedposetrackingforcategorylevelarticulatedobjectviainterframepriors": {},
+"acmmm|2024|voicetunerselfsupervisedpretrainingandefficientfinetuningforvoicegeneration": {
+"doi": "10.1145/3664647.3681695",
+"pdf": null,
+"title": "VoiceTuner: Self-Supervised Pre-training and Efficient Fine-tuning For Voice Generation"
+},
+"acmmm|2024|voxeltrackexploringmultilevelvoxelrepresentationfor3dpointcloudobjecttracking": {
+"doi": "10.1145/3664647.3680923",
+"pdf": null,
+"title": "VoxelTrack: Exploring Multi-level Voxel Representation for 3D Point Cloud Object Tracking"
+},
+"acmmm|2024|vrdiagnetmedicalvolumetricandradiomicdiagnosisnetworkswithinterpretableclinicianlikeoptimizingvisualinspection": {},
+"acmmm|2024|vrdistillvoterefinementdistillationforefficientindoor3dobjectdetection": {
+"doi": "10.1145/3664647.3681121",
+"pdf": null,
+"title": "VRDistill: Vote Refinement Distillation for Efficient Indoor 3D Object Detection"
+},
+"acmmm|2024|vrmediatedcognitivedefusionacomparativestudyformanagingnegativethoughts": {},
+"acmmm|2024|wavednawaveletbasedtrainingfreezeroshotenhancementforvisionlanguagemodels": {},
+"acmmm|2024|weaklysupervisedgaussiancontrastivegroundingwithlargemultimodalmodelsforvideoquestionanswering": {},
+"acmmm|2024|weaklysupervisedvideoanomalydetectionandlocalizationwithspatiotemporalprompts": {
+"doi": "10.1145/3664647.3681442",
+"pdf": null,
+"title": "Weakly Supervised Video Anomaly Detection and Localization with Spatio-Temporal Prompts"
+},
+"acmmm|2024|weaksamsegmentanythingmeetsweaklysupervisedinstancelevelrecognition": {
+"doi": "10.1145/3664647.3680960",
+"pdf": null,
+"title": "WeakSAM: Segment Anything Meets Weakly-supervised Instance-level Recognition"
+},
+"acmmm|2024|whatstherealanoveldesignphilosophyforrobustaisynthesizedvoicedetection": {
+"doi": "10.1145/3664647.3681100",
+"pdf": null,
+"title": "What's the Real: A Novel Design Philosophy for Robust AI-Synthesized Voice Detection"
+},
+"acmmm|2024|whencontrolnetmeetsinexplicitmasksacasestudyofcontrolnetonitscontourfollowingability": {},
+"acmmm|2024|whenwhereandwhatabenchmarkforaccidentanticipationandlocalizationwithlargelanguagemodels": {},
+"acmmm|2024|whiteboxmultimodaljailbreaksagainstlargevisionlanguagemodels": {},
+"acmmm|2024|worldgptempoweringllmasmultimodalworldmodel": {},
+"acmmm|2024|wseleegfeatureselectionwithweightedselfexpressionlearningforincompletemultidimensionalemotionrecognition": {},
+"acmmm|2024|xpromptmultimodalvisualpromptforvideoobjectsegmentation": {
+"doi": "10.1145/3664647.3680581",
+"pdf": null,
+"title": "X-Prompt: Multi-modal Visual Prompt for Video Object Segmentation"
+},
+"acmmm|2024|zenithrealtimeidentificationofdashencryptedvideotrafficwithdistortion": {},
+"acmmm|2024|zeroshotcharacteridentificationandspeakerpredictionincomicsviaiterativemultimodalfusion": {},
+"kdd|2023|3didsdoublydisentangleddynamicintrusiondetection": {
+"doi": "10.1145/3580305.3599238",
+"pdf": null,
+"title": "3D-IDS: Doubly Disentangled Dynamic Intrusion Detection"
+},
+"kdd|2023|3dpolishingfortriangularmeshcompressionofpointclouddata": {
+"doi": "10.1145/3580305.3599239",
+"pdf": null,
+"title": "3D-Polishing for Triangular Mesh Compression of Point Cloud Data"
+},
+"kdd|2023|acausalityinspiredframeworkformodelinterpretation": {
+"doi": "10.1145/3580305.3599240",
+"pdf": null,
+"title": "A Causality Inspired Framework for Model Interpretation"
+},
+"kdd|2023|acceleratingantimicrobialpeptidediscoverywithlatentstructure": {
+"doi": "10.1145/3580305.3599249",
+"pdf": null,
+"title": "Accelerating Antimicrobial Peptide Discovery with Latent Structure"
+},
+"kdd|2023|acceleratingdynamicnetworkembeddingwithbillionsofparameterupdatestomilliseconds": {
+"doi": "10.1145/3580305.3599250",
+"pdf": null,
+"title": "Accelerating Dynamic Network Embedding with Billions of Parameter Updates to Milliseconds"
+},
+"kdd|2023|acollaborativetransferlearningframeworkforcrossdomainrecommendation": {
+"doi": "10.1145/3580305.3599758",
+"pdf": null,
+"title": "A Collaborative Transfer Learning Framework for Cross-domain Recommendation"
+},
+"kdd|2023|adaptivedisentangledtransformerforsequentialrecommendation": {
+"doi": "10.1145/3580305.3599253",
+"pdf": null,
+"title": "Adaptive Disentangled Transformer for Sequential Recommendation"
+},
+"kdd|2023|adaptivegraphcontrastivelearningforrecommendation": {
+"doi": "10.1145/3580305.3599768",
+"pdf": null,
+"title": "Adaptive Graph Contrastive Learning for Recommendation"
+},
+"kdd|2023|adatacentricframeworktoendowgraphneuralnetworkswithoutofdistributiondetectionability": {
+"doi": "10.1145/3580305.3599244",
+"pdf": null,
+"title": "A Data-centric Framework to Endow Graph Neural Networks with Out-Of-Distribution Detection Ability"
+},
+"kdd|2023|adattadaptivetasktotaskfusionnetworkformultitasklearninginrecommendations": {
+"doi": "10.1145/3580305.3599769",
+"pdf": null,
+"title": "AdaTT: Adaptive Task-to-Task Fusion Network for Multitask Learning in Recommendations"
+},
+"kdd|2023|adseeinvestigatingtheimpactofimagestyleeditingonadvertisementattractiveness": {
+"doi": "10.1145/3580305.3599770",
+"pdf": null,
+"title": "AdSEE: Investigating the Impact of Image Style Editing on Advertisement Attractiveness"
+},
+"kdd|2023|adualagentschedulerfordistributeddeeplearningjobsonpubliccloudviareinforcementlearning": {
+"doi": "10.1145/3580305.3599241",
+"pdf": null,
+"title": "A Dual-Agent Scheduler for Distributed Deep Learning Jobs on Public Cloud via Reinforcement Learning"
+},
+"kdd|2023|adversarialconstrainedbiddingviaminimaxregretoptimizationwithcausalityawarereinforcementlearning": {
+"doi": "10.1145/3580305.3599254",
+"pdf": null,
+"title": "Adversarial Constrained Bidding via Minimax Regret Optimization with Causality-Aware Reinforcement Learning"
+},
+"kdd|2023|adversarieswithlimitedinformationinthefriedkinjohnsenmodel": {
+"doi": "10.1145/3580305.3599255",
+"pdf": null,
+"title": "Adversaries with Limited Information in the Friedkin-Johnsen Model"
+},
+"kdd|2023|afeaturebasedcoalitiongameframeworkwithprivilegedknowledgetransferforusertagprofilemodeling": {
+"doi": "10.1145/3580305.3599761",
+"pdf": null,
+"title": "A Feature-Based Coalition Game Framework with Privileged Knowledge Transfer for User-tag Profile Modeling"
+},
+"kdd|2023|ahigherordertemporalhindexforevolvingnetworks": {
+"doi": "10.1145/3580305.3599242",
+"pdf": null,
+"title": "A Higher-Order Temporal H-Index for Evolving Networks"
+},
+"kdd|2023|alertigerdeeplearningforaimodelhealthmonitoringatlinkedin": {
+"doi": "10.1145/3580305.3599802",
+"pdf": null,
+"title": "AlerTiger: Deep Learning for AI Model Health Monitoring at LinkedIn"
+},
+"kdd|2023|allinonemultitaskpromptingforgraphneuralnetworks": {
+"doi": "10.1145/3580305.3599256",
+"pdf": null,
+"title": "All in One: Multi-Task Prompting for Graph Neural Networks"
+},
+"kdd|2023|alookintocausaleffectsunderentangledtreatmentingraphsinvestigatingtheimpactofcontactonmrsainfection": {
+"doi": "10.1145/3580305.3599763",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599763",
+"title": "A Look into Causal Effects under Entangled Treatment in Graphs: Investigating the Impact of Contact on MRSA Infection"
+},
+"kdd|2023|amessagepassingneuralnetworkspaceforbettercapturingdatadependentreceptivefields": {
+"doi": "10.1145/3580305.3599243",
+"pdf": null,
+"title": "A Message Passing Neural Network Space for Better Capturing Data-dependent Receptive Fields"
+},
+"kdd|2023|amultistageframeworkforonlinebonusallocationbasedonconstraineduserintentdetection": {
+"doi": "10.1145/3580305.3599764",
+"pdf": null,
+"title": "A Multi-stage Framework for Online Bonus Allocation Based on Constrained User Intent Detection"
+},
+"kdd|2023|analysisofcovid19offensivetweetsandtheirtargets": {
+"doi": "10.1145/3580305.3599773",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599773",
+"title": "Analysis of COVID-19 Offensive Tweets and Their Targets"
+},
+"kdd|2023|aninterpretableflexibleandinteractiveprobabilisticframeworkformelodygeneration": {
+"doi": "10.1145/3580305.3599772",
+"pdf": null,
+"title": "An Interpretable, Flexible, and Interactive Probabilistic Framework for Melody Generation"
+},
+"kdd|2023|anobservedvalueconsistentdiffusionmodelforimputingmissingvaluesinmultivariatetimeseries": {
+"doi": "10.1145/3580305.3599257",
+"pdf": null,
+"title": "An Observed Value Consistent Diffusion Model for Imputing Missing Values in Multivariate Time Series"
+},
+"kdd|2023|anomalydetectionwithscoredistributiondiscrimination": {
+"doi": "10.1145/3580305.3599258",
+"pdf": null,
+"title": "Anomaly Detection with Score Distribution Discrimination"
+},
+"kdd|2023|approximationalgorithmsforsizeconstrainednonmonotonesubmodularmaximizationindeterministiclineartime": {
+"doi": "10.1145/3580305.3599259",
+"pdf": null,
+"title": "Approximation Algorithms for Size-Constrained Non-Monotone Submodular Maximization in Deterministic Linear Time"
+},
+"kdd|2023|asequencetosequenceapproachwithmixedpointerstotopicsegmentationandsegmentlabeling": {
+"doi": "10.1145/3580305.3599245",
+"pdf": null,
+"title": "A Sequence-to-Sequence Approach with Mixed Pointers to Topic Segmentation and Segment Labeling"
+},
+"kdd|2023|assistingclinicaldecisionsforscarcelyavailabletreatmentviadisentangledlatentrepresentation": {
+"doi": "10.1145/3580305.3599774",
+"pdf": null,
+"title": "Assisting Clinical Decisions for Scarcely Available Treatment via Disentangled Latent Representation"
+},
+"kdd|2023|astudyofsituationalreasoningfortrafficunderstanding": {
+"doi": "10.1145/3580305.3599246",
+"pdf": null,
+"title": "A Study of Situational Reasoning for Traffic Understanding"
+},
+"kdd|2023|asublineartimealgorithmforopinionoptimizationindirectedsocialnetworksviaedgerecommendation": {
+"doi": "10.1145/3580305.3599247",
+"pdf": null,
+"title": "A Sublinear Time Algorithm for Opinion Optimization in Directed Social Networks via Edge Recommendation"
+},
+"kdd|2023|augmentingrecurrentgraphneuralnetworkswithacache": {
+"doi": "10.1145/3580305.3599260",
+"pdf": null,
+"title": "Augmenting Recurrent Graph Neural Networks with a Cache"
+},
+"kdd|2023|augmentingrulebaseddnscensorshipdetectionatscalewithmachinelearning": {
+"doi": "10.1145/3580305.3599775",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599775",
+"title": "Augmenting Rule-based DNS Censorship Detection at Scale with Machine Learning"
+},
+"kdd|2023|aunifiedframeworkofgraphinformationbottleneckforrobustnessandmembershipprivacy": {
+"doi": "10.1145/3580305.3599248",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599248",
+"title": "A Unified Framework of Graph Information Bottleneck for Robustness and Membership Privacy"
+},
+"kdd|2023|automaticmusicplaylistgenerationviasimulationbasedreinforcementlearning": {
+"doi": "10.1145/3580305.3599777",
+"pdf": null,
+"title": "Automatic Music Playlist Generation via Simulation-based Reinforcement Learning"
+},
+"kdd|2023|automatictemporalrelationinmultitasklearning": {
+"doi": "10.1145/3580305.3599261",
+"pdf": null,
+"title": "Automatic Temporal Relation in Multi-Task Learning"
+},
+"kdd|2023|autovalidatebyhistoryautoprogramdataqualityconstraintstovalidaterecurringdatapipelines": {
+"doi": "10.1145/3580305.3599776",
+"pdf": null,
+"title": "Auto-Validate by-History: Auto-Program Data Quality Constraints to Validate Recurring Data Pipelines"
+},
+"kdd|2023|balltrajectoryinferencefrommultiagentsportscontextsusingsettransformerandhierarchicalbilstm": {
+"doi": "10.1145/3580305.3599779",
+"pdf": null,
+"title": "Ball Trajectory Inference from Multi-Agent Sports Contexts Using Set Transformer and Hierarchical Bi-LSTM"
+},
+"kdd|2023|batchsamplersamplingminibatchesforcontrastivelearninginvisionlanguageandgraphs": {
+"doi": "10.1145/3580305.3599263",
+"pdf": null,
+"title": "BatchSampler: Sampling Mini-Batches for Contrastive Learning in Vision, Language, and Graphs"
+},
+"kdd|2023|belowthesurfacesummarizingeventsequenceswithgeneralizedsequentialpatterns": {
+"doi": "10.1145/3580305.3599264",
+"pdf": null,
+"title": "Below the Surface: Summarizing Event Sequences with Generalized Sequential Patterns"
+},
+"kdd|2023|bert4ctranefficientframeworktocombinepretrainedlanguagemodelwithnontextualfeaturesforctrprediction": {
+"doi": "10.1145/3580305.3599780",
+"pdf": null,
+"title": "BERT4CTR: An Efficient Framework to Combine Pre-trained Language Model with Non-textual Features for CTR Prediction"
+},
+"kdd|2023|binaryembeddingbasedretrievalattencent": {
+"doi": "10.1145/3580305.3599782",
+"pdf": null,
+"title": "Binary Embedding-based Retrieval at Tencent"
+},
+"kdd|2023|boostingmultitasklearningongraphsthroughhigherordertaskaffinities": {
+"doi": "10.1145/3580305.3599265",
+"pdf": null,
+"title": "Boosting Multitask Learning on Graphs through Higher-Order Task Affinities"
+},
+"kdd|2023|bossabilateraloccupationalsuitabilityawarerecommendersystemforonlinerecruitment": {
+"doi": "10.1145/3580305.3599783",
+"pdf": null,
+"title": "BOSS: A Bilateral Occupational-Suitability-Aware Recommender System for Online Recruitment"
+},
+"kdd|2023|cadenceofflinecategoryconstrainedanddiversequerygenerationforecommerceautosuggest": {
+"doi": "10.1145/3580305.3599787",
+"pdf": null,
+"title": "CADENCE: Offline Category Constrained and Diverse Query Generation for E-commerce Autosuggest"
+},
+"kdd|2023|camperaneffectiveframeworkforprivacyawaredeepentityresolution": {
+"doi": "10.1145/3580305.3599266",
+"pdf": null,
+"title": "CampER: An Effective Framework for Privacy-Aware Deep Entity Resolution"
+},
+"kdd|2023|caoicontourbasedinstancesegmentationforhighqualityareasofinterestinonlinefooddeliveryplatform": {
+"doi": "10.1145/3580305.3599786",
+"pdf": null,
+"title": "C-AOI: Contour-based Instance Segmentation for High-Quality Areas-of-Interest in Online Food Delivery Platform"
+},
+"kdd|2023|capacityconstrainedinfluencemaximizationinsocialnetworks": {
+"doi": "10.1145/3580305.3599267",
+"pdf": null,
+"title": "Capacity Constrained Influence Maximization in Social Networks"
+},
+"kdd|2023|causaleffectestimationonhierarchicalspatialgraphdata": {
+"doi": "10.1145/3580305.3599269",
+"pdf": null,
+"title": "Causal Effect Estimation on Hierarchical Spatial Graph Data"
+},
+"kdd|2023|causalinferenceviastyletransferforoutofdistributiongeneralisation": {
+"doi": "10.1145/3580305.3599270",
+"pdf": null,
+"title": "Causal Inference via Style Transfer for Out-of-distribution Generalisation"
+},
+"kdd|2023|cblabsupportingthetrainingoflargescaletrafficcontrolpolicieswithscalabletrafficsimulation": {
+"doi": "10.1145/3580305.3599789",
+"pdf": null,
+"title": "CBLab: Supporting the Training of Large-scale Traffic Control Policies with Scalable Traffic Simulation"
+},
+"kdd|2023|certifiededgeunlearningforgraphneuralnetworks": {
+"doi": "10.1145/3580305.3599271",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599271",
+"title": "Certified Edge Unlearning for Graph Neural Networks"
+},
+"kdd|2023|cfgllcracounterfactualgraphlearningframeworkforlegalcaseretrieval": {
+"doi": "10.1145/3580305.3599273",
+"pdf": null,
+"title": "CFGL-LCR: A Counterfactual Graph Learning Framework for Legal Case Retrieval"
+},
+"kdd|2023|cfgodecontinuoustimecausalinferenceformultiagentdynamicalsystems": {
+"doi": "10.1145/3580305.3599272",
+"pdf": null,
+"title": "CF-GODE: Continuous-Time Causal Inference for Multi-Agent Dynamical Systems"
+},
+"kdd|2023|classificationofedgedependentlabelsofnodesinhypergraphs": {
+"doi": "10.1145/3580305.3599274",
+"pdf": null,
+"title": "Classification of Edge-dependent Labels of Nodes in Hypergraphs"
+},
+"kdd|2023|clenshawgraphneuralnetworks": {
+"doi": "10.1145/3580305.3599275",
+"pdf": null,
+"title": "Clenshaw Graph Neural Networks"
+},
+"kdd|2023|cluruncertaintyestimationforfewshottextclassificationwithcontrastivelearning": {
+"doi": "10.1145/3580305.3599276",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599276",
+"title": "CLUR: Uncertainty Estimation for Few-Shot Text Classification with Contrastive Learning"
+},
+"kdd|2023|codegeexapretrainedmodelforcodegenerationwithmultilingualbenchmarkingonhumanevalx": {
+"doi": "10.1145/3580305.3599790",
+"pdf": null,
+"title": "CodeGeeX: A Pre-Trained Model for Code Generation with Multilingual Benchmarking on HumanEval-X"
+},
+"kdd|2023|cognitiveevolutionarysearchtoselectfeatureinteractionsforclickthroughrateprediction": {
+"doi": "10.1145/3580305.3599277",
+"pdf": null,
+"title": "Cognitive Evolutionary Search to Select Feature Interactions for Click-Through Rate Prediction"
+},
+"kdd|2023|commonsenseknowledgegraphtowardssupperappanditsapplicationsinalipay": {
+"miss": true
+},
+"kdd|2023|communicationefficientdistributednewtonmethodwithfastconvergencerates": {
+"doi": "10.1145/3580305.3599280",
+"pdf": null,
+"title": "Communication Efficient Distributed Newton Method with Fast Convergence Rates"
+},
+"kdd|2023|communitybaseddynamicgraphlearningforpopularityprediction": {
+"doi": "10.1145/3580305.3599281",
+"pdf": null,
+"title": "Community-based Dynamic Graph Learning for Popularity Prediction"
+},
+"kdd|2023|conditionalneuralodeprocessesforindividualdiseaseprogressionforecastingacasestudyoncovid19": {
+"doi": "10.1145/3580305.3599792",
+"pdf": null,
+"title": "Conditional Neural ODE Processes for Individual Disease Progression Forecasting: A Case Study on COVID-19"
+},
+"kdd|2023|connectingthedotsdensityconnectivitydistanceunifiesdbscankcenterandspectralclustering": {
+"doi": "10.1145/3580305.3599283",
+"pdf": null,
+"title": "Connecting the Dots -- Density-Connectivity Distance unifies DBSCAN, k-Center and Spectral Clustering"
+},
+"kdd|2023|constrainedsocialcommunityrecommendation": {
+"doi": "10.1145/3580305.3599793",
+"pdf": null,
+"title": "Constrained Social Community Recommendation"
+},
+"kdd|2023|constraintawareandrankingdistilledtokenpruningforefficienttransformerinference": {
+"doi": "10.1145/3580305.3599284",
+"pdf": null,
+"title": "Constraint-aware and Ranking-distilled Token Pruning for Efficient Transformer Inference"
+},
+"kdd|2023|contextawareeventforecastingviagraphdisentanglement": {
+"doi": "10.1145/3580305.3599285",
+"pdf": null,
+"title": "Context-aware Event Forecasting via Graph Disentanglement"
+},
+"kdd|2023|contextualselfattentivetemporalpointprocessforphysicaldecommissioningpredictionofcloudassets": {
+"doi": "10.1145/3580305.3599794",
+"pdf": null,
+"title": "Contextual Self-attentive Temporal Point Process for Physical Decommissioning Prediction of Cloud Assets"
+},
+"kdd|2023|contrastivecrossscalegraphknowledgesynergy": {
+"doi": "10.1145/3580305.3599286",
+"pdf": null,
+"title": "Contrastive Cross-scale Graph Knowledge Synergy"
+},
+"kdd|2023|contrastivelearningforusersequencerepresentationinpersonalizedproductsearch": {
+"doi": "10.1145/3580305.3599287",
+"pdf": null,
+"title": "Contrastive Learning for User Sequence Representation in Personalized Product Search"
+},
+"kdd|2023|contrastivelearningofstressspecificwordembeddingforsocialmediabasedstressdetection": {
+"doi": "10.1145/3580305.3599795",
+"pdf": null,
+"title": "Contrastive Learning of Stress-specific Word Embedding for Social Media based Stress Detection"
+},
+"kdd|2023|counterfactuallearningonheterogeneousgraphswithgreedyperturbation": {
+"doi": "10.1145/3580305.3599289",
+"pdf": null,
+"title": "Counterfactual Learning on Heterogeneous Graphs with Greedy Perturbation"
+},
+"kdd|2023|counterfactualvideorecommendationfordurationdebiasing": {
+"doi": "10.1145/3580305.3599797",
+"pdf": null,
+"title": "Counterfactual Video Recommendation for Duration Debiasing"
+},
+"kdd|2023|crackingwhiteboxdnnwatermarksviainvariantneurontransforms": {
+"doi": "10.1145/3580305.3599291",
+"pdf": null,
+"title": "Cracking White-box DNN Watermarks via Invariant Neuron Transforms"
+},
+"kdd|2023|criteriatellyoumorethanratingscriteriapreferenceawarelightgraphconvolutionforeffectivemulticriteriarecommendation": {
+"doi": "10.1145/3580305.3599292",
+"pdf": null,
+"title": "Criteria Tell You More than Ratings: Criteria Preference-Aware Light Graph Convolution for Effective Multi-Criteria Recommendation"
+},
+"kdd|2023|criticalflacriticallearningperiodsaugmentedclientselectionframeworkforefficientfederatedlearning": {
+"doi": "10.1145/3580305.3599293",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599293",
+"title": "CriticalFL: A Critical Learning Periods Augmented Client Selection Framework for Efficient Federated Learning"
+},
+"kdd|2023|ct4recsimpleyeteffectiveconsistencytrainingforsequentialrecommendation": {
+"doi": "10.1145/3580305.3599798",
+"pdf": null,
+"title": "CT4Rec: Simple yet Effective Consistency Training for Sequential Recommendation"
+},
+"kdd|2023|debiasingrecommendationbylearningidentifiablelatentconfounders": {
+"doi": "10.1145/3580305.3599296",
+"pdf": null,
+"title": "Debiasing Recommendation by Learning Identifiable Latent Confounders"
+},
+"kdd|2023|deceptionbyomissionusingadversarialmissingnesstopoisoncausalstructurelearning": {
+"doi": "10.1145/3580305.3599297",
+"pdf": null,
+"title": "Deception by Omission: Using Adversarial Missingness to Poison Causal Structure Learning"
+},
+"kdd|2023|decordegreecorrectedsocialgraphrefinementforfakenewsdetection": {
+"doi": "10.1145/3580305.3599298",
+"pdf": null,
+"title": "DECOR: Degree-Corrected Social Graph Refinement for Fake News Detection"
+},
+"kdd|2023|decoupledrationalizationwithasymmetriclearningratesaflexiblelipschitzrestraint": {
+"doi": "10.1145/3580305.3599299",
+"pdf": null,
+"title": "Decoupled Rationalization with Asymmetric Learning Rates: A Flexible Lipschitz Restraint"
+},
+"kdd|2023|deepencoderswithauxiliaryparametersforextremeclassification": {
+"doi": "10.1145/3580305.3599301",
+"pdf": null,
+"title": "Deep Encoders with Auxiliary Parameters for Extreme Classification"
+},
+"kdd|2023|deeplandscapeforecastinginmultislotrealtimebidding": {
+"doi": "10.1145/3580305.3599799",
+"pdf": null,
+"title": "Deep Landscape Forecasting in Multi-Slot Real-Time Bidding"
+},
+"kdd|2023|deepofflinereinforcementlearningforrealworldtreatmentoptimizationapplications": {
+"doi": "10.1145/3580305.3599800",
+"pdf": null,
+"title": "Deep Offline Reinforcement Learning for Real-world Treatment Optimization Applications"
+},
+"kdd|2023|deeppipelineembeddingsforautoml": {
+"doi": "10.1145/3580305.3599303",
+"pdf": null,
+"title": "Deep Pipeline Embeddings for AutoML"
+},
+"kdd|2023|deeptransferlearningforcityscalecellulartrafficgenerationthroughurbanknowledgegraph": {
+"doi": "10.1145/3580305.3599801",
+"pdf": null,
+"title": "Deep Transfer Learning for City-scale Cellular Traffic Generation through Urban Knowledge Graph"
+},
+"kdd|2023|deepweaklysupervisedanomalydetection": {
+"doi": "10.1145/3580305.3599302",
+"pdf": null,
+"title": "Deep Weakly-supervised Anomaly Detection"
+},
+"kdd|2023|delvingintoglobaldialoguestructuresstructureplanningaugmentedresponseselectionformultiturnconversations": {
+"doi": "10.1145/3580305.3599304",
+"pdf": null,
+"title": "Delving into Global Dialogue Structures: Structure Planning Augmented Response Selection for Multi-turn Conversations"
+},
+"kdd|2023|demystifyingfraudulenttransactionsandillicitnodesinthebitcoinnetworkforfinancialforensics": {
+"doi": "10.1145/3580305.3599803",
+"pdf": null,
+"title": "Demystifying Fraudulent Transactions and Illicit Nodes in the Bitcoin Network for Financial Forensics"
+},
+"kdd|2023|denserepresentationlearningandretrievalfortabulardataprediction": {
+"doi": "10.1145/3580305.3599305",
+"pdf": null,
+"title": "Dense Representation Learning and Retrieval for Tabular Data Prediction"
+},
+"kdd|2023|detectingvulnerablenodesinurbaninfrastructureinterdependentnetwork": {
+"doi": "10.1145/3580305.3599804",
+"pdf": null,
+"title": "Detecting Vulnerable Nodes in Urban Infrastructure Interdependent Network"
+},
+"kdd|2023|dgianeasyandefficientframeworkforgnnmodelevaluation": {
+"doi": "10.1145/3580305.3599805",
+"pdf": null,
+"title": "DGI: An Easy and Efficient Framework for GNN Model Evaluation"
+},
+"kdd|2023|digaguideddiffusionmodelforgraphrecoveryinantimoneylaundering": {
+"doi": "10.1145/3580305.3599806",
+"pdf": null,
+"title": "Diga: Guided Diffusion Model for Graph Recovery in Anti-Money Laundering"
+},
+"kdd|2023|discoveringnovelbiologicaltraitsfromimagesusingphylogenyguidedneuralnetworks": {
+"doi": "10.1145/3580305.3599808",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599808",
+"title": "Discovering Novel Biological Traits From Images Using Phylogeny-Guided Neural Networks"
+},
+"kdd|2023|dmpflhitchhikinggenericfederatedlearningforefficientshiftrobustpersonalization": {
+"doi": "10.1145/3580305.3599311",
+"pdf": null,
+"title": "DM-PFL: Hitchhiking Generic Federated Learning for Efficient Shift-Robust Personalization"
+},
+"kdd|2023|dnetdistributionalnetworkfordistributionalindividualizedtreatmenteffects": {
+"doi": "10.1145/3580305.3599809",
+"pdf": null,
+"title": "DNet: Distributional Network for Distributional Individualized Treatment Effects"
+},
+"kdd|2023|doctorspecifictagrecommendationforonlinemedicalrecordmanagement": {
+"doi": "10.1145/3580305.3599810",
+"pdf": null,
+"title": "Doctor Specific Tag Recommendation for Online Medical Record Management"
+},
+"kdd|2023|domainguidedspatiotemporalselfattentionforegocentric3dposeestimation": {
+"doi": "10.1145/3580305.3599312",
+"pdf": null,
+"title": "Domain-Guided Spatio-Temporal Self-Attention for Egocentric 3D Pose Estimation"
+},
+"kdd|2023|domainspecificriskminimizationfordomaingeneralization": {
+"doi": "10.1145/3580305.3599313",
+"pdf": null,
+"title": "Domain-Specific Risk Minimization for Domain Generalization"
+},
+"kdd|2023|dothashestimatingsetsimilaritymetricsforlinkpredictionanddocumentdeduplication": {
+"doi": "10.1145/3580305.3599314",
+"pdf": null,
+"title": "DotHash: Estimating Set Similarity Metrics for Link Prediction and Document Deduplication"
+},
+"kdd|2023|doubleadaptametalearningapproachtoincrementallearningforstocktrendforecasting": {
+"doi": "10.1145/3580305.3599315",
+"pdf": null,
+"title": "DoubleAdapt: A Meta-learning Approach to Incremental Learning for Stock Trend Forecasting"
+},
+"kdd|2023|doublyrobustaucoptimizationagainstnoisyandadversarialsamples": {
+"doi": "10.1145/3580305.3599316",
+"pdf": null,
+"title": "Doubly Robust AUC Optimization against Noisy and Adversarial Samples"
+},
+"kdd|2023|drl4routeadeepreinforcementlearningframeworkforpickupanddeliveryrouteprediction": {
+"doi": "10.1145/3580305.3599811",
+"pdf": null,
+"title": "DRL4Route: A Deep Reinforcement Learning Framework for Pick-up and Delivery Route Prediction"
+},
+"kdd|2023|dualviewmolecularpretraining": {
+"doi": "10.1145/3580305.3599317",
+"pdf": null,
+"title": "Dual-view Molecular Pre-training"
+},
+"kdd|2023|dyteddisentangledrepresentationlearningfordiscretetimedynamicgraph": {
+"doi": "10.1145/3580305.3599319",
+"pdf": null,
+"title": "DyTed: Disentangled Representation Learning for Discrete-time Dynamic Graph"
+},
+"kdd|2023|ecgganaframeworkforeffectiveandinterpretableelectrocardiogramanomalydetection": {
+"doi": "10.1145/3580305.3599812",
+"pdf": null,
+"title": "ECGGAN: A Framework for Effective and Interpretable Electrocardiogram Anomaly Detection"
+},
+"kdd|2023|ecommercesearchviacontentcollaborativegraphneuralnetwork": {
+"doi": "10.1145/3580305.3599320",
+"pdf": null,
+"title": "E-commerce Search via Content Collaborative Graph Neural Network"
+},
+"kdd|2023|efficientandeffectiveedgewisegraphrepresentationlearning": {
+"doi": "10.1145/3580305.3599321",
+"pdf": null,
+"title": "Efficient and Effective Edge-wise Graph Representation Learning"
+},
+"kdd|2023|efficientandjointhyperparameterandarchitecturesearchforcollaborativefiltering": {
+"doi": "10.1145/3580305.3599322",
+"pdf": null,
+"title": "Efficient and Joint Hyperparameter and Architecture Search for Collaborative Filtering"
+},
+"kdd|2023|efficientapproximationalgorithmsforspanningcentrality": {
+"doi": "10.1145/3580305.3599323",
+"pdf": null,
+"title": "Efficient Approximation Algorithms for Spanning Centrality"
+},
+"kdd|2023|efficientbileveloptimizationforrecommendationdenoising": {
+"doi": "10.1145/3580305.3599324",
+"pdf": null,
+"title": "Efficient Bi-Level Optimization for Recommendation Denoising"
+},
+"kdd|2023|efficientcentralitymaximizationwithrademacheraverages": {
+"doi": "10.1145/3580305.3599325",
+"pdf": null,
+"title": "Efficient Centrality Maximization with Rademacher Averages"
+},
+"kdd|2023|efficientcontinuousspacepolicyoptimizationforhighfrequencytrading": {
+"doi": "10.1145/3580305.3599813",
+"pdf": null,
+"title": "Efficient Continuous Space Policy Optimization for High-frequency Trading"
+},
+"kdd|2023|efficientdistributedapproximateknearestneighborgraphconstructionbymultiwayrandomdivisionforest": {
+"doi": "10.1145/3580305.3599327",
+"pdf": null,
+"title": "Efficient Distributed Approximate k-Nearest Neighbor Graph Construction by Multiway Random Division Forest"
+},
+"kdd|2023|efficientsinglesourcesimrankquerybypathaggregation": {
+"doi": "10.1145/3580305.3599328",
+"pdf": null,
+"title": "Efficient Single-Source SimRank Query by Path Aggregation"
+},
+"kdd|2023|empoweringgeneralpurposeuserrepresentationwithfulllifecyclebehaviormodeling": {
+"miss": true
+},
+"kdd|2023|empowerposthocgraphexplanationswithinformationbottleneckapretrainingandfinetuningperspective": {
+"doi": "10.1145/3580305.3599330",
+"pdf": null,
+"title": "Empower Post-hoc Graph Explanations with Information Bottleneck: A Pre-training and Fine-tuning Perspective"
+},
+"kdd|2023|endtoendinventorypredictionandcontractallocationforguaranteeddeliveryadvertising": {
+"doi": "10.1145/3580305.3599332",
+"pdf": null,
+"title": "End-to-End Inventory Prediction and Contract Allocation for Guaranteed Delivery Advertising"
+},
+"kdd|2023|endtoendquerytermweighting": {
+"doi": "10.1145/3580305.3599815",
+"pdf": null,
+"title": "End-to-End Query Term Weighting"
+},
+"kdd|2023|enhancediffusiontoimproverobustgeneralization": {
+"doi": "10.1145/3580305.3599333",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599333",
+"title": "Enhance Diffusion to Improve Robust Generalization"
+},
+"kdd|2023|enhancinggraphrepresentationslearningwithdecorrelatedpropagation": {
+"doi": "10.1145/3580305.3599334",
+"pdf": null,
+"title": "Enhancing Graph Representations Learning with Decorrelated Propagation"
+},
+"kdd|2023|enhancingnodeleveladversarialdefensesbylipschitzregularizationofgraphneuralnetworks": {
+"doi": "10.1145/3580305.3599335",
+"pdf": null,
+"title": "Enhancing Node-Level Adversarial Defenses by Lipschitz Regularization of Graph Neural Networks"
+},
+"kdd|2023|entityawaremultitasklearningforqueryunderstandingatwalmart": {
+"doi": "10.1145/3580305.3599816",
+"pdf": null,
+"title": "Entity-aware Multi-task Learning for Query Understanding at Walmart"
+},
+"kdd|2023|evolvepathtracerearlydetectionofmaliciousaddressesincryptocurrency": {
+"doi": "10.1145/3580305.3599817",
+"pdf": null,
+"title": "Evolve Path Tracer: Early Detection of Malicious Addresses in Cryptocurrency"
+},
+"kdd|2023|experimentationplatformsmeetreinforcementlearningbayesiansequentialdecisionmakingforcontinuousmonitoring": {
+"doi": "10.1145/3580305.3599818",
+"pdf": null,
+"title": "Experimentation Platforms Meet Reinforcement Learning: Bayesian Sequential Decision-Making for Continuous Monitoring"
+},
+"kdd|2023|expertknowledgeawareimagedifferencegraphrepresentationlearningfordifferenceawaremedicalvisualquestionanswering": {
+"doi": "10.1145/3580305.3599819",
+"pdf": null,
+"title": "Expert Knowledge-Aware Image Difference Graph Representation Learning for Difference-Aware Medical Visual Question Answering"
+},
+"kdd|2023|explainablefoldunderstandingalphafoldpredictionwithexplainableai": {
+"doi": "10.1145/3580305.3599337",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599337",
+"title": "ExplainableFold: Understanding AlphaFold Prediction with Explainable AI"
+},
+"kdd|2023|explicitfeatureinteractionawareupliftnetworkforonlinemarketing": {
+"doi": "10.1145/3580305.3599820",
+"pdf": null,
+"title": "Explicit Feature Interaction-aware Uplift Network for Online Marketing"
+},
+"kdd|2023|exploitingintentevolutioninecommercialqueryrecommendation": {
+"doi": "10.1145/3580305.3599821",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599821",
+"title": "Exploiting Intent Evolution in E-commercial Query Recommendation"
+},
+"kdd|2023|extractandrefinefindingasupportsubgraphsetforgraphrepresentation": {
+"doi": "10.1145/3580305.3599339",
+"pdf": null,
+"title": "EXTRACT and REFINE: Finding a Support Subgraph Set for Graph Representation"
+},
+"kdd|2023|extrememultilabelclassificationforadtargetingusingfactorizationmachines": {
+"doi": "10.1145/3580305.3599822",
+"pdf": null,
+"title": "Extreme Multi-Label Classification for Ad Targeting using Factorization Machines"
+},
+"kdd|2023|fairallocationovertimewithapplicationstocontentmoderation": {
+"doi": "10.1145/3580305.3599340",
+"pdf": null,
+"title": "Fair Allocation Over Time, with Applications to Content Moderation"
+},
+"kdd|2023|faircodafairnessawareconcurrentdispatchsystemforlargescaleinstantdeliveryservices": {
+"doi": "10.1145/3580305.3599824",
+"pdf": null,
+"title": "FairCod: A Fairness-aware Concurrent Dispatch System for Large-scale Instant Delivery Services"
+},
+"kdd|2023|fairmultilingualvandalismdetectionsystemforwikipedia": {
+"doi": "10.1145/3580305.3599823",
+"pdf": null,
+"title": "Fair Multilingual Vandalism Detection System for Wikipedia"
+},
+"kdd|2023|fairnessawarecontinuouspredictionsofmultipleanalyticstargetsindynamicnetworks": {
+"doi": "10.1145/3580305.3599341",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599341",
+"title": "Fairness-Aware Continuous Predictions of Multiple Analytics Targets in Dynamic Networks"
+},
+"kdd|2023|fastandaccuratedualwaystreamingparafac2forirregulartensorsalgorithmandapplication": {
+"doi": "10.1145/3580305.3599342",
+"pdf": null,
+"title": "Fast and Accurate Dual-Way Streaming PARAFAC2 for Irregular Tensors - Algorithm and Application"
+},
+"kdd|2023|fedapenpersonalizedcrosssilofederatedlearningwithadaptabilitytostatisticalheterogeneity": {
+"doi": "10.1145/3580305.3599344",
+"pdf": null,
+"title": "FedAPEN: Personalized Cross-silo Federated Learning with Adaptability to Statistical Heterogeneity"
+},
+"kdd|2023|fedcpseparatingfeatureinformationforpersonalizedfederatedlearningviaconditionalpolicy": {
+"doi": "10.1145/3580305.3599345",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599345",
+"title": "FedCP: Separating Feature Information for Personalized Federated Learning via Conditional Policy"
+},
+"kdd|2023|feddefenderclientsideattacktolerantfederatedlearning": {
+"doi": "10.1145/3580305.3599346",
+"pdf": null,
+"title": "FedDefender: Client-Side Attack-Tolerant Federated Learning"
+},
+"kdd|2023|federatedfewshotlearning": {
+"doi": "10.1145/3580305.3599347",
+"pdf": null,
+"title": "Federated Few-shot Learning"
+},
+"kdd|2023|fedmultimodalabenchmarkformultimodalfederatedlearning": {
+"doi": "10.1145/3580305.3599825",
+"pdf": null,
+"title": "FedMultimodal: A Benchmark for Multimodal Federated Learning"
+},
+"kdd|2023|fedpseudoprivacypreservingpseudovaluebaseddeeplearningmodelsforfederatedsurvivalanalysis": {
+"doi": "10.1145/3580305.3599348",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599348",
+"title": "FedPseudo: Privacy-Preserving Pseudo Value-Based Deep Learning Models for Federated Survival Analysis"
+},
+"kdd|2023|fedskillprivacypreservedinterpretableskilllearningviaimitation": {
+"doi": "10.1145/3580305.3599349",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599349",
+"title": "FedSkill: Privacy Preserved Interpretable Skill Learning via Imitation"
+},
+"kdd|2023|fewshotlowresourceknowledgegraphcompletionwithmultiviewtaskrepresentationgeneration": {
+"doi": "10.1145/3580305.3599350",
+"pdf": null,
+"title": "Few-shot Low-resource Knowledge Graph Completion with Multi-view Task Representation Generation"
+},
+"kdd|2023|financialdefaultpredictionviamotifpreservinggraphneuralnetworkwithcurriculumlearning": {
+"doi": "10.1145/3580305.3599351",
+"pdf": null,
+"title": "Financial Default Prediction via Motif-preserving Graph Neural Network with Curriculum Learning"
+},
+"kdd|2023|findingfavouritetuplesondatastreamswithprovablyfewcomparisons": {
+"doi": "10.1145/3580305.3599352",
+"pdf": null,
+"title": "Finding Favourite Tuples on Data Streams with Provably Few Comparisons"
+},
+"kdd|2023|flames2graphaninterpretablefederatedmultivariatetimeseriesclassificationframework": {
+"doi": "10.1145/3580305.3599354",
+"pdf": null,
+"title": "FLAMES2Graph: An Interpretable Federated Multivariate Time Series Classification Framework"
+},
+"kdd|2023|floodaflexibleinvariantlearningframeworkforoutofdistributiongeneralizationongraphs": {
+"doi": "10.1145/3580305.3599355",
+"pdf": null,
+"title": "FLOOD: A Flexible Invariant Learning Framework for Out-of-Distribution Generalization on Graphs"
+},
+"kdd|2023|freshcontentneedsmoreattentionmultifunnelfreshcontentrecommendation": {
+"doi": "10.1145/3580305.3599826",
+"pdf": null,
+"title": "Fresh Content Needs More Attention: Multi-funnel Fresh Content Recommendation"
+},
+"kdd|2023|frigatefrugalspatiotemporalforecastingonroadnetworks": {
+"doi": "10.1145/3580305.3599357",
+"pdf": null,
+"title": "Frigate: Frugal Spatio-temporal Forecasting on Road Networks"
+},
+"kdd|2023|fromhumandaystomachinesecondsautomaticallyansweringandgeneratingmachinelearningfinalexams": {
+"doi": "10.1145/3580305.3599827",
+"pdf": null,
+"title": "From Human Days to Machine Seconds: Automatically Answering and Generating Machine Learning Final Exams"
+},
+"kdd|2023|fromlabelstodecisionsamappingawareannotatormodel": {
+"doi": "10.1145/3580305.3599828",
+"pdf": null,
+"title": "From Labels to Decisions: A Mapping-Aware Annotator Model"
+},
+"kdd|2023|fsrealtowardsrealworldcrossdevicefederatedlearning": {
+"doi": "10.1145/3580305.3599829",
+"pdf": null,
+"title": "FS-REAL: Towards Real-World Cross-Device Federated Learning"
+},
+"kdd|2023|fusingmultimodalsignalsonhypercomplexspaceforextremeabstractivetextsummarizationofscientificcontents": {
+"miss": true
+},
+"kdd|2023|galvnesolvingthevneproblemwithglobalreinforcementlearningandlocaloneshotneuralprediction": {
+"doi": "10.1145/3580305.3599358",
+"pdf": null,
+"title": "GAL-VNE: Solving the VNE Problem with Global Reinforcement Learning and Local One-Shot Neural Prediction"
+},
+"kdd|2023|gatmfgraphattentionmeanfieldforverylargescalemultiagentreinforcementlearning": {
+"doi": "10.1145/3580305.3599359",
+"pdf": null,
+"title": "GAT-MF: Graph Attention Mean Field for Very Large Scale Multi-Agent Reinforcement Learning"
+},
+"kdd|2023|generalizablelowresourceactivityrecognitionwithdiverseanddiscriminativerepresentationlearning": {
+"doi": "10.1145/3580305.3599360",
+"pdf": null,
+"title": "Generalizable Low-Resource Activity Recognition with Diverse and Discriminative Representation Learning"
+},
+"kdd|2023|generalizedmatrixlocallowrankrepresentationbyrandomprojectionandsubmatrixpropagation": {
+"doi": "10.1145/3580305.3599361",
+"pdf": "https://dl.acm.org/doi/pdf/10.1145/3580305.3599361",
+"title": "Generalized Matrix Local Low Rank Representation by Random Projection and Submatrix Propagation"
+},
+"kdd|2023|generatingsynergisticformulaicalphacollectionsviareinforcementlearning": {
+"doi": "10.1145/3580305.3599831",
+"pdf": null,
+"title": "Generating Synergistic Formulaic Alpha Collections via Reinforcement Learning"
+},
+"kdd|2023|generativecausalinterpretationmodelforspatiotemporalrepresentationlearning": {
+"doi": "10.1145/3580305.3599363",
+"pdf": null,
+"title": "Generative Causal Interpretation Model for Spatio-Temporal Representation Learning"
+},
+"kdd|2023|glmdialognoisetolerantpretrainingforknowledgegroundeddialoguegeneration": {
+"doi": "10.1145/3580305.3599832",
+"pdf": null,
+"title": "GLM-Dialog: Noise-tolerant Pre-training for Knowledge-grounded Dialogue Generation"
+},
+"kdd|2023|gmocatagraphenhancedmultiobjectivemethodforcomputerizedadaptivetesting": {
+"doi": "10.1145/3580305.3599367",
+"pdf": null,
+"title": "GMOCAT: A Graph-Enhanced Multi-Objective Method for Computerized Adaptive Testing"
+},
+"kdd|2023|gracegraphselfdistillationandcompletiontomitigatedegreerelatednesses": {
+"miss": true
+}
+}

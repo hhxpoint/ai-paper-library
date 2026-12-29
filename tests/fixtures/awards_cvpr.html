@@ -1,0 +1,2824 @@
+<html><body><table><tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34375">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34375">Rethinking Personalized Aesthetics Assessment: Employing Physique Aesthetics Assessment as An Exemplification</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Haobin Zhong · Shuai He · Anlong Ming · Huadong Ma</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34375"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34375-thumb.png?t=1748181314.0931597" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            The Personalized Aesthetics Assessment (PAA) aims to accurately predict an individual's unique perception of aesthetics. With the surging demand for customization, PAA enables applications to generate personalized outcomes by aligning with individual aesthetic preferences. The prevailing PAA paradigm involves two stages: pre-training and fine-tuning, but it faces three inherent challenges: 1) The model is pre-trained using datasets of the Generic Aesthetics Assessment (GAA), but the collective preferences of GAA lead to conflicts in individualized aesthetic predictions. 2) The scope and stage of personalized surveys are related to both the user and the assessed object; however, the prevailing personalized surveys fail to adequately address assessed objects' characteristics. 3) During application usage, the cumulative multimodal feedback from an individual holds great value that should be considered for improving the PAA model but unfortunately attracts insufficient attention. To address the aforementioned challenges, we introduce a new PAA paradigm called PAA+, which is structured into three distinct stages: pre-training, fine-tuning, and domain-incremental learning.  Furthermore, to better reflect individual differences, we employ a familiar and intuitive application, physique aesthetics assessment (PhysiqueAA), to validate the PAA+ paradigm.  We propose a dataset called PhysiqueAA50K, consisting of over 50,000 fully annotated physique images. Furthermore, we develop a PhysiqueAA …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33223">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33223">UMotion: Uncertainty-driven Human Motion Estimation from Inertial and Ultra-wideband Units</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Huakun Liu · Hiroki Ota · Xin Wei · Yutaro Hirao · Monica Perusquia-Hernandez · Hideaki Uchiyama · Kiyoshi Kiyokawa</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33223"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33223-thumb.png?t=1748844736.8382022" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Sparse wearable inertial measurement units (IMUs) have gained popularity for estimating 3D human motion. However, challenges such as pose ambiguity, data drift, and limited adaptability to diverse bodies persist. To address these issues, we propose UMotion, an uncertainty-driven, online fusing-all state estimation framework for 3D human shape and pose estimation, supported by six integrated, body-worn ultra-wideband (UWB) distance sensors with IMUs. UWB sensors measure inter-node distances to infer spatial relationships, aiding in resolving pose ambiguities and body shape variations when combined with anthropometric data. Unfortunately, IMUs are prone to drift, and UWB sensors are affected by body occlusions. Consequently, we develop a tightly coupled Unscented Kalman Filter (UKF) framework that fuses uncertainties from sensor data and estimated human motion based on individual body shape. The UKF iteratively refines IMU and UWB measurements by aligning them with uncertain human motion constraints in real-time, producing optimal estimates for each. Experiments on both synthetic and real-world datasets demonstrate the effectiveness of UMotion in stabilizing sensor data and the improvement over state of the art in pose accuracy. The code will be available for research purposes.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34601">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34601">FlexiDiT: Your Diffusion Transformer Can Easily Generate High-Quality Samples with Less Compute</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Sotiris Anagnostidis · Gregor Bachmann · Yeongmin Kim · Jonas Kohler · Markos Georgopoulos · Artsiom Sanakoyeu · Yuming Du · Albert Pumarola · Ali Thabet · Edgar Schoenfeld</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34601"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/static/core/img/CVPR-logo.svg" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Despite their remarkable performance, modern Diffusion Transformers (DiTs) are hindered by substantial resource requirements during inference, stemming from the fixed and large amount of compute needed for each denoising step. In this work, we revisit the conventional static paradigm that allocates a fixed compute budget per denoising iteration and propose a dynamic strategy instead. Our simple and sample-efficient framework enables pre-trained DiT models to be converted into flexible ones --- dubbed FlexiDiT --- allowing them to process inputs at varying compute budgets. We demonstrate how a single flexible model can generate images without any drop in quality, while reducing the required FLOPs by more than $40$\% compared to their static counterparts, for both class-conditioned and text-conditioned image generation. Our method is general and agnostic to input and conditioning modalities. We show how our approach can be readily extended for video generation, where FlexiDiT models generate samples with up to $75$\% less compute without compromising performance.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34297">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34297">Structure from Collision</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Takuhiro Kaneko</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34297"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34297-thumb.png?t=1748869656.1664362" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Recent advancements in neural 3D representations, such as neural radiance fields (NeRF) and 3D Gaussian splatting (3DGS), have made accurate estimation of the 3D structure from multiview images possible. However, this capability is limited to estimating the visible external structure, and it is still difficult to identify the invisible internal structure hidden behind the surface. To overcome this limitation, we address a new task called structure from collision (SfC), which aims to estimate the structure (including the invisible internal one) of an object from the appearance changes at collision. To solve this task, we propose a novel model called SfC-NeRF, which optimizes the invisible internal structure (i.e., internal volume density) of the object through a video sequence under physical, appearance (i.e., visible external structure)-preserving, and key-frame constraints. In particular, to avoid falling into undesirable local optima owing to its ill-posed nature, we propose volume annealing, i.e., searching for the global optima by repeatedly reducing and expanding the volume. Extensive experiments on 60 cases involving diverse structures (i.e., various cavity shapes, locations, and sizes) and various material properties reveal the properties of SfC and demonstrate the effectiveness of the proposed SfC-NeRF.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33320">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33320">Structure-from-Motion with a Non-Parametric Camera Model</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yihan Wang · Linfei Pan · Marc Pollefeys · Viktor Larsson</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33320"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33320-thumb.png?t=1748808866.7765186" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            In this paper, we present a new Structure-from-Motion pipeline that uses a non-parametric camera projection model. The model is self-calibrated during the reconstruction process and can fit a wide variety of cameras, ranging from simple low-distortion pinhole cameras to more extreme optical systems such as fisheye or catadioptric cameras. The key component in our framework is an adaptive calibration procedure that can estimate partial calibrations, only modeling regions of the image where sufficient constraints are available. In experiments, we show that our method achieves comparable accuracy in scenarios where traditional Structure-from-Motion pipelines excel and it outperforms its parametric opponents in cases where they are unable to self-calibrate their parametric models.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33120">
+                                
+
+                                
+
+<div class="virtual-card">
+    
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33120">Scaling Vision Pre-Training to 4K Resolution</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Baifeng Shi · Boyi Li · Han Cai · Yao Lu · Sifei Liu · Marco Pavone · Jan Kautz · Song Han · Trevor Darrell · Pavlo Molchanov · Danny Yin</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33120"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/static/core/img/CVPR-logo.svg" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            High-resolution perception of visual details is crucial for daily tasks. Current vision pre-training, however, is still limited to low resolutions (e.g., 384x384) due to the quadratic cost of processing larger images. We introduce PS3, for Pre-training with Scale-Selective Scaling, that scales CLIP-style vision pre-training to 4K resolution with a near-constant cost. Instead of processing entire global images, PS3 is pre-trained to selectively process local regions and contrast them with local detailed captions, allowing it to learn detailed representation at high resolution with greatly reduced computational overhead. The pre-trained PS3 is able to both encode the global low-resolution image and select local high-resolution regions to process based on their saliency or relevance to a text prompt. When applied to multi-modal LLMs (MLLMs), PS3 demonstrates performance that effectively scales with the pre-training resolution and significantly improves over baselines without high-resolution pre-training. We also find current benchmarks do not require recognizing details at 4K resolution, which motivates us to propose 4KPro, a new benchmark that evaluates visual perception at 4K resolution, on which PS3 outperforms state-of-the-art MLLMs, including a 13% improvement over GPT-4o.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34607">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34607">MetricGrids: Arbitrary Nonlinear Approximation with Elementary Metric Grids based Implicit Neural Representation</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Shu Wang · Yanbo Gao · Shuai Li · Chong Lv · Xun Cai · chuankun Li · Hui Yuan · jinglin zhang</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34607"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34607-thumb.png?t=1748273786.669785" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            This paper presents MetricGrids, a novel grid-based neural representation that combines elementary metric grids in various metric spaces to approximate complex nonlinear signals. While grid-based representations are widely adopted for their efficiency and scalability, the existing feature grids with linear indexing for continuous-space points can only provide degenerate linear latent space representations, and such representations cannot be adequately compensated to represent complex nonlinear signals by the following compact decoder. To address this problem while keeping the simplicity of a regular grid structure, our approach builds upon the standard grid-based paradigm by constructing multiple elementary metric grids as high-order terms to approximate complex nonlinearities, following the Taylor expansion principle. Furthermore, we enhance model compactness with hash encoding based on different sparsities of the grids to prevent detrimental hash collisions, and a high-order extrapolation decoder to reduce explicit grid storage requirements. experimental results on both 2D and 3D reconstructions demonstrate the superior fitting and rendering accuracy of the proposed method across diverse signal types, validating its robustness and generalizability.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-35246">
+                                
+
+                                
+
+<div class="virtual-card">
+    
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/35246">Matrix3D: Large Photogrammetry Model All-in-One</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yuanxun Lu · Jingyang Zhang · Tian Fang · Jean-Daniel Nahmias · Yanghai Tsin · Long Quan · Xun Cao · Yao Yao · Shiwei Li</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-35246"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/35246-thumb.png?t=1747641057.3245177" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We present Matrix3D, a unified model that performs several photogrammetry subtasks, including pose estimation, depth prediction, and novel view synthesis using just the same model. Matrix3D utilizes a multi-modal diffusion transformer (DiT) to integrate transformations across several modalities, such as images, camera parameters, and depth maps. The key to Matrix3D's large-scale multi-modal training lies in the incorporation of a mask learning strategy. This enables full-modality model training even with partially complete data, such as bi-modality data of image-pose and image-depth pairs, thus significantly increases the pool of available training data.Matrix3D demonstrates state-of-the-art performance in pose estimation and novel view synthesis tasks. Additionally, it offers fine-grained control through multi-round interactions, making it an innovative tool for 3D content creation.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34182">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34182">Light Transport-aware Diffusion Posterior Sampling for Single-View Reconstruction of 3D Volumes</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Ludwic Leonard · Nils Thuerey · rüdiger westermann</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34182"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34182-thumb.png?t=1748251723.1070487" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We introduce a single-view reconstruction technique of volumetric fields in which multiple light scattering effects are omnipresent, such as in clouds. We model the unknown distribution of volumetric fields using an unconditional diffusion model trained on a novel benchmark dataset comprising 1,000 synthetically simulated volumetric density fields. The neural diffusion model is trained on the latent codes of a novel, diffusion-friendly, monoplanar representation. The generative model is used to incorporate a tailored parametric diffusion posterior sampling technique into different reconstruction tasks. A physically-based differentiable volume renderer is employed to provide gradients with respect to light transport in the latent space. This stands in contrast to classic NeRF approaches and makes the reconstructions better aligned with observed data. Through various experiments, we demonstrate single-view reconstruction of volumetric clouds at a previously unattainable quality.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34077">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34077">Change3D: Revisiting Change Detection and Captioning from A Video Modeling Perspective</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Duowang Zhu · Xiaohu Huang · Haiyan Huang · Hao Zhou · Zhenfeng Shao</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34077"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34077-thumb.png?t=1747879798.2244627" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            In this paper, we present Change3D, a framework that reconceptualizes the change detection and captioning tasks through video modeling. Recent methods have achieved remarkable success by regarding each pair of bi-temporal images as separate frames. They employ a shared-weight image encoder to extract spatial features and then use a change extractor to capture differences between the two images. However, image feature encoding, being a task-agnostic process, cannot attend to changed regions effectively. Furthermore, different change extractors designed for various change detection and captioning tasks make it difficult to have a unified framework. To tackle these challenges, Change3D regards the bi-temporal images as comprising two frames akin to a tiny video. By integrating learnable perception frames between the bi-temporal images, a video encoder enables the perception frames to interact with the images directly and perceive their differences. Therefore, we can get rid of the intricate change extractors, providing a unified framework for different change detection and captioning tasks. We verify Change3D on multiple tasks, encompassing change detection (including binary change detection, semantic change detection, and building damage assessment) and change captioning, across eight standard benchmarks. Without bells and whistles, this simple yet effective framework can achieve superior performance with an ultra-light …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32722">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32722">Relative Pose Estimation through Affine Corrections of Monocular Depth Priors</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yifan Yu · Shaohui Liu · Rémi Pautrat · Marc Pollefeys · Viktor Larsson</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32722"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32722-thumb.png?t=1748010545.938672" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Monocular depth estimation (MDE) models have undergone significant advancements over recent years. Many MDE models aim to predict affine-invariant relative depth from monocular images, while recent developments in large-scale training and vision foundation models enable reasonable estimation of metric (absolute) depth. However, effectively leveraging these predictions for geometric vision tasks, in particular relative pose estimation, remains relatively under explored. While depths provide rich constraints for cross-view image alignment, the intrinsic noise and ambiguity from the monocular depth priors present practical challenges to improving upon classic keypoint-based solutions. In this paper, we develop three solvers for relative pose estimation that explicitly account for independent affine (scale and shift) ambiguities, covering both calibrated and uncalibrated conditions. We further propose a hybrid estimation pipeline that combines our proposed solvers with classic point-based solvers and epipolar constraints. We find that the affine correction modeling is beneficial to not only the relative depth priors but also, surprisingly, the "metric" ones. Results across multiple datasets demonstrate large improvements of our approach over classic keypoint-based baselines and PnP-based solutions, under both calibrated and uncalibrated setups. We also show that our method improves consistently with different feature matchers and MDE models, and can further benefit from very recent …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33280">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33280">DexGrasp Anything: Towards Universal Robotic Dexterous Grasping with Physics Awareness</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yiming Zhong · Qi Jiang · Jingyi Yu · Yuexin Ma</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33280"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33280-thumb.png?t=1748607920.9513748" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            A dexterous hand capable of grasping any object is essential for the development of general-purpose embodied intelligent robots. However, due to the high degree of freedom in dexterous hands and the vast diversity of objects, generating high-quality, usable grasping poses in a robust manner is a significant challenge. In this paper, we introduce DexGrasp Anything, a method that effectively integrates physical constraints into both the training and sampling phases of a diffusion-based generative model, achieving state-of-the-art performance across nearly all open datasets. Additionally, we present a new dexterous grasping dataset containing over 3.4 million diverse grasping poses for more than 15k different objects, demonstrating its potential to advance universal dexterous grasping. The code of our method and our dataset will be publicly released soon.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33364">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33364">WonderWorld: Interactive 3D Scene Generation from a Single Image</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Hong-Xing Yu · Haoyi Duan · Charles Herrmann · William Freeman · Jiajun Wu</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33364"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33364-thumb.png?t=1748573174.75578" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We present WonderWorld, a novel framework for interactive 3D scene generation that enables users to interactively specify scene contents and layout and see the created scenes in low latency. The major challenge lies in achieving fast generation of 3D scenes. Existing scene generation approaches fall short of speed as they often require (1) progressively generating many views and depth maps, and (2) time-consuming optimization of the scene representations. Our approach does not need multiple views, and it leverages a geometry-based initialization that significantly reduces optimization time. Another challenge is generating coherent geometry that allows all scenes to be connected. We introduce the guided depth diffusion that allows partial conditioning of depth estimation. WonderWorld generates connected and diverse 3D scenes in less than 10 seconds on a single A6000 GPU, enabling real-time user interaction and exploration. We will release full code and software for reproducibility.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33138">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33138">Multi-Label Prototype Visual Spatial Search for Weakly Supervised Semantic Segmentation</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Songsong Duan · Xi Yang · Nannan Wang</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33138"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33138-thumb.png?t=1745833942.5437446" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Existing Weakly Supervised Semantic Segmentation (WSSS) relies on the CNN-based Class Activation Map (CAM) and Transformer-based self-attention map to generate class-specific masks for semantic segmentation. However, CAM and self-attention maps usually cause incomplete segmentation due to classification bias issue. To address this issue, we propose a Multi-Label Prototype Visual Spatial Search (MuP-VSS) method with a spatial query mechanism, which learns a set of learnable class token vectors as queries to search the similarity visual tokens from image patch tokens. Specifically, MuP-VSS consists of two key components: \textbf{multi-label prototype representation} and \textbf{multi-label prototype optimization}. The former designs a global embedding to learn the global tokens from the images, and then proposes a Prototype Embedding Module (PEM) to interact with patch tokens to understand the local semantic information. The latter utilizes the exclusivity and consistency principles of the multi-label prototypes to design three prototype losses to optimize them, which contain cross-class prototype (CCP) contrastive loss, cross-image prototype (CIP) contrastive loss, and patch-to-prototype (P2P) consistency loss. CCP loss models exclusivity of multi-label prototypes learned from a single image to enhance the discriminative properties of each class better. CCP loss learns the consistency of the same class-specific prototypes extracted from multiple images to enhance …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33172">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33172">High-fidelity 3D Object Generation from Single Image with RGBN-Volume Gaussian Reconstruction Model</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yiyang Shen · Kun Zhou · He Wang · Yin Yang · Tianjia Shao</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33172"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33172-thumb.png?t=1747814386.697396" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Recently single-view 3D generation via Gaussian splatting has emerged and developed quickly. They learn 3D Gaussians from 2D RGB images generated from pre-trained multi-view diffusion (MVD) models, and have shown a promising avenue for 3D generation through a single image. Despite the current progress, these methods still suffer from the inconsistency jointly caused by the geometric ambiguity in the 2D images, and the lack of structure of 3D Gaussians, leading to distorted and blurry 3D object generation. In this paper, we propose to fix these issues by GS-RGBN, a new RGBN-volume Gaussian Reconstruction Model designed to generate high-fidelity 3D objects from single-view images. Our key insight is a structured 3D representation can simultaneously mitigate the afore-mentioned two issues. To this end, we propose a novel hybrid Voxel-Gaussian representation, where a 3D voxel representation contains explicit 3D geometric information, eliminating the geometric ambiguity from 2D images. It also structures Gaussians during learning so that the optimization tends to find better local optima. Our 3D voxel representation is obtained by a fusion module that aligns RGB features and surface normal features, both of which can be estimated from 2D images. Extensive experiments demonstrate the superiority of our methods over prior works in …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33489">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33489">SeCap: Self-Calibrating and Adaptive Prompts for Cross-view Person Re-Identification in Aerial-Ground Networks</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Shining Wang · Yunlong Wang · Ruiqi Wu · Bingliang Jiao · Wenxuan Wang · Peng Wang</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33489"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33489-thumb.png?t=1748276077.4125352" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            When discussing the Aerial-Ground Person Re-identification (AGPReID) task, we face the main challenge of the significant appearance variations caused by different viewpoints, making identity matching difficult. To address this issue, previous methods attempt to reduce the differences between viewpoints by critical attributes and decoupling the viewpoints. While these methods can mitigate viewpoint differences to some extent, they still face two main issues: (1) difficulty in handling viewpoint diversity and (2) neglect of the contribution of local features. To effectively address these challenges, we design and implement the Self-Calibrating and Adaptive Prompt (SeCap) method for the AGPReID task. The core of this framework relies on the Prompt Re-calibration Module (PRM), which adaptively re-calibrates prompts based on the input. Combined with the Local Feature Refinement Module (LFRM), SeCap can extract view-invariant features from local features for AGPReID. Meanwhile, given the current scarcity of datasets in the AGPReID field, we further contribute two real-world Large-scale Aerial-Ground Person Re-Identification datasets, LAGPeR and G2APS-ReID. The former is collected and annotated by us independently, covering 4,231 unique identities and containing 63,841 high-quality images; the latter is reconstructed from the person search dataset G2APS. Through extensive experiments on AGPReID datasets, we demonstrate that SeCap is a feasible …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34270">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34270">Augmented Deep Contexts for Spatially Embedded Video Coding</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yifan Bian · Chuanbo Tang · Li Li · Dong Liu</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34270"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34270-thumb.png?t=1747547057.0361335" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Most Neural Video Codecs (NVCs) only employ temporal references to generate temporal-only contexts and latent prior. These temporal-only NVCs fail to handle large motions or emerging objects due to limited contexts and misaligned latent prior. To relieve the limitations, we propose a Spatially Embedded Video Codec (SEVC), in which the low-resolution video is compressed for spatial references. Firstly, our SEVC leverages both spatial and temporal references to generate augmented motion vectors and hybrid spatial-temporal contexts. Secondly, to address the misalignment issue in latent prior and enrich the prior information, we introduce a spatial-guided latent prior augmented by multiple temporal latent representations. At last, we design a joint spatial-temporal optimization to learn quality-adaptive bit allocation for spatial references, further boosting rate-distortion performance. Experimental results show that our SEVC effectively alleviates the limitations in handling large motions or emerging objects, and also reduces 11.9\% more bitrate than the previous state-of-the-art NVC while providing an additional low-resolution bitstream.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33483">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33483">Prior-free 3D Object Tracking</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Xiuqiang Song · Li Jin · Zhengxian Zhang · Jiachen Li · Fan Zhong · Guofeng Zhang · Xueying Qin</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33483"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33483-thumb.png?t=1748356001.3936017" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            In this paper, we introduce a novel, truly prior-free 3D object tracking method that operates without given any model or training priors. Unlike existing methods that typically require pre-defined 3D models or specific training datasets as priors, which limit their applicability, our method is free from these constraints. Our method consists of a geometry generation module and a pose optimization module. Its core idea is to enable these two modules to automatically and iteratively enhance each other, thereby gradually building all the necessary information for the tracking task. We thus call the method as Bidirectional Iterative Tracking(BIT). The geometry generation module starts without priors and gradually generates high-precision mesh models for tracking, while the pose optimization module generates additional data during object tracking to further refine the generated models. Moreover, the generated 3D models can be stored and easily reused, allowing for seamless integration into various other tracking systems, not just our methods. Experimental results demonstrate that BIT outperforms many existing methods, even those that extensively utilize prior knowledge, while BIT does not rely on such information. Additionally, the generated 3D models deliver results comparable to actual 3D models, highlighting their superior and innovative qualities.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34872">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34872">Filter Images First, Generate Instructions Later: Pre-Instruction Data Selection for Visual Instruction Tuning</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Bardia Safaei · Faizan Siddiqui · Jiacong Xu · Vishal M. Patel · Shao-Yuan Lo</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34872"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34872-thumb.png?t=1748829039.783482" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Visual instruction tuning (VIT) for large vision-language models (LVLMs) requires training on expansive datasets of image-instruction pairs, which can be costly. Recent efforts in VIT data selection aim to select a small subset of high-quality image-instruction pairs, reducing VIT runtime while maintaining performance comparable to full-scale training. However, a major challenge often overlooked is that generating instructions from unlabeled images for VIT is highly expensive. Most existing VIT datasets rely heavily on human annotations or paid services like the GPT API, which limits users with constrained resources from creating VIT datasets for custom applications. To address this, we introduce Pre-Instruction Data Selection (PreSel), a more practical data selection paradigm that directly selects the most beneficial unlabeled images and generates instructions only for the selected images. PreSel first estimates the relative importance of each vision task within VIT datasets to derive task-wise sampling budgets. It then clusters image features within each task, selecting the most representative images with the budget. This approach reduces computational overhead for both instruction generation during VIT data formation and LVLM fine-tuning. By generating instructions for only 15% of the images, PreSel achieves performance comparable to full-data VIT on the LLaVA-1.5 and Vision-Flan datasets. Code will be …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33137">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33137">Order-One Rolling Shutter Cameras</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Marvin Anas Hahn · Kathlén Kohn · Orlando Marigliano · Tomas Pajdla</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33137"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33137-thumb.png?t=1748731708.4233284" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Rolling shutter (RS) cameras dominate consumer and smartphone markets. Several methods for computing the absolute pose of RS cameras have appeared in the last 20 years, but the relative pose problem has not been fully solved yet. We provide a unified theory for the important class of order-one rolling shutter (RS$_1$) cameras. These cameras generalize the perspective projection to RS cameras, projecting a generic space point to exactly one image point via a rational map. We introduce a new back-projection RS camera model, characterize RS$_1$ cameras, construct explicit parameterizations of such cameras, and determine the image of a space line. We classify all minimal problems for solving the relative camera pose problem with linear RS$_1$ cameras and discover new practical cases. Finally, we show how the theory can be used to explain RS models previously used for absolute pose computation.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32541">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32541">Realistic Test-Time Adaptation of Vision-Language Models</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Maxime Zanella · Clément Fuchs · Christophe De Vleeschouwer · Ismail Ben Ayed</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32541"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32541-thumb.png?t=1748717290.5924504" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            The zero-shot capabilities of Vision-Language Models (VLMs) have been widely leveraged to improve predictive performance. However, previous works on transductive or test-time adaptation (TTA) often make strong assumptions about the data distribution, such as the presence of all classes. Our work challenges these favorable deployment scenarios, and introduces a more realistic evaluation framework, including: (i) a variable number of effective classes for adaptation within a single batch, and (ii) non-i.i.d. batches of test samples in online adaptation settings. We provide comprehensive evaluations, comparisons, and ablation studies that demonstrate how current transductive or TTA methods for VLMs systematically compromise the models’ initial zero-shot robustness across various realistic scenarios, favoring performance gains under advantageous assumptions about the test samples' distributions. Furthermore, we introduce Stat${\cal A}$, a versatile method that could handle a wide range of deployment scenarios, including those with a variable number of effective classes at test time. Our approach incorporates a novel regularization term designed specifically for VLMs, which acts as a statistical anchor preserving the initial text-encoder knowledge, particularly in low-data regimes. Code will be made available.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34485">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34485">SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yuzheng Liu · Siyan Dong · Shuzhe Wang · Yingda Yin · Yanchao Yang · Qingnan Fan · Baoquan Chen</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34485"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34485-thumb.png?t=1748486047.930679" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            In this paper, we introduce SLAM3R, a novel and effective monocular RGB SLAM system for real-time and high-quality dense 3D reconstruction. SLAM3R provides an end-to-end solution by seamlessly integrating local 3D reconstruction and global coordinate registration through feed-forward neural networks. Given a video input, the system first converts it into overlapping clips using a sliding window mechanism. Unlike traditional pose optimization-based methods, SLAM3R directly regresses 3D pointmaps from RGB images and then progressively aligns and deforms these local pointmaps to create a globally consistent scene reconstruction - all without explicitly solving any camera parameters. Experiments across datasets consistently show that SLAM3R achieves state-of-the-art reconstruction accuracy and completeness while maintaining real-time performance at 20+ FPS. Upon acceptance, we will release our code to support further research.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33321">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33321">HyperLoRA: Parameter-Efficient Adaptive Generation for Portrait Synthesis</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Mengtian Li · Jinshu Chen · Wanquan Feng · Bingchuan Li · Fei Dai · Songtao Zhao · Qian HE</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33321"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33321-thumb.png?t=1748240899.0265205" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Personalized portrait synthesis, essential in domains like social entertainment, has recently made significant progress. Person-wise fine-tuning based methods, such as LoRA and DreamBooth, can produce photorealistic outputs but need training on individual samples, consuming time and resources and posing an unstable risk. Adapter based techniques such as IP-Adapter freeze the foundational model parameters and employ a plug-in architecture to enable zero-shot inference, but they often exhibit a lack of naturalness and authenticity, which are not to be overlooked in portrait synthesis tasks. In this paper, we introduce a parameter-efficient adaptive generation method, namely HyperLoRA, that uses an adaptive plug-in network to generate LoRA weights, merging the superior performance of LoRA with the zero-shot capability of adapter scheme. Through our carefully designed network structure and training strategy, we achieve zero-shot personalized portrait generation (supporting both single and multiple image inputs) with high photorealism, fidelity, and editability.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34510">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34510">SAMWISE: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Claudia Cuttano · Gabriele Trivigno · Gabriele Rosi · Carlo Masone · Giuseppe Averta</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34510"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34510-thumb.png?t=1748806944.4404411" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Referring Video Object Segmentation (RVOS) relies on natural language expressions to segment an object in a video clip.Existing methods restrict reasoning either to independent short clips, losing global context, or process the entire video offline, impairing their application in a streaming fashion. In this work, we aim to surpass these limitations and design an RVOS method capable of effectively operating in streaming-like scenarios while retaining contextual information from past frames. We build upon the Segment-Anything 2 (SAM2) model, that provides robust segmentation and tracking capabilities and is naturally suited for streaming processing. We make SAM2 wiser, by empowering it with natural language understanding and explicit temporal modeling  at the feature extraction stage, without fine-tuning its weights, and without outsourcing modality interaction to external models. To this end, we introduce a novel adapter module that injects temporal information and multi-modal cues in the feature extraction process. We further reveal the phenomenon of tracking bias in SAM2 and propose a learnable module to adjust its tracking focus when the current frame features suggest a new object more aligned with the caption. Our proposed method, \ours, achieves state-of-the-art across various benchmarks, by adding a negligible overhead of just 4.2 M parameters.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34721">
+                                
+
+                                
+
+<div class="virtual-card">
+    
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34721">Towards In-the-wild 3D Plane Reconstruction from a Single Image</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Jiachen Liu · Rui Yu · Sili Chen · Sharon X. Huang · Hengkai Guo</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34721"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34721-thumb.png?t=1748838594.9468465" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            3D plane reconstruction from a single image is a crucial yet challenging topic in 3D computer vision. Previous state-of-the-art (SOTA) methods have focused on training their system on a single dataset from either indoor or outdoor domain, limiting their generalizability across diverse testing data. In this work, we introduce a novel framework dubbed ZeroPlane, a Transformer-based model targeting zero-shot 3D plane detection and reconstruction from a single image, over diverse domains and environments. To enable data-driving models on multiple domains, we have curated a large-scale (over 14 datasets and 560,000 images), high-resolution, densely-annotated planar benchmark from various indoor and outdoor scenes. To address the challenge of achieving desirable planar geometry on multi-dataset training, we propose to disentangle the representation of plane normal and offset, and employ an exemplar-guided, classification-then-regression paradigm to learn plane and offset respectively. Additionally, we employ advanced backbones as image encoder, and present an effective pixel-geometry-enhanced plane embedding module to further facilitate planar reconstruction. Extensive experiments across multiple zero-shot evaluation datasets have demonstrated that our approach significantly outperforms previous methods on both reconstruction accuracy and generalizability, especially over in-the-wild data. We will release all of the labeled data, code and models upon the acceptance of this paper.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32950">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32950">Towards Scalable Human-aligned Benchmark for Text-guided Image Editing</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Suho Ryu · Kihyun Kim · Eugene Baek · Dongsoo Shin · Joonseok Lee</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32950"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32950-thumb.png?t=1748700942.6387713" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            A variety of text-guided image editing models have been proposed recently. However, there is no widely-accepted standard evaluation method mainly due to the subjective nature of the task, letting researchers rely on manual user study. To address this, we introduce a novel Human-Aligned benchmark for Text-guided Image Editing (HATIE). Providing a large-scale benchmark set covering a wide range of editing tasks, it allows reliable evaluation, not limited to specific easy-to-evaluate cases. Also, HATIE provides a fully-automated and omnidirectional evaluation pipeline. Particularly, we combine multiple scores measuring various aspects of editing so as to align with human perception. We empirically verify that the evaluation of HATIE is indeed human-aligned in various aspects, and provide benchmark results on several state-of-the-art models to provide deeper insights on their performance.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34556">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34556">UniReal: Universal Image Generation and Editing via Learning Real-world Dynamics</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Xi Chen · Zhifei Zhang · He Zhang · Yuqian Zhou · Soo Ye Kim · Qing Liu · Yijun Li · Jianming Zhang · Nanxuan Zhao · Yilin Wang · Hui Ding · Zhe Lin · Hengshuang Zhao</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34556"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34556-thumb.png?t=1748338519.6351762" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We introduce UniReal, a unified framework designed to address various image generation and editing tasks. Existing solutions often vary by tasks, yet share fundamental principles: preserving consistency between inputs and outputs while capturing visual variations. Inspired by recent video generation models that effectively balance consistency and variation across frames, we propose a unifying approach that treats image-level tasks as discontinuous video generation. Specifically, we treat varying numbers of input and output images as frames, enabling seamless support for tasks such as image generation, editing, composition, etc. Although designed for image-level tasks, we leverage videos as a scalable source for universal supervision. UniReal learns world dynamics from large-scale videos, demonstrating advanced capability in handling shadows, reflections, pose variation, and object interaction, while also exhibiting emergent capability for novel applications.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34244">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34244">HOT3D: Hand and Object Tracking in 3D from Egocentric Multi-View Videos</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Prithviraj Banerjee · Sindi Shkodrani · Pierre Moulon · Shreyas Hampali · Shangchen Han · Fan Zhang · Linguang Zhang · Jade Fountain · Edward Miller · Selen Basol · Richard Newcombe · Robert Wang · Jakob Engel · Tomas Hodan</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34244"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34244-thumb.png?t=1748868612.9235594" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We introduce HOT3D, a publicly available dataset for egocentric hand and object tracking in 3D. The dataset offers over 833 minutes (more than 3.7M images) of multi-view RGB/monochrome image streams showing 19 subjects interacting with 33 diverse rigid objects, multi-modal signals such as eye gaze or scene point clouds, as well as comprehensive ground truth annotations including 3D poses of objects, hands, and cameras, and 3D models of hands and objects. In addition to simple pick-up/observe/put-down actions, HOT3D contains scenarios resembling typical actions in a kitchen, office, and living room environment. The dataset is recorded by two head-mounted devices from Meta: Project Aria, a research prototype of light-weight AR/AI glasses, and Quest 3, a production VR headset sold in millions of units. Ground-truth poses were obtained by a professional motion-capture system using small optical markers attached to hands and objects. Hand annotations are provided in the UmeTrack and MANO formats and objects are represented by 3D meshes with PBR materials obtained by an in-house scanner. In our experiments, we demonstrate the effectiveness of multi-view egocentric data for three popular tasks: 3D hand tracking, 6DoF object pose estimation, and 3D lifting of unknown in-hand objects. The evaluated multi-view methods, whose benchmarking …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34824">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34824">Label Shift Meets Online Learning: Ensuring Consistent Adaptation with Universal Dynamic Regret</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yucong Dai · Shilin Gu · Ruidong Fan · Chao Xu · Chenping Hou</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34824"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34824-thumb.png?t=1748249537.5331821" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Label shift, which investigates the adaptation of label distributions between the fixed source and target domains, has attracted significant research interests and broad applications in offline settings. In real-world scenarios, however, data often arrives as a continuous stream. Addressing label shift in online learning settings is paramount. Existing strategies, which tailor traditional offline label shift techniques to online settings, have degraded performance due to the inconsistent estimation of label distributions and violation of convex assumption for theoretical guarantee. In this paper, we propose a novel method to ensure consistent adaptation to online label shift. We construct a new convex risk estimator that is pivotal for both online optimization and theoretical analysis. Furthermore, we enhance an optimistic online algorithm as the base learner and refine the classifier using an ensemble method. Theoretically, we derive a universal dynamic regret which achieves minimax optimal. Extensive experiments on both real-world datasets and human motion task demonstrate the superiority of our method comparing existing methods.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34151">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34151">Erase Diffusion: Empowering Object Removal Through Calibrating Diffusion Pathways</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yi Liu · Hao Zhou · Benlei Cui · Wenxiang Shang · Ran Lin</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34151"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34151-thumb.png?t=1748262902.4688058" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Erase inpainting, or object removal, aims to precisely remove target objects within masked regions while preserving the overall consistency of the surrounding content. Despite diffusion-based methods have made significant strides in the field of image inpainting, challenges remain regarding the emergence of unexpected objects or artifacts. We assert that the inexact diffusion pathways established by existing standard optimization paradigms constrain the efficacy of object removal. To tackle these challenges, we propose a novel Erase Diffusion, termed EraDiff, aimed at unleashing the potential power of standard diffusion in the context of object removal. In contrast to standard diffusion, the  EraDiff adapts both the optimization paradigm and the network to improve the coherence and elimination of the erasure results.We first introduce a Chain-Rectifying Optimization (CRO) paradigm, a sophisticated diffusion process specifically designed to align with the objectives of erasure. This paradigm establishes innovative diffusion transition pathways that simulate the gradual elimination of objects during optimization, allowing the model to accurately capture the intent of object removal. Furthermore, to mitigate deviations caused by artifacts during the sampling pathways, we develop a simple yet effective Self-Rectifying Attention (SRA) mechanism. The SRA calibrates the sampling pathways by altering self-attention activation, allowing the model to effectively …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33282">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33282">BADGR: Bundle Adjustment Diffusion Conditioned by Gradients for Wide-Baseline Floor Plan Reconstruction</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yuguang Li · Ivaylo Boyadzhiev · Zixuan Liu · Linda Shapiro · Alex Colburn</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33282"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33282-thumb.png?t=1748210437.3851945" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Reconstructing precise camera poses and floor plan layouts from a set of wide-baseline RGB panoramas is a difficult and unsolved problem. We present BADGR, a novel diffusion model which performs both reconstruction and bundle adjustment (BA) optimization tasks, to refine camera poses and layouts from a given coarse state using 1D floor boundary information from dozens of images of varying input densities. Unlike a guided diffusion model, BADGR is conditioned on dense per-feature outputs from a single-step Levenberg-Marquardt (LM) optimizer and is trained to predict camera and wall positions while minimizing reprojection errors for view-consistency. The objective of layout generation from denoising diffusion process complements BA optimization by providing additional learned layout-structural constraints on top of the co-visible features across images. These constraints help BADGR to make plausible guesses on spatial relations which help constrain pose graph, such as wall adjacency, collinearity, and learn to mitigate errors from dense boundary observations with global contexts. BADGR trains exclusively on 2D floor plans, simplifying data acquisition, enabling robust augmentation, and supporting variety of input densities. Our experiments and analysis validate our method, which significantly outperforms the state-of-the-art pose and floor plan layouts reconstruction with different input densities.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33145">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33145">ETAP: Event-based Tracking of Any Point</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Friedhelm Hamann · Daniel Gehrig · Filbert Febryanto · Kostas Daniilidis · Guillermo Gallego</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33145"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33145-thumb.png?t=1748808245.9928293" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Tracking any point (TAP) recently shifted the motion estimation paradigm from focusing on individual salient points with local templates to tracking arbitrary points with global image contexts. However, while research has mostly focused on driving the accuracy of models in nominal settings, addressing scenarios with difficult lighting conditions and high-speed motions remains out of reach due to the limitations of the sensor. This work addresses this challenge with the first event camera-based TAP method. It leverages the high temporal resolution and high dynamic range of event cameras for robust high-speed tracking, and the global contexts in TAP methods to handle asynchronous and sparse event measurements. We further extend the TAP framework to handle event feature variations induced by motion - thereby addressing an open challenge in purely event-based tracking - with a novel feature alignment loss which ensures the learning of motion-robust features. Our method is trained with data from a new data generation pipeline and systematically ablated across all design decisions. Our method shows strong cross-dataset generalization and performs 135% better on the average Jaccard metric than the baselines. Moreover, on an established feature tracking benchmark, it achieves a 19% improvement over the previous best event-only method and even …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33309">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33309">CH3Depth: Efficient and Flexible Depth Foundation Model with Flow Matching</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Jiaqi Li · Yiran Wang · Jinghong Zheng · Junrui Zhang · Liao Shen · Tianqi Liu · Zhiguo Cao</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33309"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33309-thumb.png?t=1748509388.3248096" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Depth estimation is a fundamental task in 3D vision. An ideal depth estimation model is expected to embrace meticulous detail, temporal consistency, and high efficiency. Although existing foundation models can perform well in certain specific aspects, most of them fall short of fulfilling all the above requirements simultaneously. In this paper, we present CH$_3$Depth, an efficient and flexible model for depth estimation with flow matching to address this challenge. Specifically, 1) we reframe the optimization objective of flow matching as a scale-variable velocity field to improve accuracy. 2) To enhance efficiency, we propose non-uniform sampling to achieve better prediction with fewer sampling steps. 3) We design the Latent Temporal Stabilizer (LTS) to enhance temporal consistency by aggregating latent codes of adjacent frames, enabling our method to be lightweight and compatible for video depth estimation. CH$_3$Depth achieves state-of-the-art performance in zero-shot evaluations across multiple image and video datasets, excelling in prediction accuracy, efficiency, and temporal consistency, highlighting its potential as the next foundation model for depth estimation.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33994">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33994">Assessing and Learning Alignment of Unimodal Vision and Language Models</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Le Zhang · Qian Yang · Aishwarya Agrawal</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33994"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33994-thumb.png?t=1748283871.2329118" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            How well are unimodal vision and language models aligned? Although prior work have approached answering this question, their assessment methods do not directly translate to how these models are used in practical vision-language tasks. In this paper, we propose a direct assessment method, inspired by linear probing, to assess vision-language alignment. We identify that the degree of alignment of the SSL vision models depends on their SSL training objective, and we find that the clustering quality of SSL representations has a stronger impact on alignment performance than their linear separability. Next, we introduce Swift Alignment of Image and Language (SAIL), a efficient transfer learning framework that aligns pretrained unimodal vision and language models for downstream vision-language tasks. Since SAIL leverages the strengths of pretrained unimodal models, it requires significantly fewer ($\sim$6\%) paired image-text data for the multimodal alignment compared to models like CLIP which are trained from scratch. SAIL training only requires a single A100 GPU, $\sim$5 hours of training and can accommodate a batch size up to 32,768. SAIL achieves 73.4\% zero-shot accuracy on ImageNet (vs. CLIP's 72.7\%) and excels in zero-shot retrieval, complex reasoning, and semantic segmentation. Additionally, SAIL improves the language-compatibility of vision encoders that in turn …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34447">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34447">MAtCha Gaussians: Atlas of Charts for High-Quality Geometry and Photorealism From Sparse Views</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Antoine Guédon · Tomoki Ichikawa · Kohei Yamashita · Ko Nishino</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34447"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34447-thumb.png?t=1748300418.7519474" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We present a novel appearance model that simultaneously realizes explicit high-quality 3D surface mesh recovery and photorealistic novel view synthesis from sparse view samples. Our key idea is to model the underlying scene geometry Mesh as an Atlas of Charts which we render with 2D Gaussian surfels (MAtCha Gaussians). MAtCha distills high-frequency scene surface details from an off-the-shelf monocular depth estimator and refines it through Gaussian surfel rendering. The Gaussian surfels are attached to the charts on the fly, satisfying photorealism of neural volumetric rendering and crisp geometry of a mesh model, \ie, two seemingly contradicting goals in a single model. At the core of MAtCha lies a novel neural deformation model and a structure loss that preserve the fine surface details distilled from learned monocular depths while addressing their fundamental scale ambiguities. Results of extensive experimental validation demonstrate MAtCha's state-of-the-art quality of surface reconstruction and photorealism on-par with top contenders but with dramatic reduction in the number of input views and computational time. We believe MAtCha will serve as a foundational tool for any visual application in vision, graphics, and robotics that require explicit geometry in addition to photorealism.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32482">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32482">DefectFill: Realistic Defect Generation with Inpainting Diffusion Model for Visual Inspection</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Jaewoo Song · Daemin Park · Kanghyun Baek · Sangyub Lee · Jooyoung Choi · Eunji Kim · Sungroh Yoon</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32482"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32482-thumb.png?t=1748594747.674583" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Developing effective visual inspection models remains challenging due to the scarcity of defect data, especially in new or low-defect-rate manufacturing processes. While recent approaches have attempted to generate defect images using image generation models, producing highly realistic defects remains difficult. In this paper, we propose DefectFill, a novel method for realistic defect generation that requires only a few reference defect images. DefectFill leverages a fine-tuned inpainting diffusion model, optimized with our custom loss functions that incorporate defect, object, and cross-attention terms. This approach enables the inpainting diffusion model to precisely capture detailed, localized defect features and seamlessly blend them into defect-free objects. Additionally, we introduce the Low-Fidelity Selection method to further enhance the quality of the generated defect samples. Experiments demonstrate that DefectFill can generate high-quality defect images, and visual inspection models trained on these images achieve state-of-the-art performance on the MVTec AD dataset.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-35194">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/35194">Circumventing Shortcuts in Audio-visual Deepfake Detection Datasets with Unsupervised Learning</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Stefan Smeu · Dragos-Alexandru Boldisor · Dan Oneata · Elisabeta Oneata</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-35194"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/35194-thumb.png?t=1748425660.2471597" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Good datasets are essential for developing and benchmarking any machine learning system. Their importance is even more extreme for safety critical applications such as deepfake detection---the focus of this paper. Here we reveal that two of the most widely used audio-video deepfake datasets suffer from a previously unidentified spurious feature: the leading silence. Fake videos start with a very brief moment of silence and based on this feature alone, we can separate the real and fake samples almost perfectly. As such, previous audio-only and audio-video models exploit the presence of silence in the fake videos and consequently perform worse when the leading silence is removed. To circumvent latching on such unwanted artifact and possibly other unrevealed ones we propose a shift from  supervised to unsupervised learning by training models exclusively on real data. We show that by aligning self-supervised audio-video representations we remove the risk of relying on dataset-specific biases and improve robustness in deepfake detection.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32886">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32886">EvEnhancer: Empowering Effectiveness, Efficiency and Generalizability for Continuous Space-Time Video Super-Resolution with Events</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Shuoyan Wei · Feng Li · Shengeng Tang · Yao Zhao · Huihui Bai</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32886"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32886-thumb.png?t=1747992563.2983687" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Continuous space-time video super-resolution (C-STVSR) endeavors to upscale videos simultaneously at arbitrary spatial and temporal scales, which has recently garnered increasing interest. However, prevailing methods struggle to yield satisfactory videos at out-of-distribution spatial and temporal scales. On the other hand, event streams characterized by high temporal resolution and high dynamic range, exhibit compelling promise in vision tasks. This paper presents EvEnhancer, an innovative approach that marries the unique advantages of event streams to elevate effectiveness, efficiency, and generalizability for C-STVSR. Our approach hinges on two pivotal components: 1) Event-adapted synthesis capitalizes on the spatiotemporal correlations between frames and events to discern and learn long-term motion trajectories, enabling the adaptive interpolation and fusion of informative spatiotemporal features; 2) Local implicit video transformer integrates local implicit video neural function with cross-scale spatiotemporal attention to learn continuous video representations utilized to generate plausible videos at arbitrary resolutions and frame rates. Experiments show that EvEnhancer achieves superiority on synthetic and real-world datasets and preferable generalizability on out-of-distribution scales against state-of-the-art methods.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33623">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33623">MoSca: Dynamic Gaussian Fusion from Casual Videos via 4D Motion Scaffolds</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Jiahui Lei · Yijia Weng · Adam W Harley · Leonidas Guibas · Kostas Daniilidis</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33623"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/static/core/img/CVPR-logo.svg" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We introduce 4D Motion Scaffolds (MoSca), a modern 4D reconstruction system designed to reconstruct and synthesize novel views of dynamic scenes from monocular videos captured casually in the wild. To address such a challenging and ill-posed inverse problem, we leverage prior knowledge from foundational vision models and lift the video data to a novel Motion Scaffold (MoSca) representation, which compactly and smoothly encodes the underlying motions/deformations. The scene geometry and appearance are then disentangled from the deformation field and are encodedby globally fusing the Gaussians anchored onto the MoSca and optimized via Gaussian Splatting. Additionally, camera focal length and poses can be solved using bundle adjustment without the need of any other pose estimation tools.Experiments demonstrate state-of-the-art performance on dynamic rendering benchmarks and its effectiveness on real videos.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34004">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34004">GaussianUDF: Inferring Unsigned Distance Functions through 3D Gaussian Splatting</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Shujuan Li · Yu-Shen Liu · Zhizhong Han</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34004"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34004-thumb.png?t=1748703018.3834996" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Reconstructing open surfaces from multi-view images is vital in digitalizing complex objects in daily life. A widely used strategy is to learn unsigned distance functions (UDFs) by checking if their appearance conforms to the image observations through neural rendering. However, it is still hard to learn the continuous and implicit UDF representations through 3D Gaussians splatting (3DGS) due to the discrete and explicit scene representations, i.e., 3D Gaussians. To resolve this issue, we propose a novel approach to bridge the gap between 3D Gaussians and UDFs. Our key idea is to overfit thin and flat 2D Gaussian planes on surfaces, and then, leverage the self-supervision and gradient-based inference to supervise unsigned distances in both near and far area to surfaces. To this end, we introduce novel constraints and strategies to constrain the learning of 2D Gaussians to pursue more stable optimization and more reliable self-supervision, addressing the challenges brought by complicated gradient field on or near the zero level set of UDFs. We report numerical and visual comparisons with the state-of-the-art on widely used benchmarks and real data to show our advantages in terms of accuracy, efficiency, completeness, and sharpness of reconstructed open surfaces with boundaries.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34875">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34875">Active Hyperspectral Imaging Using an Event Camera</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Bohan Yu · Jinxiu Liang · Zhuofeng Wang · Bin Fan · Art Subpaasa · Boxin Shi · Imari Sato</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34875"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34875-thumb.png?t=1748701694.7413185" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Hyperspectral imaging plays a critical role in numerous scientific and industrial fields. Conventional hyperspectral imaging systems often struggle with the trade-off between capture speed, spectral resolution, and bandwidth, particularly in dynamic environments. In this work, we present a novel event-based active hyperspectral imaging system designed for real-time capture with low bandwidth in dynamic scenes. By combining an event camera with a dynamic illumination strategy, our system achieves unprecedented temporal resolution while maintaining high spectral fidelity, all at a fraction of the bandwidth requirements of traditional systems. Unlike basis-based methods that sacrifice spectral resolution for efficiency, our approach enables continuous spectral sampling through an innovative ``sweeping rainbow" illumination pattern synchronized with a rotating mirror array. The key insight is leveraging the sparse, asynchronous nature of event cameras to encode spectral variations as temporal contrasts, effectively transforming the spectral reconstruction problem into a series of geometric constraints. Extensive evaluations on both synthetic and real data demonstrate that our system outperforms state-of-the-art methods in temporal resolution while maintaining competitive spectral reconstruction quality.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34648">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34648">Enduring, Efficient and Robust Trajectory Prediction Attack in Autonomous Driving via Optimization-Driven Multi-Frame Perturbation Framework</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yi Yu · Weizhen Han · Libing Wu · Bingyi Liu · Enshu Wang · Zhuangzhuang Zhang</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34648"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34648-thumb.png?t=1747920244.813015" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Trajectory prediction plays a crucial role in autonomous driving systems, and exploring its vulnerability has garnered widespread attention. However, existing trajectory prediction attack methods often rely on single-point attacks to make efficient perturbations. This limits their applications in real-world scenarios due to the transient nature of single-point attacks, their susceptibility to filtration, and the uncertainty regarding the deployment environment. To address these challenges, this paper proposes a novel LiDAR-induced attack framework to impose multi-frame attacks by optimization-driven adversarial location search, achieving endurance, efficiency, and robustness. This framework strategically places objects near the adversarial vehicle to implement an attack and introduces three key innovations. First, successive state perturbations are generated using a multi-frame single-point attack strategy, effectively misleading trajectory predictions over extended time horizons. Second, we efficiently optimize adversarial objects' locations through three specialized loss functions to achieve desired perturbations. Lastly, we improve robustness by treating the adversarial object as a point without size constraints during the location search phase and reduce dependence on both the specific attack point and the adversarial object's properties. Extensive experiments confirm the superior performance and robustness of our framework.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33667">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33667">Towards RAW Object Detection in Diverse Conditions</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Zhong-Yu Li · Xin Jin · Bo-Yuan Sun · Chun-Le Guo · Ming-Ming Cheng</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33667"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33667-thumb.png?t=1749089061.4331415" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Existing object detection methods often consider sRGB input, which was compressed from RAW data using ISP originally designed for visualization. However, such compression might lose crucial information for detection, especially under complex light and weather conditions. We introduce the AODRaw dataset, which offers 7,785 high-resolution real RAW images with 135,601 annotated instances spanning 62 categories, capturing a broad range of indoor and outdoor scenes under 9 distinct light and weather conditions. Based on AODRaw that supports RAW and sRGB object detection, we provide a comprehensive benchmark for evaluating current detection methods. We find that sRGB pre-training constrains the potential of RAW object detection due to the domain gap between sRGB and RAW, prompting us to directly pre-train on the RAW domain.  However, it is harder for RAW pre-training to learn rich representations than sRGB pre-training due to the camera noise. To assist RAW pre-training, we distill the knowledge from an off-the-shelf model pre-trained on the sRGB domain. As a result, we achieve substantial improvements under diverse and adverse conditions without relying on extra pre-processing modules. The code and dataset will be made publicly available.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-35187">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/35187">Towards Enhanced Image Inpainting: Mitigating Unwanted Object Insertion and Preserving Color Consistency</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yikai Wang · Chenjie Cao · Junqiu Yu · Ke Fan · Xiangyang Xue · Yanwei Fu</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-35187"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/35187-thumb.png?t=1748677242.1341095" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Recent advances in image inpainting increasingly use generative models to handle large irregular masks. However, these models can create unrealistic inpainted images due to two main issues: (1) Context Instability: Even with unmasked areas as context, generative models may still generate arbitrary objects in the masked region that don’t align with the rest of the image. (2) Hue Inconsistency: Inpainted regions often have color shifts that causes a smeared appearance, reducing image quality.Retraining the generative model could help solve these issues, but it’s costly since state-of-the-art latent-based diffusion and rectified flow models require a three-stage training process: training a VAE, training a generative U-Net or transformer, and fine-tuning for inpainting.Instead, this paper proposes a post-processing approach, dubbed as ASUKA (Aligned Stable inpainting with UnKnown Areas prior), to improve inpainting models. To address context instability, we leverage a Masked Auto-Encoder (MAE) for reconstruction-based priors. This strengthens context alignment while maintaining the model's generation capabilities. To address hue inconsistency, we propose a specialized VAE decoder that treats latent-to-image decoding as a local harmonization task, significantly reducing color shifts for hue-consistent inpainting. We validate ASUKA on SD 1.5 and FLUX inpainting variants using the Places2 benchmark and MISATO, our proposed diverse collection of …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34268">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34268">CL-MoE: Enhancing Multimodal Large Language Model with Dual Momentum Mixture-of-Experts for Continual Visual Question Answering</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Tianyu Huai · Jie Zhou · Xingjiao Wu · Qin Chen · Qingchun Bai · Zezhou · Liang He</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34268"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34268-thumb.png?t=1747581973.108091" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Multimodal large language models (MLLMs) have garnered widespread attention from researchers due to their remarkable understanding and generation capabilities in visual language tasks (e.g., visual question answering). However, the rapid pace of knowledge updates in the real world makes offline training of MLLMs costly, and when faced with non-stationary data streams, MLLMs suffer from catastrophic forgetting during learning. In this paper, we propose an MLLMs-based dual momentum Mixture-of-Experts ($\texttt{CL-MoE}$) framework for continual visual question answering. We integrate MLLMs with continual learning to utilize the rich commonsense knowledge in LLMs.We introduce a Dual-Router MoE (RMoE) to select the global and local experts using task-level and instance-level routers, to robustly assign weights to the experts most appropriate for the task. Then, we design a dynamic Momentum MoE (MMoE) to update the parameters of experts dynamically based on the relationships between the experts and tasks, so that the model can absorb new knowledge while maintaining existing knowledge. The extensive experimental results indicate that our method achieves state-of-the-art performance on 10 VQA tasks, proving the effectiveness of our approach. The codes and weights will be released on GitHub.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32912">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32912">Sonata: Self-Supervised Learning of Reliable Point Representations</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Xiaoyang Wu · Daniel DeTone · Duncan Frost · TIANWEI SHEN · Chris Xie · Nan Yang · Jakob Engel · Richard Newcombe · Hengshuang Zhao · Julian Straub</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32912"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32912-thumb.png?t=1749660207.9091372" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            In this paper, we question whether we have a reliable self-supervised point cloud model that can be used for diverse 3D tasks via simple linear probing, even with limited data and minimal computation. We find that existing 3D self-supervised learning approaches fall short when evaluated on representation quality through linear probing. We hypothesize that this is due to what we term the geometric shortcut, which causes representations to collapse to low-level spatial features. This challenge is unique to 3D and arises from the sparse nature of point cloud data. We address it through two key strategies: obscuring spatial information and enhancing the reliance on input features, ultimately composing a Sonata of 140k point clouds through self-distillation. Sonata is simple and intuitive, yet its learned representations are strong and reliable: zero-shot visualizations demonstrate semantic grouping, alongside strong spatial reasoning through nearest-neighbor relationships. Sonata demonstrates exceptional parameter and data efficiency, tripling linear probing accuracy (from 21.8% to 72.5%) on ScanNet and nearly doubling performance with only 1% of the data compared to previous approaches. Full fine-tuning further advances SOTA across both 3D indoor and outdoor perception tasks. All code and weights will be made available.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34108">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34108">SpatialLLM: A Compound 3D-Informed Design towards Spatially-Intelligent Large Multimodal Models</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Wufei Ma · Luoxin Ye · Nessa McWeeney · Celso M. de Melo · Alan L. Yuille · Jieneng Chen</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34108"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34108-thumb.png?t=1747436915.3593194" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Humans naturally understand 3D spatial relationships, enabling complex reasoning like predicting collisions of vehicles from different directions. Current large multimodal models (LMMs), however, lack of this capability of 3D reasoning. This limitation stems from the scarcity of 3D training data and the bias in current model designs toward 2D data. In this paper, we systematically study the impact of 3D-informed data, architecture, and training setups, introducing 3DI-LMM, an LMM with advanced 3D spatial reasoning abilities. To address data limitations,  we develop two types of 3D-informed training datasets: (1) 3D-informed probing data focused on object's 3D location and orientation, and (2) 3D-informed conversation data for complex spatial relationships. Notably, we are the first to curate VQA data that incorporates 3D orientation relationships. Furthermore, we systematically integrate these two types of training data with the architectural and training designs of LMMs, providing a roadmap for optimal design aimed at achieving superior 3D reasoning capabilities.  Our 3DI-LMM advances machines toward highly capable 3D-informed reasoning, surpass GPT-4o performance by 8.7%. Our systematic empirical design and resulting findings offer valuable insights for future research in this direction.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33182">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33182">SCSA: A Plug-and-Play Semantic Continuous-Sparse Attention for Arbitrary Semantic Style Transfer</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Chunnan Shang · Zhizhong Wang · Hongwei Wang · Xiangming Meng</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33182"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33182-thumb.png?t=1748257097.1742558" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Attention-based arbitrary style transfer methods, including CNN-based, Transformer-based, and Diffusion-based, have flourished and produced high-quality stylized images. However, they perform poorly on the content and style images with the same semantics, i.e., the style of the corresponding semantic region of the generated stylized image is inconsistent with that of the style image. We argue that the root cause lies in their failure to consider the relationship between local regions and semantic regions. To address this issue, we propose a plug-and-play semantic continuous-sparse attention, dubbed SCSA, for arbitrary semantic style transfer—each query point considers certain key points in the corresponding semantic region. Specifically, semantic continuous attention ensures each query point fully attends to all the continuous key points in the same semantic region that reflect the overall style characteristics of that region; Semantic sparse attention allows each query point to focus on the most similar sparse key point in the same semantic region that exhibits the specific stylistic texture of that region. By combining the two modules, the resulting SCSA aligns the overall style of the corresponding semantic regions while transferring the vivid textures of these regions. Qualitative and quantitative results prove that SCSA enables attention-based arbitrary style transfer methods to …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33107">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33107">Your ViT is Secretly an Image Segmentation Model</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Tommie Kerssies · Niccolò Cavagnero · Alexander Hermans · Narges Norouzi · Giuseppe Averta · Bastian Leibe · Gijs Dubbelman · Daan de Geus</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33107"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33107-thumb.png?t=1748013977.7597325" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Vision Transformers (ViTs) have shown remarkable performance and scalability across various computer vision tasks. Currently, to apply single-scale ViTs to image segmentation, existing methods adopt a convolutional adapter to generate multi-scale features, a pixel decoder to fuse these features, and a Transformer decoder that leverages them to make predictions. In this paper, we show that the inductive biases introduced by these task-specific components can instead be learned by the ViT itself, given sufficiently large models and extensive pre-training. Leveraging these findings, we introduce the Encoder-only Mask Transformer, which repurposes the plain ViT architecture to conduct image segmentation. Using large models and strong pre-training, EoMT obtains a segmentation performance similar to state-of-the-art models that use task-specific components. At the same time, EoMT is significantly faster than these methods due to its architectural simplicity, e.g., up to 4$\times$ faster using ViT-L. Across a range of model sizes, EoMT demonstrates an optimal balance between segmentation performance and inference speed, suggesting that compute resources are better allocated to scaling the ViT itself rather than adding architectural complexity. Code will be released upon acceptance.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33237">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33237">ClimbingCap: Multi-Modal Dataset and Method for Rock Climbing in World Coordinate</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Ming Yan · Xincheng Lin · Yuhua Luo · Shuqi Fan · Yudi Dai · Qixin Zhong · Lincai Zhong · Yuexin Ma · Lan Xu · Chenglu Wen · Siqi Shen · Cheng Wang</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33237"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33237-thumb.png?t=1747992956.719141" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Human Motion Recovery (HMR) research mainly focuses on ground-based motions such as running. The study on capturing climbing motion, an off-ground motion, is sparse. This is partly due to the limited availability of climbing motion datasets, especially large-scale and challenging 3D labeled datasets. To address the insufficiency of climbing motion datasets, we collect AscendMotion, a large-scale well-annotated, and challenging climbing motion dataset. It consists of 412k RGB, LiDAR frames, and IMU measurements, which includes the challenging climbing motions of 22 professional climbing coaches across 12 different rocks. Capturing the climbing motions is challenging as it requires precise recovery of not only the complex pose but also the global position of climbers. Although multiple global HMR methods have been proposed, they cannot faithfully capture climbing motions. To address the limitations of HMR methods for climbing, we propose ClimbingCap, a motion recovery method that reconstructs continuous 3D human climbing motion in a global coordinate system. One key insight is to use the RGB and the LiDAR modalities to separately reconstruct motions in camera coordinates and global coordinates and optimize them jointly. We demonstrate the quality of the AscendMotion dataset and present promising results from ClimbingCap. The AscendMotion dataset and the source code …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34671">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34671">Inst3D-LMM: Instance-Aware 3D Scene Understanding with Multi-modal Instruction Tuning</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Hanxun Yu · Wentong Li · Song Wang · Junbo Chen · Jianke Zhu</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34671"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34671-thumb.png?t=1748500873.1953626" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Despite encouraging progress in 3D scene understanding, it remains challenging to develop an effective Large Multi-modal Model (LMM) that is capable of understanding and reasoning in complex 3D environments. Most previous methods typically encode 3D point and 2D image features separately, neglecting interactions between 2D semantics and 3D object properties, as well as the spatial relationships within the 3D environment. This limitation not only hinders comprehensive representations of 3D scene, but also compromises training and inference efficiency. To address these challenges, we propose a unified $\textbf{Inst}$ance-aware $\textbf{3D}$ $\textbf{L}$arge $\textbf{M}$ulti-modal $\textbf{M}$odel (Inst3D-LMM) to deal with multiple 3D scene understanding tasks simultaneously. To obtain the fine-grained instance-level visual tokens, we first introduce a novel Multi-view Cross-Modal Fusion (MCMF) module to inject the multi-view 2D semantics into their corresponding 3D geometric features. For scene-level relation-aware tokens, we further present a 3D Instance Spatial Relation (3D-ISR) module to capture the intricate pairwise spatial relationships among objects. Additionally, we perform end-to-end multi-task instruction tuning simultaneously without the subsequent task-specific fine-tuning. Extensive experiments demonstrate that our approach outperforms the state-of-the-art methods across 3D scene understanding, reasoning and grounding tasks. Our full implementation will be publicly available.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34866">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34866">DualPM: Dual Posed-Canonical Point Maps for 3D Shape and Pose Reconstruction</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Ben Kaye · Tomas Jakab · Shangzhe Wu · Christian Rupprecht · Andrea Vedaldi</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34866"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34866-thumb.png?t=1749298740.7314825" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            The choice of data representation is a key factor in the success of deep learning in geometric tasks. For instance, DUSt3R has recently introduced the concept of viewpoint-invariant point maps, generalizing depth prediction, and showing that one can reduce all the key problems in the 3D reconstruction of static scenes to predicting such point maps. In this paper, we develop an analogous concept for a very different problem, namely, the reconstruction of the 3D shape and pose of  deformable objects. To this end, we introduce the Dual Point Maps (DualPM), where a pair of point maps is extracted from the same image, one associating pixels to their 3D locations on the object, and the other to a canonical version of the object at rest pose. We also extend point maps to amodal reconstruction, seeing through self-occlusions to obtain the complete shape of the object. We show that 3D reconstruction and 3D pose estimation reduce to the prediction of the DualPMs. We demonstrate empirically that this representation is a good target for a deep network to predict; specifically, we consider modelling horses, showing that  DualPMs can be trained purely on 3D synthetic data, consisting of a single model of a horse, …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34157">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34157">SoMA: Singular Value Decomposed Minor Components Adaptation for Domain Generalizable Representation Learning</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Seokju Yun · Seunghye Chae · Dongheon Lee · Youngmin Ro</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34157"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34157-thumb.png?t=1748281327.6774747" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Domain generalization (DG) aims to adapt a model using one or multiple source domains to ensure robust performance in unseen target domains. Recently, Parameter-Efficient Fine-Tuning (PEFT) of foundation models has shown promising results in the context of DG problem. Nevertheless, existing PEFT methods still struggle to strike a balance between preserving generalizable components of the pre-trained model and learning task-specific features. To gain insights into the distribution of generalizable components, we begin by analyzing the pre-trained weights  through the lens of singular value decomposition. Building on these insights, we introduce Singular Value Decomposed Low-Rank Adaptation (SoRA), an approach that selectively tunes minor singular components while keeping the residual parts frozen. SoRA effectively retains the generalization ability of the pre-trained model while efficiently acquiring task-specific skills. Furthermore, we freeze domain-generalizable blocks and employ an annealing weight decay strategy, thereby achieving an optimal balance in the delicate trade-off between generalizability and discriminability.  SoRA attains state-of-the-art results on multiple benchmarks that span both domain generalized semantic segmentation to object detection. In addition, our methods introduce no additional inference overhead or regularization loss, maintain compatibility with any backbone or head, and are designed to be versatile, allowing easy integration into a wide range of …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34040">
+                                
+
+                                
+
+<div class="virtual-card">
+    
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34040">MUSt3R: Multi-view Network for Stereo 3D Reconstruction</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Yohann Cabon · Lucas Stoffl · Leonid Antsfeld · Gabriela Csurka · Boris Chidlovskii · Jerome Revaud · Vincent Leroy</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34040"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34040-thumb.png?t=1748006618.0481215" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            DUSt3R introduced a novel paradigm in geometric computer vision by proposing a model that can provide dense and unconstrained Stereo 3D Reconstruction of arbitrary image collections with no prior information about camera calibration nor viewpoint poses. Under the hood, however, DUSt3R processes image pairs, regressing local 3D reconstructions that need to be aligned in a global coordinate system. The number of pairs, growing quadratically, is an inherent limitation that becomes especially concerning for robust and fast optimization in the case of large image collections. In this paper, we propose an extension of DUSt3R from pairs to multiple views, that addresses all aforementioned concerns. Indeed, we propose a Multi-view Network for Stereo 3D Reconstruction, or MUNSt3R, that modifies the DUSt3R architecture by making it symmetric and extending it to directly predict 3D structure for all views in a common coordinate frame. Second, we entail the model with a multi-layer memory mechanism which allows to reduce the computational complexity and to scale the reconstruction to large collections, inferring 3D pointmaps at high frame-rates with limited added complexity. The framework is designed to perform 3D reconstruction both offline and online, and hence can be seamlessly applied to SfM and SLAM scenarios showing state-of-the-art …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32945">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32945">PGC: Physics-Based Gaussian Cloth from a Single Pose</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Michelle Guo · Matt Jen-Yuan Chiang · Igor Santesteban · Nikolaos Sarafianos · Hsiaoyu Chen · Oshri Halimi · Aljaž Božič · Shunsuke Saito · Jiajun Wu · Karen Liu · Tuur Stuyck · Egor Larionov</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32945"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/32945-thumb.png?t=1748288797.2783065" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            We introduce a novel approach to reconstruct simulation-ready garments with intricate appearance. Despite recent advancements, existing methods often struggle to balance the need for accurate garment reconstruction with the ability to generalize to new poses and body shapes or require large amounts of data to achieve this. In contrast, our method only requires a multi-view capture of a single static frame. We represent garments as hybrid mesh-embedded 3D Gaussian splats (or simply Gaussians), where the Gaussians capture near-field shading and high-frequency details, while the mesh encodes far-field albedo and optimized reflectance parameters. We achieve novel pose generalization by exploiting the mesh from our hybrid approach, enabling physics-based simulation and surface rendering techniques, while also capturing fine details with Gaussians that accurately reconstruct garment details. Our optimized garments can be used for simulating garments on novel poses, and garment relighting.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34271">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34271">Towards Unbiased and Robust Spatio-Temporal Scene Graph Generation and Anticipation</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Rohith Peddi · Saurabh . · Ayush Abhay Shrivastava · Parag Singla · Vibhav Giridhar Gogate</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34271"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34271-thumb.png?t=1749574379.048328" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Spatio-Temporal Scene Graphs (STSGs) provide a concise and expressive representation of dynamic scenes by modelling objects and their evolving relationships over time. However, real-world visual relationships often exhibit a long-tailed distribution, causing existing methods for tasks like Video Scene Graph Generation (VidSGG) and Scene Graph Anticipation (SGA) to produce biased scene graphs. To this end, we propose \textbf{ImparTail}, a novel training framework that leverages curriculum learning and loss masking to mitigate bias in the generation and anticipation of spatio-temporal scene graphs. Our approach gradually decreases the dominance of the head relationship classes during training and focuses more on tail classes, leading to more balanced training. Furthermore, we introduce two new tasks—Robust Spatio-Temporal Scene Graph Generation and Robust Scene Graph Anticipation—designed to evaluate the robustness of STSG models against distribution shifts. Extensive experiments on the Action Genome dataset demonstrate that our framework significantly enhances the unbiased performance and robustness of STSG models compared to existing methods.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-34005">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/34005">v-CLR: View-Consistent Learning for Open-World Instance Segmentation</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Chang-Bin Zhang · Jinhong Ni · Yujie Zhong · Kai Han</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-34005"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/34005-thumb.png?t=1748621948.1736736" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            In this paper, we address the challenging problem of open-world instance segmentation.  Existing works have shown that vanilla visual networks are biased toward learning appearance information, e.g., texture, to recognize objects. This implicit bias causes the model to fail in detecting novel objects with unseen textures in the open-world setting.   To address this challenge, we propose a learning framework, called View-Consistent leaRning (VCR), which aims to enforce the model to learn appearance-invariant representations for robust instance segmentation.   In VCR, we first introduce additional views for each image, where the texture undergoes significant alterations while preserving the image's underlying structure.   We then encourage the model to learn the appearance-invariant representation by enforcing the consistency between object features across different views, for which we obtain class-agnostic object proposals using off-the-shelf unsupervised models that possess strong object-awareness. These proposals enable cross-view object feature matching, greatly reducing the appearance dependency while enhancing the object-awareness.   We thoroughly evaluate our VCR on public benchmarks under both cross-class and cross-dataset settings, achieving state-of-the-art performance.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-32983">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/32983">OPTICAL: Leveraging Optimal Transport for Contribution Allocation in Dataset Distillation</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Xiao Cui · Yulei Qin · Wengang Zhou · Hongsheng Li · Houqiang Li</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-32983"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/static/core/img/CVPR-logo.svg" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            The demands for increasingly large-scale datasets pose substantial storage and computation challenges to building deep learning models.Dataset distillation methods,especially those via sample generation techniques,rise in response to condensing large original datasets into small synthetic ones while preserving critical information.Existing subset synthesis methods simply minimize the homogeneous distance where uniform contributions from all real instances are allocated to shaping each synthetic sample.We demonstrate that such equal allocation fails to consider the instance-level relationship between each real-synthetic pair and gives rise to insufficient modeling of geometric structural nuances between the distilled and original sets.In this paper,we propose a novel framework named OPTICAL to reformulate the homogeneous distance minimization into a bi-level optimization problem via matching-and-approximating.In the matching step,we leverage optimal transport matrix to dynamically allocate contributions from real instances.Subsequently,we polish the generated samples in accordance with the established allocation scheme for approximating the real ones.Such a strategy better measures intricate geometric characteristics and handles intra-class variations for high fidelity of data distillation.Extensive experiments across seven datasets and three model architectures demonstrate our method's versatility and effectiveness.Its plug-and-play characteristic makes it compatible with a wide range of distillation frameworks.Codes are available at https://anonymous.4open.science/r/CVPR2025_696.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33082">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33082">Understanding Multi-layered Transmission Matrices</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Marina Alterman · Anat Levin</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33082"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/media/PosterPDFs/CVPR%202025/33082-thumb.png?t=1748814227.1110458" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Transmission matrices, mapping the propagation of light from one end of the tissue to the other, form an important mathematical tool in the analysis of tissue scattering and the design of wavefront shaping systems. To understand the relationship between their content and the volumetric structure of the tissue, we wish to fit them with multi-slice models, composed of a set of planar aberrations spaced throughout the volume. The number of layers used in such a model would largely affect the amount of information compression and the ease in which we can use such layered models in a wavefront-shaping system. This work offers a theoretical study of such multi-layered models. We attempt to understand how many layers are required for a good fit, and how does the approximation degrade when a smaller number of such layers is used.  We show analytically that transmission matrices can be well fitted with very sparse layers. This leads to optimistic predictions on our ability to use them to design future wavefront shaping systems which can correct tissue aberration over a wide field-of-view.
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    
+<tr>
+                        <td>
+                            
+                                <div>Highlight</div>
+                            
+                        </td>
+                        <td>
+
+                            <div class="displaycards touchup-date" id="event-33176">
+                                
+
+                                
+
+<div class="virtual-card">
+    <a class="small-title text-underline-hover" href="/virtual/2025/poster/33176">UCOD-DPL: Unsupervised Camouflaged Object Detection via Dynamic Pseudo-label Learning</a>
+</div>
+<div class="type_display_name_virtual_card">Poster</div>
+<div class="author-str">Weiqi Yan · Lvhai Chen · Huaijia Kou · Shengchuan Zhang · Yan Zhang · Liujuan Cao</div>
+<div class="author-str higher"></div>
+<div class="text-muted touchup-date-div" id="touchup-date-event-33176"></div>
+
+
+    <p style="font-size:.9em;">[ ExHall D ]</p>
+
+
+
+    <img src="/static/core/img/CVPR-logo.svg" class="social-img-thumb" alt="thumbnail">
+
+
+<details>
+<summary>Abstract</summary>
+    
+        <div class="text-start p-4">
+            Unsupervised Camoflaged Object Detection (UCOD) has gained attention since it doesn't need to rely on extensive pixel-level labels. Existing UCOD methods typically generate pseudo-labels using fixed strategies and train $1 \times 1$ convolutional layers as a simple decoder, leading to low performance compared to fully-supervised methods. We emphasize two drawbacks in these approaches: 1). The model is prone to fitting incorrect knowledge due to the pseudo-label containing substantial noise. 2). The simple decoder fails to capture and learn the semantic features of camouflaged objects, especially for small-sized objects, due to the low-resolution pseudo-labels and severe confusion between foreground and background pixels. To this end, we propose a UCOD method with a teacher-student framework via Dynamic Pseudo-label Learning called UCOD-DPL, which contains an Adaptive Pseudo-label Module (APM), a Dual-Branch Adversarial (DBA) decoder, and a Look-Twice mechanism. The APM module adaptively combines pseudo-labels generated by fixed strategies and the teacher model to prevent the model from overfitting incorrect knowledge while preserving the ability for self-correction; the DBA decoder takes adversarial learning of different segmentation objectives, guides the model to overcome the foreground-background confusion of camouflaged objects, and the Look-Twice mechanism mimics the human tendency to zoom in on camouflaged objects and performs …
+        </div>
+
+    
+</details>
+
+
+
+                            </div>
+                        </td>
+
+                    </tr>
+                
+                    </table></body></html>

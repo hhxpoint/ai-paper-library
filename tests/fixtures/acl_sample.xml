@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf-8'?>
+<collection id="2025.acl"><volume id="long"><meta>
+      <booktitle>Proceedings of the 63rd Annual Meeting of the <fixed-case>A</fixed-case>ssociation for <fixed-case>C</fixed-case>omputational <fixed-case>L</fixed-case>inguistics (Volume 1: Long Papers)</booktitle>
+      <editor><first>Wanxiang</first><last>Che</last></editor>
+      <editor><first>Joyce</first><last>Nabende</last></editor>
+      <editor><first>Ekaterina</first><last>Shutova</last></editor>
+      <editor><first>Mohammad Taher</first><last>Pilehvar</last></editor>
+      <publisher>Association for Computational Linguistics</publisher>
+      <address>Vienna, Austria</address>
+      <month>July</month>
+      <year>2025</year>
+      <venue>acl</venue>
+      <isbn>979-8-89176-251-0</isbn>
+      <doi>10.18653/v1/2025.acl-long</doi>
+      <bibkey>acl-ws-2025-long</bibkey>
+    </meta>
+    <paper id="0" type="frontmatter">
+      
+      <title>Front Matter</title>
+      <pdf hash="4ca339c1" />
+      <doi>10.18653/v1/2025.acl-long.0</doi>
+      <bibkey>che-etal-2025-front</bibkey>
+    </paper>
+    <paper id="1">
+      
+      <title><fixed-case>E</fixed-case>com<fixed-case>S</fixed-case>cript<fixed-case>B</fixed-case>ench: A Multi-task Benchmark for <fixed-case>E</fixed-case>-commerce Script Planning via Step-wise Intention-Driven Product Association</title>
+      <author id="weiqi-wang" orcid="0000-0002-1617-9805" openreview="~Weiqi_Wang1"><first>Weiqi</first><last>Wang</last><affiliation>The Hong Kong University of Science and Technology</affiliation></author>
+      <author id="limeng-cui" orcid="0000-0002-5222-3690" openreview="~Limeng_Cui1"><first>Limeng</first><last>Cui</last><affiliation>Amazon</affiliation></author>
+      <author id="xin-liu" orcid="0000-0001-9610-9526" openreview="~Xin_Liu9"><first>Xin</first><last>Liu</last><affiliation>Amazon</affiliation></author>
+      <author openreview="~Sreyashi_Nag1"><first>Sreyashi</first><last>Nag</last><affiliation>Amazon</affiliation></author>
+      <author id="wenju-xu" orcid="0000-0003-2740-0357" openreview="~Wenju_Xu1"><first>Wenju</first><last>Xu</last><affiliation>Amazon</affiliation></author>
+      <author id="chen-luo" orcid="0000-0001-5339-5817" openreview="~Chen_Luo3"><first>Chen</first><last>Luo</last><affiliation>Amazon</affiliation></author>
+      <author id="sheikh-muhammad-sarwar" orcid="0000-0003-4820-9201" openreview="~Sheikh_Muhammad_Sarwar1"><first>Sheikh Muhammad</first><last>Sarwar</last></author>
+      <author id="yang-li-2904" orcid="0009-0000-4269-2904" openreview="~Yang_Li80"><first>Yang</first><last>Li</last></author>
+      <author id="hansu-gu" orcid="0000-0002-1426-3210" openreview="~Hansu_Gu1"><first>Hansu</first><last>Gu</last><affiliation>Amazon</affiliation></author>
+      <author id="hui-liu-6413" orcid="0009-0008-9032-6413" openreview="~Hui_Liu3"><first>Hui</first><last>Liu</last><affiliation>Amazon</affiliation></author>
+      <author openreview="~Changlong_Yu1"><first>Changlong</first><last>Yu</last><affiliation>Department of Computer Science and Engineering, The Hong Kong University of Science and Technology</affiliation></author>
+      <author id="jiaxin-bai" orcid="0000-0002-8985-6467" openreview="~Jiaxin_Bai1"><first>Jiaxin</first><last>Bai</last><affiliation>The Hong Kong University of Science and Technology</affiliation></author>
+      <author id="yifan-gao" orcid="0000-0002-1881-4577" openreview="~Yifan_Gao1"><first>Yifan</first><last>Gao</last><affiliation>Amazon</affiliation></author>
+      <author id="haiyang-zhang-029x" orcid="0009-0003-6790-029X" openreview="~Haiyang_Zhang4"><first>Haiyang</first><last>Zhang</last><affiliation>Amazon</affiliation></author>
+      <author id="qi-he" orcid="0000-0001-5257-6843" openreview="~Qi_He5"><first>Qi</first><last>He</last><affiliation>Amazon</affiliation></author>
+      <author id="shuiwang-ji" orcid="0000-0002-4205-4563" openreview="~Shuiwang_Ji1"><first>Shuiwang</first><last>Ji</last><affiliation>Texas A&amp;M University</affiliation></author>
+      <author id="yangqiu-song" orcid="0000-0002-7818-6090" openreview="~Yangqiu_Song1"><first>Yangqiu</first><last>Song</last><affiliation>Hong Kong University of Science and Technology</affiliation></author>
+      <pages>1-22</pages>
+      <abstract>Goal-oriented script planning, or the ability to devise coherent sequences of actions toward specific goals, is commonly employed by humans to plan for typical activities. In e-commerce, customers increasingly seek LLM-based assistants to generate scripts and recommend products at each step, thereby facilitating convenient and efficient shopping experiences. However, this capability remains underexplored due to several challenges, including the inability of LLMs to simultaneously conduct script planning and product retrieval, difficulties in matching products caused by semantic discrepancies between planned actions and search queries, and a lack of methods and benchmark data for evaluation. In this paper, we step forward by formally defining the task of E-commerce Script Planning (EcomScript) as three sequential subtasks. We propose a novel framework that enables the scalable generation of product-enriched scripts by associating products with each step based on the semantic similarity between the actions and their purchase intentions. By applying our framework to real-world e-commerce data, we construct the very first large-scale EcomScript dataset, EcomScriptBench, which includes 605,229 scripts sourced from 2.4 million products. Human annotations are then conducted to provide gold labels for a sampled subset, forming an evaluation benchmark. Extensive experiments reveal that current (L)LMs face significant challenges with EcomScript tasks, even after fine-tuning, while injecting product purchase intentions improves their performance.</abstract>
+      <pdf hash="a77aa6a5" />
+      <bibkey>wang-etal-2025-ecomscriptbench</bibkey>
+      <doi>10.18653/v1/2025.acl-long.1</doi>
+      <video href="2025.acl-long.1.mp4" />
+    </paper>
+    <paper id="71">
+      
+      <title><fixed-case>HAL</fixed-case>o<fixed-case>GEN</fixed-case>: Fantastic <fixed-case>LLM</fixed-case> Hallucinations and Where to Find Them</title>
+      <author id="abhilasha-ravichander" orcid="0009-0001-4947-8473" openreview="~Abhilasha_Ravichander2"><first>Abhilasha</first><last>Ravichander</last><affiliation>University of Washington and School of Computer Science, Carnegie Mellon University</affiliation></author>
+      <author openreview="~Shrusti_Ghela1"><first>Shrusti</first><last>Ghela</last><affiliation>University of Washington</affiliation></author>
+      <author openreview="~David_Wadden1"><first>David</first><last>Wadden</last><affiliation>Google</affiliation></author>
+      <author openreview="~Yejin_Choi1"><first>Yejin</first><last>Choi</last><affiliation>Computer Science Department, Stanford University and NVIDIA</affiliation></author>
+      <pages>1402-1425</pages>
+      <abstract>Despite their impressive ability to generate high-quality and fluent text, generative large language models (LLMs) also produce hallucinations: statements that are misaligned with established world knowledge or provided input context. However, measuring hallucination can be challenging, as having humans verify model generations on-the-fly is both expensive and time-consuming. In this work, we release HALoGEN, a comprehensive hallucination benchmark consisting of: (1) 10,923 prompts for generative models spanning nine domains including programming, scientific attribution, and summarization, and (2) automatic high-precision verifiers for each use case that decompose LLM generations into atomic units, and verify each unit against a high-quality knowledge source. We use this framework to evaluate ~150,000 generations from 14 language models, finding that even the best-performing models are riddled with hallucinations (sometimes up to 86% of generated atomic facts depending on the domain). We further define a novel error classification for LLM hallucinations based on whether they likely stem from incorrect recollection of training data (Type A errors), or incorrect knowledge in training data (Type B errors), or are fabrication (Type C errors). We hope our framework provides a foundation to enable the principled study of why generative models hallucinate, and advances the development of trustworthy large language models.</abstract>
+      <pdf hash="be59fe7c" />
+      <bibkey>ravichander-etal-2025-halogen</bibkey>
+      <award name="Outstanding Paper" />
+      <doi>10.18653/v1/2025.acl-long.71</doi>
+      <video href="2025.acl-long.71.mp4" />
+    </paper>
+    </volume><volume id="short"><meta>
+      <booktitle>Proceedings of the 63rd Annual Meeting of the <fixed-case>A</fixed-case>ssociation for <fixed-case>C</fixed-case>omputational <fixed-case>L</fixed-case>inguistics (Volume 2: Short Papers)</booktitle>
+      <editor><first>Wanxiang</first><last>Che</last></editor>
+      <editor><first>Joyce</first><last>Nabende</last></editor>
+      <editor><first>Ekaterina</first><last>Shutova</last></editor>
+      <editor><first>Mohammad Taher</first><last>Pilehvar</last></editor>
+      <publisher>Association for Computational Linguistics</publisher>
+      <address>Vienna, Austria</address>
+      <month>July</month>
+      <year>2025</year>
+      <pdf hash="ea86fb40" />
+      <venue>acl</venue>
+      <isbn>979-8-89176-252-7</isbn>
+      <doi>10.18653/v1/2025.acl-short</doi>
+      <bibkey>acl-ws-2025-short</bibkey>
+    </meta>
+    <paper id="0" type="frontmatter">
+      
+      <title>Front Matter</title>
+      <pdf hash="df3687cd" />
+      <doi>10.18653/v1/2025.acl-short.0</doi>
+      <bibkey>che-etal-2025-front-matter</bibkey>
+    </paper>
+    <paper id="1">
+      
+      <title>Towards <fixed-case>LLM</fixed-case>-powered Attentive Listener: A Pragmatic Approach through Quantity Self-Repair</title>
+      <author id="junlin-li" orcid="0000-0002-0331-756X" openreview="~Junlin_Li6"><first>Junlin</first><last>Li</last></author>
+      <author id="peng-bo" orcid="0000-0002-5995-1420" openreview="~PENG_Bo4"><first>Peng</first><last>Bo</last></author>
+      <author id="yu-yin-hsu" orcid="0000-0003-4087-4995" openreview="~Yu-Yin_Hsu1"><first>Yu-Yin</first><last>Hsu</last></author>
+      <pages>1-13</pages>
+      <abstract>Grice’s Quantity Maxims dictate that human speakers aim for the optimal quantity of information during conversation. To empower LLMs to self-repair their responses toward optimal quantity and improve their attentive listening skills, we propose Q-Tuning and Q-Traveling, which draw on heuristic path-finding to enable decoder-only LLMs to travel among multiple “Q-alternatives” (Quantity Alternatives) and search for the optimal quantity in coordination with a conversation goal. Automatic and human evaluations demonstrate the effectiveness of Q-Tuning and Q-Traveling in constructing human-like, user-centered conversation agents.</abstract>
+      <pdf hash="3440ec11" />
+      <bibkey>li-etal-2025-towards-llm</bibkey>
+      <doi>10.18653/v1/2025.acl-short.1</doi>
+      <video href="2025.acl-short.1.mp4" />
+    </paper>
+    </volume><volume id="demo"><meta>
+      <booktitle>Proceedings of the 63rd Annual Meeting of the <fixed-case>A</fixed-case>ssociation for <fixed-case>C</fixed-case>omputational <fixed-case>L</fixed-case>inguistics (Volume 3: System Demonstrations)</booktitle>
+      <editor><first>Pushkar</first><last>Mishra</last></editor>
+      <editor><first>Smaranda</first><last>Muresan</last></editor>
+      <editor><first>Tao</first><last>Yu</last></editor>
+      <publisher>Association for Computational Linguistics</publisher>
+      <address>Vienna, Austria</address>
+      <month>July</month>
+      <year>2025</year>
+      <pdf hash="b58ccf62" />
+      <venue>acl</venue>
+      <isbn>979-8-89176-253-4</isbn>
+      <doi>10.18653/v1/2025.acl-demo</doi>
+      <bibkey>acl-ws-2025-demo</bibkey>
+    </meta>
+    <paper id="0" type="frontmatter">
+      
+      <title>Front Matter</title>
+      <pdf hash="2965e1ed" />
+      <doi>10.18653/v1/2025.acl-demo.0</doi>
+      <bibkey>mishra-etal-2025-front</bibkey>
+    </paper>
+    <paper id="1">
+      
+      <title><fixed-case>M</fixed-case>ap<fixed-case>Q</fixed-case>a<fixed-case>T</fixed-case>or: An Extensible Framework for Efficient Annotation of Map-Based <fixed-case>QA</fixed-case> Datasets</title>
+      <author id="mahir-labib-dihan" orcid="0009-0001-5769-3616" openreview="~Mahir_Labib_Dihan1"><first>Mahir Labib</first><last>Dihan</last><affiliation>Bangladesh University of Engineering and Technology</affiliation></author>
+      <author id="mohammed-eunus-ali" orcid="0000-0002-0384-7616" openreview="~Mohammed_Eunus_Ali1"><first>Mohammed Eunus</first><last>Ali</last><affiliation>Bangladesh University of Engineering and Technology</affiliation></author>
+      <author id="md-rizwan-parvez" orcid="0000-0002-3708-7803" openreview="~Md_Rizwan_Parvez1"><first>Md Rizwan</first><last>Parvez</last><affiliation>Qatar Computing Research Institute</affiliation></author>
+      <pages>1-10</pages>
+      <abstract>Mapping and navigation services like Google Maps, Apple Maps, OpenStreetMap, are essential for accessing various location-based data, yet they often struggle to handle natural language geospatial queries. Recent advancements in Large Language Models (LLMs) show promise in question answering (QA), but creating reliable geospatial QA datasets from map services remains challenging. We introduce MapQaTor, an extensible open-source framework that streamlines the creation of reproducible, traceable map-based QA datasets. MapQaTor enables seamless integration with any maps API, allowing users to gather and visualize data from diverse sources with minimal setup. By caching API responses, the platform ensures consistent ground truth, enhancing the reliability of the data even as real-world information evolves. MapQaTor centralizes data retrieval, annotation, and visualization within a single platform, offering a unique opportunity to evaluate the current state of LLM-based geospatial reasoning while advancing their capabilities for improved geospatial understanding. Evaluation metrics show that, MapQaTor speeds up the annotation process by at least 30 times compared to manual methods, underscoring its potential for developing geospatial resources, such as complex map reasoning datasets. The website is live at: <url>https://mapqator.github.io/</url> and a demo video is available at: <url>https://youtu.be/bVv7-NYRsTw</url>.</abstract>
+      <pdf hash="50c576d5" />
+      <bibkey>dihan-etal-2025-mapqator</bibkey>
+      <doi>10.18653/v1/2025.acl-demo.1</doi>
+      <video href="2025.acl-demo.1.mp4" />
+    </paper>
+    <paper id="18">
+      
+      <title><fixed-case>OLM</fixed-case>o<fixed-case>T</fixed-case>race: Tracing Language Model Outputs Back to Trillions of Training Tokens</title>
+      <author id="jiacheng-liu" orcid="0000-0003-3308-2869" openreview="~Jiacheng_Liu2"><first>Jiacheng</first><last>Liu</last><affiliation>Allen Institute for Artificial Intelligence and Paul G. Allen School of Computer Science and Engineering, University of Washington</affiliation></author>
+      <author openreview="~Taylor_Blanton1"><first>Taylor</first><last>Blanton</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author id="yanai-elazar" orcid="0009-0000-8138-4533" openreview="~Yanai_Elazar1"><first>Yanai</first><last>Elazar</last><affiliation>Allen Institute for Artificial Intelligence and Department of Computer Science</affiliation></author>
+      <author id="sewon-min" orcid="0009-0008-2561-649X" openreview="~Sewon_Min1"><first>Sewon</first><last>Min</last><affiliation>University of California, Berkeley and Allen Institute for Artificial Intelligence</affiliation></author>
+      <author id="yen-sung-chen" orcid="0009-0005-4660-682X" openreview="~Yen-Sung_Chen1"><first>Yen-Sung</first><last>Chen</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Arnavi_Chheda-Kothary1"><first>Arnavi</first><last>Chheda-Kothary</last></author>
+      <author openreview="~Huy_Tran4"><first>Huy</first><last>Tran</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Byron_Bischoff1"><first>Byron</first><last>Bischoff</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Eric_Marsh2"><first>Eric</first><last>Marsh</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Michael_Schmitz1"><first>Michael</first><last>Schmitz</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author id="cassidy-trier" orcid="0000-0001-6317-6968" openreview="~Cassidy_Trier1"><first>Cassidy</first><last>Trier</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Aaron_Sarnat2"><first>Aaron</first><last>Sarnat</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Jenna_James1"><first>Jenna</first><last>James</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Jon_Borchardt1"><first>Jon</first><last>Borchardt</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Bailey_Kuehl1"><first>Bailey</first><last>Kuehl</last></author>
+      <author openreview="~Evie_Yu-Yen_Cheng1"><first>Evie Yu-Yen</first><last>Cheng</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Karen_Farley1"><first>Karen</first><last>Farley</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Taira_Anderson1"><first>Taira</first><last>Anderson</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~David_Albright1"><first>David</first><last>Albright</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Carissa_Schoenick1"><first>Carissa</first><last>Schoenick</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author id="luca-soldaini" orcid="0000-0001-6998-9863" openreview="~Luca_Soldaini1"><first>Luca</first><last>Soldaini</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author id="dirk-groeneveld" orcid="0000-0002-8274-768X" openreview="~Dirk_Groeneveld1"><first>Dirk</first><last>Groeneveld</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Rock_Yuren_Pang1"><first>Rock Yuren</first><last>Pang</last></author>
+      <author openreview="~Pang_Wei_Koh1"><first>Pang Wei</first><last>Koh</last><affiliation>Allen Institute for Artificial Intelligence and University of Washington</affiliation></author>
+      <author id="noah-a-smith" orcid="0000-0002-2310-6380" openreview="~Noah_A._Smith2"><first>Noah A.</first><last>Smith</last><affiliation>University of Washington and Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Sophie_Lebrecht2"><first>Sophie</first><last>Lebrecht</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <author openreview="~Yejin_Choi1"><first>Yejin</first><last>Choi</last><affiliation>Computer Science Department, Stanford University and NVIDIA</affiliation></author>
+      <author id="hannaneh-hajishirzi" openreview="~Hannaneh_Hajishirzi1"><first>Hannaneh</first><last>Hajishirzi</last></author>
+      <author openreview="~Ali_Farhadi1"><first>Ali</first><last>Farhadi</last></author>
+      <author openreview="~Jesse_Dodge1"><first>Jesse</first><last>Dodge</last><affiliation>Allen Institute for Artificial Intelligence</affiliation></author>
+      <pages>178-188</pages>
+      <abstract>We present OLMoTrace, the first system that traces the outputs of language models back to their full, multi-trillion-token training data in real time. OLMoTrace finds and shows verbatim matches between segments of language model output and documents in the training text corpora. Powered by an extended version of infini-gram (Liu et al., 2024), our system returns tracing results within a few seconds. OLMoTrace can help users understand the behavior of language models through the lens of their training data. We showcase how it can be used to explore fact checking, hallucination, and the creativity of language models. OLMoTrace is publicly available and fully open-source.</abstract>
+      <pdf hash="be4a77a9" />
+      <bibkey>liu-etal-2025-olmotrace</bibkey>
+      <award name="Best Demo" />
+      <doi>10.18653/v1/2025.acl-demo.18</doi>
+      <video href="2025.acl-demo.18.mp4" />
+    </paper>
+    </volume><volume id="srw"><meta>
+      <booktitle>Proceedings of the 63rd Annual Meeting of the <fixed-case>A</fixed-case>ssociation for <fixed-case>C</fixed-case>omputational <fixed-case>L</fixed-case>inguistics (Volume 4: Student Research Workshop)</booktitle>
+      <editor id="jin-zhao-6603"><first>Jin</first><last>Zhao</last></editor>
+      <editor><first>Mingyang</first><last>Wang</last></editor>
+      <editor><first>Zhu</first><last>Liu</last></editor>
+      <publisher>Association for Computational Linguistics</publisher>
+      <address>Vienna, Austria</address>
+      <month>July</month>
+      <year>2025</year>
+      <pdf hash="60e5a95f" />
+      <venue>acl</venue>
+      <venue>ws</venue>
+      <isbn>979-8-89176-254-1</isbn>
+      <doi>10.18653/v1/2025.acl-srw</doi>
+      <bibkey>acl-ws-2025-srw</bibkey>
+    </meta>
+    <paper id="0" type="frontmatter">
+      
+      <title>Front Matter</title>
+      <pdf hash="3e7b9795" />
+      <doi>10.18653/v1/2025.acl-srw.0</doi>
+      <bibkey>zhao-etal-2025-front</bibkey>
+    </paper>
+    <paper id="1">
+      
+      <title>Advancing <fixed-case>A</fixed-case>frican-Accented <fixed-case>E</fixed-case>nglish Speech Recognition: Epistemic Uncertainty-Driven Data Selection for Generalizable <fixed-case>ASR</fixed-case> Models</title>
+      <author><first>Bonaventure F. P.</first><last>Dossou</last></author>
+      <pages>1-17</pages>
+      <abstract>Accents play a pivotal role in shaping human communication, enhancing our ability to convey and comprehend messages with clarity and cultural nuance. While there has been significant progress in Automatic Speech Recognition (ASR), African-accented English ASR has been understudied due to a lack of training datasets, which are often expensive to create and demand colossal human labor. Combining several active learning paradigms and the core-set approach, we propose a new multi-round adaptation process that uses epistemic uncertainty to automate annotation, significantly reducing the associated costs and human labor. This novel method streamlines data annotation and strategically selects data samples that contribute most to model uncertainty, enhancing training efficiency. We define a new U-WER metric to track model adaptation to hard accents. We evaluate our approach across several domains, datasets, and high-performing speech models. Our results show that our approach leads to a 27% WER relative average improvement while requiring, on average, 45% less data than established baselines. Our approach also improves out-of-distribution generalization for very low-resource accents, demonstrating its viability for building generalizable ASR models in the context of accented African ASR. We open-source the code here.</abstract>
+      <pdf hash="63cfd177" />
+      <bibkey>dossou-2025-advancing</bibkey>
+      <doi>10.18653/v1/2025.acl-srw.1</doi>
+    </paper>
+    </volume><volume id="tutorials"><meta>
+      <booktitle>Proceedings of the 63rd Annual Meeting of the <fixed-case>A</fixed-case>ssociation for <fixed-case>C</fixed-case>omputational <fixed-case>L</fixed-case>inguistics (Volume 5: Tutorial Abstracts)</booktitle>
+      <editor id="yuki-arase"><first>Yuki</first><last>Arase</last><affiliation>Tokyo Institute of Technology</affiliation></editor>
+      <editor><first>David</first><last>Jurgens</last><affiliation>University of Michigan</affiliation></editor>
+      <editor><first>Fei</first><last>Xia</last><affiliation>University of Washington</affiliation></editor>
+      <publisher>Association for Computational Linguistics</publisher>
+      <address>Vienna, Austria</address>
+      <month>July</month>
+      <year>2025</year>
+      <pdf hash="93eaced2" />
+      <venue>acl</venue>
+      <isbn>979-8-89176-255-8</isbn>
+      <doi>10.18653/v1/2025.acl-tutorials</doi>
+      <bibkey>acl-ws-2025-tutorials</bibkey>
+    </meta>
+    <paper id="0" type="frontmatter">
+      
+      <title>Front Matter</title>
+      <pdf hash="04dc9fdf" />
+      <doi>10.18653/v1/2025.acl-tutorials.0</doi>
+      <bibkey>arase-etal-2025-front</bibkey>
+    </paper>
+    <paper id="1">
+      
+      <title>Inverse Reinforcement Learning Meets Large Language Model Alignment</title>
+      <author><first>Mihaela</first><last>van der Schaar</last><affiliation>University of Cambridge</affiliation></author>
+      <author><first>Hao</first><last>Sun</last><affiliation>University of Cambridge</affiliation></author>
+      <pages>1-1</pages>
+      <abstract>In the era of Large Language Models (LLMs), alignment has emerged as a fundamental yet challenging problem in the pursuit of more reliable, controllable, and capable machine intelligence. The recent success of reasoning models and conversational AI systems has underscored the critical role of reinforcement learning (RL) in enhancing these systems, driving increased research interest at the intersection of RL and LLM alignment.This tutorial will provide a comprehensive review of recent advances in LLM alignment through the lens of inverse reinforcement learning (IRL), emphasizing the distinctions between RL techniques employed in LLM alignment and those in conventional RL tasks. In particular, we highlight the necessity of constructing neural reward models from human data and discuss the formal and practical implications of this paradigm shift. The tutorial will begin with fundamental concepts in RL to provide a foundation for the audience unfamiliar with the field. We then examine recent advances in this research agenda, discussing key challenges and opportunities in conducting IRL for LLM alignment. Beyond methodological considerations, we explore practical aspects, including datasets, benchmarks, evaluation metrics, infrastructure, and computationally efficient training and inference techniques.Finally, we draw insights from the literature on sparse-reward RL to identify open questions and potential research directions. By synthesizing findings from diverse studies, we aim to provide a structured and critical overview of the field, highlight unresolved challenges, and outline promising future directions for improving LLM alignment through RL and IRL techniques.</abstract>
+      <pdf hash="f1b7d3a2" />
+      <bibkey>van-der-schaar-sun-2025-inverse</bibkey>
+      <doi>10.18653/v1/2025.acl-tutorials.1</doi>
+    </paper>
+    </volume><volume id="industry"><meta>
+      <booktitle>Proceedings of the 63rd Annual Meeting of the <fixed-case>A</fixed-case>ssociation for <fixed-case>C</fixed-case>omputational <fixed-case>L</fixed-case>inguistics (Volume 6: Industry Track)</booktitle>
+      <editor><first>Georg</first><last>Rehm</last></editor>
+      <editor><first>Yunyao</first><last>Li</last></editor>
+      <publisher>Association for Computational Linguistics</publisher>
+      <address>Vienna, Austria</address>
+      <month>July</month>
+      <year>2025</year>
+      <pdf hash="9ce5be67" />
+      <venue>acl</venue>
+      <isbn>979-8-89176-288-6</isbn>
+      <doi>10.18653/v1/2025.acl-industry</doi>
+      <bibkey>acl-2025-industry</bibkey>
+    </meta>
+    <paper id="0" type="frontmatter">
+      
+      <title>Front Matter</title>
+      <pdf hash="82497145" />
+      <doi>10.18653/v1/2025.acl-industry.0</doi>
+      <bibkey>rehm-li-2025-front</bibkey>
+    </paper>
+    <paper id="1">
+      
+      <title><fixed-case>ACL</fixed-case> 2025 Industry Track: Overview</title>
+      <author id="georg-rehm" orcid="0000-0002-7800-1893" openreview="~Georg_Rehm1"><first>Georg</first><last>Rehm</last><affiliation>DFKI</affiliation></author>
+      <author openreview="~Yunyao_Li2"><first>Yunyao</first><last>Li</last><affiliation>Adobe</affiliation></author>
+      <pages>1-3</pages>
+      <abstract>For the 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025), it was decided once again to organise a dedicated Industry Track. Similar to the main research track of the conference, the industry track attracted an unprecedented number of 421 paper submissions. In total, 453 reviewers and 21 area chairs participated in the evaluation of these papers. After a thorough, double-blind peer-review evaluation with three reviews for each submission followed by reviewer discussions and additional deliberations, 108 papers were selected for presentation at the ACL 2025 Industry Track. Large language models were front and center of almost all submissions with trustworthiness, domain-adaptation, retrieval-augmented generation, and agentic architectures – across domains such as medical, legal, and finance – being popular topics.</abstract>
+      <pdf hash="bf40d0d0" />
+      <bibkey>rehm-li-2025-acl</bibkey>
+      <doi>10.18653/v1/2025.acl-industry.1</doi>
+    </paper>
+    </volume></collection>

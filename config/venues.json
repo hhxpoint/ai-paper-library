@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "ccfEdition": {
+    "edition": "第七版",
+    "released": "2026-03-31（2026-04-09 勘误更新）",
+    "officialUrl": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+    "note": "CCF 等级读取自主站论文历 papers.json（与第七版一致）；IJCAI 由第六版 A 调整为第七版 B，ICLR 第七版直接入选 A。"
+  },
+  "venues": [
+    {
+      "id": "neurips",
+      "abbr": "NeurIPS",
+      "ccfabbr": "NeurIPS",
+      "ccf": "A",
+      "full": "Conference on Neural Information Processing Systems",
+      "shortName": "NeurIPS",
+      "group": "ml",
+      "groupZh": "机器学习与综合智能",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 800,
+      "minTotal": 25000,
+      "booktitle": "Advances in Neural Information Processing Systems",
+      "home": "https://neurips.cc/",
+      "proceedings": "https://proceedings.neurips.cc/paper_files/paper/2025",
+      "proceedingsPattern": "https://proceedings.neurips.cc/paper_files/paper/{year}",
+      "awardsUrl": "https://neurips.cc/virtual/{year}/awards_detail",
+      "virtual": {
+        "host": "https://neurips.cc",
+        "prefix": "neurips",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "paperlists": {
+        "key": "nips",
+        "years": [
+          2018,
+          2019
+        ]
+      }
+    },
+    {
+      "id": "icml",
+      "abbr": "ICML",
+      "ccfabbr": "ICML",
+      "ccf": "A",
+      "full": "International Conference on Machine Learning",
+      "shortName": "ICML",
+      "group": "ml",
+      "groupZh": "机器学习与综合智能",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 150,
+      "minTotal": 18000,
+      "booktitle": "Proceedings of the International Conference on Machine Learning (ICML)",
+      "home": "https://icml.cc/",
+      "proceedings": "https://proceedings.mlr.press/",
+      "awardsUrl": "https://icml.cc/virtual/{year}/awards_detail",
+      "virtual": {
+        "host": "https://icml.cc",
+        "prefix": "icml",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "paperlists": {
+        "key": "icml",
+        "dir": "icml",
+        "years": [
+          2017,
+          2018,
+          2019
+        ]
+      },
+      "pmlrVolumes": {
+        "2017": "v70",
+        "2018": "v80",
+        "2019": "v97",
+        "2020": "v119",
+        "2021": "v139",
+        "2022": "v162",
+        "2023": "v202",
+        "2024": "v235",
+        "2025": "v267",
+        "2026": "v306"
+      }
+    },
+    {
+      "id": "iclr",
+      "abbr": "ICLR",
+      "ccfabbr": "ICLR",
+      "ccf": "A",
+      "full": "International Conference on Learning Representations",
+      "shortName": "ICLR",
+      "group": "ml",
+      "groupZh": "机器学习与综合智能",
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 150,
+      "minTotal": 15000,
+      "booktitle": "International Conference on Learning Representations",
+      "home": "https://iclr.cc/",
+      "proceedings": "https://openreview.net/group?id=ICLR.cc",
+      "awardsUrl": "https://iclr.cc/virtual/{year}/awards_detail",
+      "virtual": {
+        "host": "https://iclr.cc",
+        "prefix": "iclr",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "paperlists": {
+        "key": "iclr",
+        "dir": "iclr",
+        "years": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      }
+    },
+    {
+      "id": "cvpr",
+      "abbr": "CVPR",
+      "ccfabbr": "CVPR",
+      "ccf": "A",
+      "full": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "shortName": "CVPR",
+      "group": "cv",
+      "groupZh": "计算机视觉",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 800,
+      "minTotal": 18000,
+      "booktitle": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "home": "https://cvpr.thecvf.com/",
+      "proceedings": "https://openaccess.thecvf.com/menu",
+      "awardsUrl": "https://cvpr.thecvf.com/virtual/{year}/awards_detail",
+      "cvf": {
+        "conf": "CVPR",
+        "years": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "virtual": {
+        "host": "https://cvpr.thecvf.com",
+        "prefix": "cvpr",
+        "years": [
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "paperlists": {
+        "key": "cvpr",
+        "dir": "cvpr",
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      }
+    },
+    {
+      "id": "iccv",
+      "abbr": "ICCV",
+      "ccfabbr": "ICCV",
+      "ccf": "A",
+      "full": "IEEE/CVF International Conference on Computer Vision",
+      "shortName": "ICCV",
+      "group": "cv",
+      "groupZh": "计算机视觉",
+      "years": [
+        2019,
+        2021,
+        2023,
+        2025
+      ],
+      "minYearCount": 400,
+      "minTotal": 4500,
+      "booktitle": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "home": "https://iccv.thecvf.com/",
+      "proceedings": "https://openaccess.thecvf.com/menu",
+      "awardsUrl": "https://iccv.thecvf.com/virtual/{year}/awards_detail",
+      "cvf": {
+        "conf": "ICCV",
+        "years": [
+          2019,
+          2021,
+          2023,
+          2025
+        ]
+      },
+      "virtual": {
+        "host": "https://iccv.thecvf.com",
+        "prefix": "iccv",
+        "years": [
+          2025
+        ]
+      },
+      "paperlists": {
+        "key": "iccv",
+        "dir": "iccv",
+        "years": [
+          2019,
+          2021,
+          2023,
+          2025
+        ]
+      }
+    },
+    {
+      "id": "eccv",
+      "abbr": "ECCV",
+      "ccfabbr": "ECCV",
+      "ccf": "B",
+      "full": "European Conference on Computer Vision",
+      "shortName": "ECCV",
+      "group": "cv",
+      "groupZh": "计算机视觉",
+      "years": [
+        2018,
+        2020,
+        2022,
+        2024,
+        2026
+      ],
+      "minYearCount": 400,
+      "minTotal": 9000,
+      "booktitle": "European Conference on Computer Vision (ECCV)",
+      "home": "https://eccv.ecva.net/",
+      "proceedings": "https://www.ecva.net/papers.php",
+      "awardsUrl": "https://eccv.ecva.net/virtual/{year}/awards_detail",
+      "ecvaYears": [
+        2018,
+        2020,
+        2022,
+        2024
+      ],
+      "virtual": {
+        "host": "https://eccv.ecva.net",
+        "prefix": "eccv",
+        "years": [
+          2024,
+          2026
+        ]
+      }
+    },
+    {
+      "id": "acl",
+      "abbr": "ACL",
+      "ccfabbr": "ACL",
+      "ccf": "A",
+      "full": "Annual Meeting of the Association for Computational Linguistics",
+      "shortName": "ACL",
+      "group": "nlp",
+      "groupZh": "自然语言处理",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 400,
+      "minTotal": 10000,
+      "booktitle": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+      "home": "https://aclanthology.org/venues/acl/",
+      "proceedings": "https://aclanthology.org/venues/acl/",
+      "awardsUrl": "https://aclanthology.org/venues/acl/",
+      "anthology": {
+        "filePrefix": "acl",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      }
+    },
+    {
+      "id": "emnlp",
+      "abbr": "EMNLP",
+      "ccfabbr": "EMNLP",
+      "ccf": "B",
+      "full": "Conference on Empirical Methods in Natural Language Processing",
+      "shortName": "EMNLP",
+      "group": "nlp",
+      "groupZh": "自然语言处理",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 400,
+      "minTotal": 8000,
+      "booktitle": "Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "home": "https://aclanthology.org/venues/emnlp/",
+      "proceedings": "https://aclanthology.org/venues/emnlp/",
+      "awardsUrl": "https://aclanthology.org/venues/emnlp/",
+      "anthology": {
+        "filePrefix": "emnlp",
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      }
+    },
+    {
+      "id": "naacl",
+      "abbr": "NAACL",
+      "ccfabbr": "NAACL",
+      "ccf": "B",
+      "full": "North American Chapter of the Association for Computational Linguistics",
+      "shortName": "NAACL",
+      "group": "nlp",
+      "groupZh": "自然语言处理",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "minYearCount": 200,
+      "minTotal": 2000,
+      "booktitle": "Proceedings of NAACL-HLT",
+      "home": "https://aclanthology.org/venues/naacl/",
+      "proceedings": "https://aclanthology.org/venues/naacl/",
+      "awardsUrl": "https://aclanthology.org/venues/naacl/",
+      "anthology": {
+        "filePrefix": "naacl",
+        "years": [
+          2021,
+          2022,
+          2024,
+          2025
+        ]
+      }
+    },
+    {
+      "id": "aaai",
+      "abbr": "AAAI",
+      "ccfabbr": "AAAI",
+      "ccf": "A",
+      "full": "AAAI Conference on Artificial Intelligence",
+      "shortName": "AAAI",
+      "group": "ml",
+      "groupZh": "机器学习与综合智能",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 800,
+      "minTotal": 12000,
+      "booktitle": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "home": "https://aaai.org/conference/aaai/",
+      "proceedings": "https://ojs.aaai.org/index.php/AAAI/issue/archive",
+      "awardsUrl": "https://aaai.org/about-aaai/aaai-awards/",
+      "aaaiCrossref": {
+        "volByYear": {
+          "2021": 35,
+          "2022": 36,
+          "2023": 37,
+          "2024": 38,
+          "2025": 39,
+          "2026": 40
+        }
+      }
+    },
+    {
+      "id": "ijcai",
+      "abbr": "IJCAI",
+      "ccfabbr": "IJCAI",
+      "ccf": "B",
+      "full": "International Joint Conference on Artificial Intelligence",
+      "shortName": "IJCAI",
+      "group": "ml",
+      "groupZh": "机器学习与综合智能",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 350,
+      "minTotal": 6000,
+      "booktitle": "Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI)",
+      "home": "https://www.ijcai.org/",
+      "proceedings": "https://www.ijcai.org/proceedings/",
+      "awardsUrl": "https://www.ijcai.org/",
+      "ijcaiYears": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "kdd",
+      "abbr": "KDD",
+      "ccfabbr": "SIGKDD",
+      "ccf": "A",
+      "full": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "shortName": "KDD",
+      "group": "data",
+      "groupZh": "数据挖掘、网络与多媒体",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "minYearCount": 300,
+      "minTotal": 2000,
+      "booktitle": "Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+      "home": "https://kdd.org/conferences",
+      "proceedings": "https://dl.acm.org/conference/kdd",
+      "awardsUrl": "https://www.kdd.org/awards",
+      "paperlists": {
+        "key": "kdd",
+        "dir": "kdd",
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "kddOfficialYears": [
+        2025
+      ]
+    },
+    {
+      "id": "www",
+      "abbr": "WWW",
+      "ccfabbr": "WWW",
+      "ccf": "A",
+      "full": "The Web Conference (ACM Web)",
+      "shortName": "WWW",
+      "group": "data",
+      "groupZh": "数据挖掘、网络与多媒体",
+      "years": [
+        2024,
+        2025
+      ],
+      "minYearCount": 200,
+      "minTotal": 600,
+      "booktitle": "Proceedings of the ACM Web Conference (WWW)",
+      "home": "https://thewebconf.org/",
+      "proceedings": "https://dl.acm.org/conference/www",
+      "awardsUrl": "https://thewebconf.org/",
+      "paperlists": {
+        "key": "www",
+        "dir": "www",
+        "years": [
+          2024,
+          2025
+        ]
+      }
+    },
+    {
+      "id": "acmmm",
+      "abbr": "ACM MM",
+      "ccfabbr": "ACM MM",
+      "ccf": "A",
+      "full": "ACM International Conference on Multimedia",
+      "shortName": "ACM MM",
+      "group": "data",
+      "groupZh": "数据挖掘、网络与多媒体",
+      "years": [
+        2024
+      ],
+      "minYearCount": 600,
+      "minTotal": 800,
+      "booktitle": "Proceedings of the ACM International Conference on Multimedia",
+      "home": "https://acmmm.org/",
+      "proceedings": "https://dl.acm.org/conference/mm",
+      "awardsUrl": "https://dl.acm.org/conference/mm",
+      "paperlists": {
+        "key": "acmmm",
+        "dir": "acmmm",
+        "years": [
+          2024
+        ]
+      }
+    },
+    {
+      "id": "siggraph",
+      "abbr": "SIGGRAPH",
+      "ccfabbr": "SIGGRAPH",
+      "ccf": "A",
+      "full": "ACM SIGGRAPH Conference on Computer Graphics",
+      "shortName": "SIGGRAPH",
+      "group": "data",
+      "groupZh": "数据挖掘、网络与多媒体",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "minYearCount": 80,
+      "minTotal": 1200,
+      "booktitle": "ACM SIGGRAPH Conference Proceedings",
+      "home": "https://www.siggraph.org/",
+      "proceedings": "https://dl.acm.org/conference/siggraph",
+      "awardsUrl": "https://www.siggraph.org/",
+      "paperlists": {
+        "key": "siggraph",
+        "dir": "siggraph",
+        "years": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      }
+    }
+  ]
+}
