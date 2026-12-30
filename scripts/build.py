@@ -828,6 +828,12 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
         },
     }
     write_json_atomic(manifest_path, manifest, compact=False)
+    try:
+        from .enrichment import apply_enrichment_to_outputs
+        apply_enrichment_to_outputs(out_dir, root=Path(__file__).resolve().parents[1])
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except Exception as _enrich_err:
+        print(f"[build] warn: enrichment step skipped due to error: {_enrich_err}", flush=True)
     print(json.dumps(manifest["stats"], ensure_ascii=False, indent=2), flush=True)
     print(f"[build] failedShards={len(failed_shards)} elapsed={manifest['buildInfo']['elapsedSec']}s", flush=True)
     if failed_shards:
