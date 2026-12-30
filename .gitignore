@@ -7,3 +7,7 @@ venv/
 *.log
 probe*.py
 probe*.log
+build/
+workers/library-api/node_modules/
+workers/library-api/.wrangler/
+.wrangler/

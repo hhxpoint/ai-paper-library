@@ -34,11 +34,17 @@ def load_enrichment_caches(root: Path = ROOT):
     return topic_map, citations, c_date
 
 
+_COMPILED_LEX = None
+
+
 def lexicon_fallback_tags(title: str, ab: str = "") -> list[str]:
     """Pure-Python topic tags for brand-new papers not yet in topic_map cache (no GPU)."""
-    from .classify_topics import lexicon_raw_scores, lex_score_norm
+    global _COMPILED_LEX
+    from .classify_topics import compile_leaf_patterns, lexicon_raw_scores, lex_score_norm
 
-    raw = lexicon_raw_scores(title, ab)
+    if _COMPILED_LEX is None:
+        _COMPILED_LEX = compile_leaf_patterns()
+    raw = lexicon_raw_scores(title, ab, _COMPILED_LEX)
     ls = lex_score_norm(raw)
     order = sorted(range(len(LEAVES)), key=lambda i: -ls[i])
     out: list[str] = []
@@ -197,7 +203,24 @@ def apply_enrichment_to_outputs(out_dir: Path, root: Path = ROOT, fallback_lexic
         tmpm.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
         tmpm.replace(manifest_path)
 
-    summary = {"total": total, "tagged": tagged, "cited": cited, "c_date": c_date, "absCount": abs_n, "featured": len(featured)}
+    # Ensure frontier blogs carry topic tags without overwriting GPU-computed tags.
+    blogs_path = root / "data" / "blogs.json"
+    blogs_obj = load_json(blogs_path, {})
+    blogs = blogs_obj.get("blogs") or []
+    b_changed = False
+    for b in blogs:
+        if not b.get("f"):
+            f = lexicon_fallback_tags(b.get("t") or "", b.get("ab") or "")
+            if f:
+                b["f"] = f
+                b_changed = True
+    if b_changed:
+        blogs_obj["count"] = len(blogs)
+        tmpb = blogs_path.with_suffix(".json.tmp")
+        tmpb.write_text(json.dumps(blogs_obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        tmpb.replace(blogs_path)
+
+    summary = {"total": total, "tagged": tagged, "cited": cited, "c_date": c_date, "absCount": abs_n, "featured": len(featured), "blogs": len(blogs)}
     print(f"[enrich] summary={summary}", flush=True)
     return summary
 
