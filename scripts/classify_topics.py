@@ -119,34 +119,60 @@ def classify_from_scores(
     return chosen
 
 
-def encode_texts(texts: list[str], model_dir: str = MODEL_DIR, batch_size: int = 64, max_len: int = 224) -> np.ndarray:
-    """GPU batched bge-m3 CLS embeddings, length-sorted batches for minimal padding."""
+def encode_texts(
+    texts: list[str],
+    model_dir: str = MODEL_DIR,
+    batch_size: int = 40,
+    max_len: int = 192,
+    ckpt_path: Path | None = None,
+) -> np.ndarray:
+    """GPU batched bge-m3 CLS embeddings, length-sorted batches for minimal padding.
+
+    Uses SDPA attention to avoid quadratic memory blowup on 8GB GPUs. When ckpt_path
+    is given, persists progress after each 16k-text chunk and resumes cleanly.
+    """
     import torch
     import torch.nn.functional as F
     from transformers import AutoModel, AutoTokenizer
 
     tok = AutoTokenizer.from_pretrained(model_dir, local_files_only=True)
-    model = AutoModel.from_pretrained(model_dir, local_files_only=True).half().cuda().eval()
+    model = AutoModel.from_pretrained(model_dir, local_files_only=True, attn_implementation="sdpa").half().cuda().eval()
 
     n = len(texts)
     out = np.zeros((n, 1024), dtype=np.float16)
     order = sorted(range(n), key=lambda i: len(texts[i]))
     t0 = time.time()
+    state_path = Path(str(ckpt_path) + ".state") if ckpt_path is not None else None
+
+    chunks_done = 0
+    chunk_size = 16000
+    if state_path and state_path.exists() and ckpt_path and ckpt_path.exists():
+        st = json.loads(state_path.read_text(encoding="utf-8"))
+        if st.get("n") == n and st.get("maxLen") == max_len:
+            chunks_done = int(st.get("chunksDone", 0))
+            out = np.load(ckpt_path)
+            print(f"[encode] resuming from chunk {chunks_done} ({chunks_done*chunk_size} texts already done)", flush=True)
+
     with torch.inference_mode():
-        for b_start in range(0, n, batch_size):
-            idxs = order[b_start:b_start + batch_size]
-            batch = [texts[i] for i in idxs]
-            enc = tok(batch, padding=True, truncation=True, max_length=max_len, return_tensors="pt")
-            enc = {k: v.cuda(non_blocking=True) for k, v in enc.items()}
-            hidden = model(**enc).last_hidden_state[:, 0].float()
-            hidden = F.normalize(hidden, p=2, dim=1)
-            arr = hidden.cpu().numpy().astype(np.float16)
-            for j, i in enumerate(idxs):
-                out[i] = arr[j]
-            done = b_start + len(idxs)
-            if done % (batch_size * 40) < batch_size or done == n:
-                el = time.time() - t0
-                print(f"[encode] {done}/{n} ({done/max(el,1):.0f} texts/s) elapsed={el:.0f}s", flush=True)
+        for chunk_idx in range(chunks_done, (n + chunk_size - 1) // chunk_size):
+            c_start = chunk_idx * chunk_size
+            c_end = min(n, c_start + chunk_size)
+            for b_start in range(c_start, c_end, batch_size):
+                idxs = order[b_start:min(c_end, b_start + batch_size)]
+                batch = [texts[i] for i in idxs]
+                enc = tok(batch, padding=True, truncation=True, max_length=max_len, return_tensors="pt")
+                enc = {k: v.cuda(non_blocking=True) for k, v in enc.items()}
+                hidden = model(**enc).last_hidden_state[:, 0].float()
+                hidden = F.normalize(hidden, p=2, dim=1)
+                arr = hidden.cpu().numpy().astype(np.float16)
+                for j, i in enumerate(idxs):
+                    out[i] = arr[j]
+            done = c_end
+            if ckpt_path is not None and state_path is not None:
+                np.save(ckpt_path, out)
+                state_path.write_text(json.dumps({"n": n, "maxLen": max_len, "chunksDone": chunk_idx + 1}), encoding="utf-8")
+            el = time.time() - t0
+            print(f"[encode] {done}/{n} chunk={chunk_idx+1} elapsed={el:.0f}s", flush=True)
     del model
     torch.cuda.empty_cache()
     return out
@@ -229,8 +255,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model-dir", default=MODEL_DIR)
     ap.add_argument("--emb-cache", default=str(EMB_CACHE))
-    ap.add_argument("--batch-size", type=int, default=64)
-    ap.add_argument("--max-len", type=int, default=224)
+    ap.add_argument("--batch-size", type=int, default=40)
+    ap.add_argument("--max-len", type=int, default=192)
     ap.add_argument("--recompute-emb", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -249,8 +275,9 @@ def main() -> int:
             if a:
                 s = f"{t}. {a[:1500]}"
             texts.append(s)
-        doc_vecs = encode_texts(texts, model_dir=args.model_dir, batch_size=args.batch_size, max_len=args.max_len)
+        doc_vecs = encode_texts(texts, model_dir=args.model_dir, batch_size=args.batch_size, max_len=args.max_len, ckpt_path=emb_path)
         np.save(emb_path, doc_vecs)
+        Path(str(emb_path) + ".state").unlink(missing_ok=True)
         print(f"[cls] saved embeddings to {emb_path}", flush=True)
 
     # Ensure unit norm in float32
