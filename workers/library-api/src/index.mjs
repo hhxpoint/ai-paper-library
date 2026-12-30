@@ -216,6 +216,150 @@ function enrichHits(res, bundle, limit) {
   return out;
 }
 
+const cardCache = new Map();
+let compactBlogsPromise = null;
+
+async function fetchDataBytes(env, dataRel) {
+  let lastErr = null;
+  for (const base of dataBaseUrls(env)) {
+    const url = `${base}/${dataRel}`;
+    try {
+      const resp = await fetch(url, { cf: { cacheEverything: true, cacheTtl: 86400 } });
+      if (!resp.ok) { lastErr = new Error(`HTTP ${resp.status} ${url}`); continue; }
+      const buf = await resp.arrayBuffer();
+      if (!buf || buf.byteLength === 0) { lastErr = new Error(`empty ${url}`); continue; }
+      return buf;
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr || new Error(`fetch failed ${dataRel}`);
+}
+
+function loadCompactBlogs(env) {
+  if (!compactBlogsPromise) {
+    compactBlogsPromise = fetchDataBytes(env, 'blogs.json')
+      .then((buf) => {
+        const j = JSON.parse(new TextDecoder().decode(buf));
+        const list = Array.isArray(j.blogs) ? j.blogs : [];
+        const out = new Array(list.length);
+        for (let i = 0; i < list.length; i++) {
+          const b = list[i] || {};
+          out[i] = {
+            t: b.t || '',
+            d: b.d || '',
+            y: b.y || (b.d ? Number(String(b.d).slice(0, 4)) || 0 : 0),
+            ab: String(b.ab || '').slice(0, 200),
+            ax: b.ax || null,
+            url: b.url || '',
+            lab: b.lab || b.src || '',
+            f: Array.isArray(b.f) ? b.f : [],
+            kind: b.kind === 'report' ? 2 : 1,
+            i: b.i || '',
+          };
+        }
+        return out;
+      })
+      .catch((e) => { compactBlogsPromise = null; throw e; });
+  }
+  return compactBlogsPromise;
+}
+
+async function hydrateSearchCards(env, bundle, sliceHits) {
+  const { manifest, tags } = bundle;
+  const missingPaperShards = new Map();
+  const needBlogs = new Set();
+  for (const h of sliceHits) {
+    if (cardCache.has(`${manifest.builtAt}:${h.i}:${h.kind}`)) continue;
+    const sh = manifest.shards[h.shardIdx] || {};
+    if (h.kind === 0 && sh.v !== 'blogs') {
+      const key = `${sh.v}/${sh.y}`;
+      if (!missingPaperShards.has(key)) missingPaperShards.set(key, { v: sh.v, y: sh.y, rows: new Set() });
+      missingPaperShards.get(key).rows.add(h.row);
+    } else {
+      needBlogs.add(1);
+    }
+  }
+  const shardObjs = new Map();
+  await Promise.all([...missingPaperShards.entries()].map(async ([key, info]) => {
+    try {
+      const buf = await fetchDataBytes(env, `shards/${key}.json`);
+      const parsed = JSON.parse(new TextDecoder().decode(buf));
+      const slim = new Map();
+      for (const r of info.rows) {
+        const p = parsed && parsed.papers ? parsed.papers[r] : null;
+        if (p) slim.set(r, p);
+      }
+      shardObjs.set(key, slim);
+    } catch {
+      shardObjs.set(key, new Map());
+    }
+  }));
+  let blogsArr = null;
+  if (needBlogs.size) blogsArr = await loadCompactBlogs(env).catch(() => []);
+
+  const leafIdsFor = (docIdx) => {
+    const out = [];
+    for (let k = 0; k < 4; k++) {
+      const t = tags[docIdx * 4 + k];
+      if (t !== 255 && manifest.leaves[t]) out.push(manifest.leaves[t].id);
+    }
+    return out;
+  };
+
+  const out = [];
+  for (const h of sliceHits) {
+    const ck = `${manifest.builtAt}:${h.i}:${h.kind}`;
+    const cached = cardCache.get(ck);
+    if (cached) { out.push({ ...cached, s: h.s }); continue; }
+    const si = h.shardIdx;
+    const row = h.row;
+    const sh = manifest.shards[si] || { v: '', y: 0 };
+    const v = h.kind === 0 ? (sh.v || '') : '';
+    const yr = h.year || sh.y || 0;
+    let card = null;
+    if (h.kind === 0 && sh.v !== 'blogs') {
+      const slim = shardObjs.get(`${sh.v}/${sh.y}`);
+      const p = slim ? slim.get(row) : null;
+      const t = p ? p.t : '';
+      if (!t) { out.push(null); continue; }
+      card = {
+        docIdx: h.i, shardIdx: si, row, kind: 0,
+        i: p.i || `paper-${h.i}`,
+        t,
+        a: p.a || '',
+        y: sh.y || yr, year: sh.y || yr,
+        v, abbr: v.toUpperCase(), ccf: '',
+        p: p.p || '', tr: p.tr || '',
+        aw: Array.isArray(p.aw) ? p.aw : [],
+        pdf: p.pdf || '', url: p.url || '',
+        ax: p.ax || null,
+        c: typeof p.c === 'number' ? p.c : (typeof h.cit === 'number' && h.cit < 0xffffffff ? h.cit : null),
+        f: Array.isArray(p.f) && p.f.length ? p.f : leafIdsFor(h.i),
+        s: h.s, abSnippet: '', lab: '', date: String(sh.y || yr || ''),
+      };
+    } else {
+      const b = blogsArr && blogsArr[row];
+      if (!b) { out.push(null); continue; }
+      const bKind = h.kind === 2 ? 2 : (b.kind || 1);
+      card = {
+        docIdx: h.i, shardIdx: si, row, kind: bKind,
+        i: b.i || `blog-${h.i}`,
+        t: b.t || '',
+        a: '',
+        y: yr || b.y, year: yr || b.y,
+        v: '', abbr: b.lab || 'Lab', ccf: '',
+        p: bKind === 2 ? '技术报告' : '技术博客',
+        tr: '', aw: [], pdf: '', url: b.url || '',
+        ax: b.ax || null, c: null,
+        f: b.f && b.f.length ? b.f : leafIdsFor(h.i),
+        s: h.s, abSnippet: b.ab || '', lab: b.lab || '', date: b.d || '',
+      };
+    }
+    lruMapSet(cardCache, ck, card, 600);
+    out.push({ ...card });
+  }
+  return out;
+}
+
 async function handleSearch(request, env, ctx, origin) {
   const t0 = Date.now();
   let body;
@@ -223,11 +367,12 @@ async function handleSearch(request, env, ctx, origin) {
   const q = typeof body.q === 'string' ? body.q.slice(0, 500) : '';
   const filters = body.filters && typeof body.filters === 'object' ? body.filters : {};
   const topK = Math.min(300, Math.max(10, Number(body.topK) || 120));
+  const cardLimit = Math.min(24, Math.max(0, Number(body.hydrateCount) || 0));
 
   const bundle = await loadBundle(env);
-  const reqCacheKey = JSON.stringify({ q, filters, topK, builtAt: bundle.manifest.builtAt });
+  const reqCacheKey = JSON.stringify({ q, filters, topK, cardLimit, builtAt: bundle.manifest.builtAt });
   const cache = caches.default;
-  const ck = new Request('https://biblio-internal.cache/search3/' + (await sha256Hex(reqCacheKey)));
+  const ck = new Request('https://biblio-internal.cache/search5/' + (await sha256Hex(reqCacheKey)));
   const hit = await cache.match(ck);
   if (hit) {
     const j = await hit.json();
@@ -265,6 +410,15 @@ async function handleSearch(request, env, ctx, origin) {
   });
   const searchMs = Date.now() - tr;
 
+  const enrichedHits = enrichHits(res, bundle, topK);
+  let cards = [];
+  let cardsError = null;
+  if (cardLimit > 0 && enrichedHits.length) {
+    cards = await hydrateSearchCards(env, bundle, enrichedHits.slice(0, cardLimit)).catch((e) => {
+      cardsError = String(e?.message || e).slice(0, 160);
+      return [];
+    });
+  }
   const out = {
     mode: 'cloud',
     q,
@@ -275,7 +429,9 @@ async function handleSearch(request, env, ctx, origin) {
     builtAt: bundle.manifest.builtAt,
     count: res.hits.length,
     intent: res.meta,
-    hits: enrichHits(res, bundle, topK),
+    hits: enrichedHits,
+    cards,
+    cardsError,
     cached: false,
   };
   lruMapSet(searchResultCache, reqCacheKey, out, 40);
