@@ -15,4 +15,4 @@ binding = "AI"
 
 [vars]
 INDEX_REPO = "hhxpoint/ai-paper-library"
-INDEX_REF = "main"
+INDEX_REF = "0041ac4c9c5cc86da4d197ac8acf15bd79a07a7b"
