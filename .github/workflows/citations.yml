@@ -1,0 +1,79 @@
+name: Fetch citations
+
+on:
+  workflow_dispatch:
+    inputs:
+      parts:
+        description: "Number of parallel runner shards (1-10)"
+        default: "6"
+        required: false
+      max_credits:
+        description: "Max API batch requests per runner (each <= 80 DOIs)"
+        default: "700"
+        required: false
+  schedule:
+    # Refresh citations weekly on Mondays at 04:13 UTC using remaining runner budget.
+    - cron: "13 4 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    name: "Fetch part ${{ matrix.part }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch OpenAlex citation batches
+        run: |
+          N="${{ github.event.inputs.parts || '6' }}"
+          M="${{ github.event.inputs.max_credits || '700' }}"
+          PART="${{ matrix.part }}"
+          if [ "$PART" -ge "$N" ]; then echo "skip part $PART >= parts $N"; exit 0; fi
+          python -u -m scripts.fetch_citations --part "$PART" --parts "$N" --max-credits "$M"
+      - name: Commit part cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          PART="${{ matrix.part }}"
+          FILE="cache/citation_parts/part-${PART}.json"
+          if [ ! -f "$FILE" ]; then exit 0; fi
+          git add "$FILE"
+          git diff --cached --quiet && exit 0
+          git commit -m "data: citation part ${PART} [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((10 * i))
+          done
+          exit 1
+
+  merge:
+    runs-on: ubuntu-latest
+    needs: fetch
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Merge parts into cache/citations.json
+        run: python -u -m scripts.fetch_citations --merge
+      - name: Commit merged citations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cache/citations.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: merge OpenAlex citations [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((10 * i))
+          done
+          exit 1
