@@ -14,6 +14,15 @@ const ALLOWED_ORIGINS = new Set([
 let bundlePromise = null;
 let pcawCache = null;
 const ctxShardCache = new Map();
+const qvecCache = new Map();
+const searchResultCache = new Map();
+const askResultCache = new Map();
+
+function lruMapSet(map, key, val, max) {
+  if (map.has(key)) map.delete(key);
+  map.set(key, val);
+  while (map.size > max) map.delete(map.keys().next().value);
+}
 const rateMap = new Map();
 
 function corsHeaders(origin) {
@@ -75,19 +84,14 @@ function indexBaseUrls(env) {
 
 async function fetchCdnBytes(env, relPath) {
   const bases = indexBaseUrls(env);
-  const cache = caches.default;
   let lastErr = null;
   for (const base of bases) {
     const url = `${base}/${relPath}`;
     try {
-      const ckey = new Request(url);
-      const hit = await cache.match(ckey);
-      if (hit) return await hit.arrayBuffer();
       const resp = await fetch(url, { cf: { cacheEverything: true, cacheTtl: 86400 } });
       if (!resp.ok) { lastErr = new Error(`HTTP ${resp.status} for ${url}`); continue; }
       const buf = await resp.arrayBuffer();
       if (!buf || buf.byteLength === 0) { lastErr = new Error(`empty body for ${url}`); continue; }
-      await cache.put(ckey, new Response(buf, { headers: { 'Content-Type': 'application/octet-stream', 'Cache-Control': 'public, max-age=86400' } }));
       return buf;
     } catch (e) {
       lastErr = e;
@@ -110,19 +114,23 @@ async function loadBundle(env) {
     bundlePromise = (async () => {
       const manifestBytes = await fetchCdnBytes(env, 'manifest.json');
       const manifest = JSON.parse(new TextDecoder().decode(manifestBytes));
-      const [lexB, metaB, tagsB, coarseB, ...vecBs] = await Promise.all([
+      const [lexB, metaB, tagsB, coarseB, cvecB, conceptsBuf, ...vecBs] = await Promise.all([
         fetchGzBuffer(env, manifest.files.lex[0].file),
         fetchGzBuffer(env, manifest.files.meta.file),
         fetchGzBuffer(env, manifest.files.tags.file),
         fetchGzBuffer(env, manifest.files.coarse.file),
+        fetchGzBuffer(env, manifest.files.cvec[0].file),
+        fetchCdnBytes(env, manifest.files.concepts.file),
         ...manifest.files.vec.map((v) => fetchGzBuffer(env, v.file)),
       ]);
       const lex = new LexIndex(lexB);
       const meta = new MetaArrays(metaB);
       const tags = new Uint8Array(tagsB);
       const coarse = new CoarseIndex(coarseB);
+      const cvecI8 = new Int8Array(cvecB);
+      const concepts = JSON.parse(new TextDecoder().decode(conceptsBuf));
       const vec = new VecIndex(manifest.files.vec.map((v, i) => ({ start: v.start, count: v.count, buf: vecBs[i] })), manifest.dims);
-      const bundle = { manifest, lex, meta, tags, coarse, vec };
+      const bundle = { manifest, lex, meta, tags, coarse, vec, cvecI8, concepts };
       return bundle;
     })().catch((err) => {
       bundlePromise = null;
@@ -159,14 +167,19 @@ function projectTo128(vec1024, mu, W) {
 async function embedQuery1024(env, text, ctx) {
   const clean = (text || '').trim().slice(0, 1200);
   if (!clean) return null;
-  const cacheKeyStr = 'https://biblio-internal.cache/qv1/' + (await sha256Hex(clean));
-  const cache = caches.default;
-  const hit = await cache.match(new Request(cacheKeyStr));
-  if (hit) {
-    const arr = JSON.parse(await hit.text());
-    if (Array.isArray(arr) && arr.length === 1024) return new Float32Array(arr);
+  const cached = qvecCache.get(clean);
+  if (cached) return cached;
+  let res = null;
+  let lastAiErr = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      res = await env.AI.run('@cf/baai/bge-m3', { text: [clean] });
+      if (res) break;
+    } catch (e) {
+      lastAiErr = e;
+    }
   }
-  const res = await env.AI.run('@cf/baai/bge-m3', { text: [clean] });
+  if (!res) throw lastAiErr || new Error('bge-m3 failed');
   let vec = null;
   if (res && Array.isArray(res.data) && Array.isArray(res.data[0])) vec = res.data[0];
   else if (res && Array.isArray(res.data) && res.data.length === 1024) vec = res.data;
@@ -178,11 +191,8 @@ async function embedQuery1024(env, text, ctx) {
   for (let i = 0; i < 1024; i++) n2 += f32[i] * f32[i];
   n2 = Math.sqrt(n2) || 1;
   for (let i = 0; i < 1024; i++) f32[i] /= n2;
-  if (ctx) {
-    ctx.waitUntil(cache.put(new Request(cacheKeyStr), new Response(JSON.stringify(Array.from(f32)), {
-      headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=2592000' },
-    })));
-  }
+  if (qvecCache.size >= 64) qvecCache.delete(qvecCache.keys().next().value);
+  qvecCache.set(clean, f32);
   return f32;
 }
 
@@ -215,21 +225,27 @@ async function handleSearch(request, env, ctx, origin) {
   const topK = Math.min(300, Math.max(10, Number(body.topK) || 120));
 
   const bundle = await loadBundle(env);
+  const reqCacheKey = JSON.stringify({ q, filters, topK, builtAt: bundle.manifest.builtAt });
   const cache = caches.default;
-  const reqCacheKey = new Request('https://biblio-internal.cache/search2/' + (await sha256Hex(JSON.stringify({ q, filters, topK, builtAt: bundle.manifest.builtAt }))));
-  const cached = await cache.match(reqCacheKey);
-  if (cached) {
-    const j = await cached.json();
+  const ck = new Request('https://biblio-internal.cache/search3/' + (await sha256Hex(reqCacheKey)));
+  const hit = await cache.match(ck);
+  if (hit) {
+    const j = await hit.json();
     j.cached = true;
     return jsonResponse(j, 200, origin);
+  }
+  const cached = searchResultCache.get(reqCacheKey);
+  if (cached) {
+    return jsonResponse({ ...cached, cached: true }, 200, origin);
   }
 
   const embedText = (q || '').trim() || '';
   let qVec128 = null;
   let embedMs = 0;
+  let embedError = null;
   if (embedText) {
     const te = Date.now();
-    const q1024 = await embedQuery1024(env, embedText, ctx).catch(() => null);
+    const q1024 = await embedQuery1024(env, embedText, ctx).catch((e) => { embedError = String(e?.message || e).slice(0, 140); return null; });
     embedMs = Date.now() - te;
     if (q1024) {
       const { mu, W } = await loadPcaw(env);
@@ -240,6 +256,8 @@ async function handleSearch(request, env, ctx, origin) {
   const tr = Date.now();
   const res = hybridSearch(bundle, q, filters, {
     queryVec128: qVec128,
+    concepts: bundle.concepts,
+    cvec: bundle.cvecI8,
     topK,
     candidateK: 1500,
     useCoarse: true,
@@ -252,6 +270,7 @@ async function handleSearch(request, env, ctx, origin) {
     q,
     tookMs: Date.now() - t0,
     embedMs,
+    embedError,
     searchMs,
     builtAt: bundle.manifest.builtAt,
     count: res.hits.length,
@@ -259,9 +278,8 @@ async function handleSearch(request, env, ctx, origin) {
     hits: enrichHits(res, bundle, topK),
     cached: false,
   };
-  ctx.waitUntil(cache.put(reqCacheKey, new Response(JSON.stringify(out), {
-    headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=21600' },
-  })));
+  lruMapSet(searchResultCache, reqCacheKey, out, 40);
+  ctx.waitUntil(cache.put(ck, new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=21600' } })).catch(() => {}));
   return jsonResponse(out, 200, origin);
 }
 
@@ -354,16 +372,22 @@ async function handleAsk(request, env, ctx, origin) {
   const filters = body.filters && typeof body.filters === 'object' ? body.filters : {};
 
   const bundle = await loadBundle(env);
+  const reqCacheKey = JSON.stringify({ q, filters, builtAt: bundle.manifest.builtAt });
   const cache = caches.default;
-  const reqCacheKey = new Request('https://biblio-internal.cache/ask3/' + (await sha256Hex(JSON.stringify({ q, filters, builtAt: bundle.manifest.builtAt }))));
-  const cached = await cache.match(reqCacheKey);
-  if (cached) {
-    const j = await cached.json();
+  const ck = new Request('https://biblio-internal.cache/ask4/' + (await sha256Hex(reqCacheKey)));
+  const hit = await cache.match(ck);
+  if (hit) {
+    const j = await hit.json();
     j.cached = true;
     return jsonResponse(j, 200, origin);
   }
+  const cached = askResultCache.get(reqCacheKey);
+  if (cached) {
+    return jsonResponse({ ...cached, cached: true }, 200, origin);
+  }
 
-  const q1024 = await embedQuery1024(env, q, ctx).catch(() => null);
+  let embedError = null;
+  const q1024 = await embedQuery1024(env, q, ctx).catch((e) => { embedError = String(e?.message || e).slice(0, 140); return null; });
   let qVec128 = null;
   if (q1024) {
     const { mu, W } = await loadPcaw(env);
@@ -371,6 +395,8 @@ async function handleAsk(request, env, ctx, origin) {
   }
   const res = hybridSearch(bundle, q, filters, {
     queryVec128: qVec128,
+    concepts: bundle.concepts,
+    cvec: bundle.cvecI8,
     topK: 40,
     candidateK: 1500,
     useCoarse: true,
@@ -378,16 +404,25 @@ async function handleAsk(request, env, ctx, origin) {
   });
 
   const { meta, manifest } = bundle;
-  const topDocs = res.hits.slice(0, 24);
-  const sidxSet = new Set(topDocs.map((h) => meta.sidx[h.i]));
+  const topDocs = res.hits.slice(0, 48);
+  const sidxSet = new Set();
+  const chosen = [];
+  for (const h of topDocs) {
+    const si = meta.sidx[h.i];
+    if (!sidxSet.has(si) && sidxSet.size >= 8) continue;
+    sidxSet.add(si);
+    chosen.push(h);
+    if (chosen.length >= 16) break;
+  }
   const ctxMap = new Map();
   await Promise.all([...sidxSet].map(async (si) => {
     ctxMap.set(si, await loadShardCtx(env, si));
   }));
+  const orderedTop = chosen;
 
   const contexts = [];
-  for (let k = 0; k < topDocs.length; k++) {
-    const h = topDocs[k];
+  for (let k = 0; k < orderedTop.length; k++) {
+    const h = orderedTop[k];
     const si = meta.sidx[h.i];
     const r = meta.row[h.i];
     const arr = ctxMap.get(si) || [];
@@ -455,15 +490,16 @@ async function handleAsk(request, env, ctx, origin) {
     citations: contexts,
     usedRefs: usedRefs.length ? usedRefs : (answer ? [] : contexts.slice(0, 10).map((c) => c.ref)),
     llmError,
+    embedError,
+    qVecSource: res.meta?.qVecSource || null,
     q,
     tookMs: Date.now() - t0,
     builtAt: bundle.manifest.builtAt,
     cached: false,
   };
   if (answer) {
-    ctx.waitUntil(cache.put(reqCacheKey, new Response(JSON.stringify(out), {
-      headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=604800' },
-    })));
+    lruMapSet(askResultCache, reqCacheKey, out, 24);
+    ctx.waitUntil(cache.put(ck, new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=604800' } })).catch(() => {}));
   }
   return jsonResponse(out, 200, origin);
 }

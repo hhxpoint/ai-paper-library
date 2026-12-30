@@ -7,9 +7,6 @@ routes = [
   { pattern = "biblio-api.hhxpoint.me", custom_domain = true }
 ]
 
-[limits]
-cpu_ms = 30000
-
 [ai]
 binding = "AI"
 
