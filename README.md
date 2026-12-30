@@ -2,6 +2,8 @@
 
 为个人站 [hhxpoint.github.io/library/](https://hhxpoint.github.io/library/) 提供全量顶会正式录用论文元数据、奖项标签、PDF 直链、按需摘要侧车与 BibTeX/CSV 导出，并由 GitHub Actions 每日自动增量检索更新。
 
+检索算法、`workers/library-api` 云端混合检索 + Workers AI 免费额度账本、Workers Free 踩坑与域名依赖关系见 [docs/search-and-cloud-architecture.md](docs/search-and-cloud-architecture.md)。
+
 ## 覆盖范围与口径
 
 15 个会议（配置见 `config/venues.json`，CCF 等级对应第七版）：
@@ -103,3 +105,6 @@ python -u -m scripts.build --venues iclr,acl --years 2025 --skip-doi-fill
 8. **DBLP 网页抓取不可用**：DBLP 对自动化请求返回 HTTP 202 Anubis 人机验证 HTML，不能当 JSON/CSV 数据源直连，补 DOI 走 Crossref API 官方接口。
 9. **SIGGRAPH PaperCopilot 行缺 `site` 只有 `url_paper`（另注：`status=Poster` 行为跨海报场次重复条目，只收 `Technical Paper` / `TOG Paper`；KDD 2026 从官网 `/papers/` 内嵌 `cycle*Papers` 双轮数组解析，共 1408 篇全带 DOI）**：导致 `url` 全空被 `has_link >= 0.95` 守卫整批拒收。`pc_record_from_row` 用 `site or openreview or url_paper` 兜底真实会议日程链接，先保证有真实主页可追溯，DOI/PDF 由后续 Crossref 缓存补齐。
 10. **PMLR PDF 真实托管域名**：ICML PMLR 论文 PDF 托管在 `raw.githubusercontent.com/mlresearch/vXXX/main/assets/...pdf` 而非 `proceedings.mlr.press` 子路径，推导时必须替换正确主机。
+11. **Workers Free 不能配 `cpu_ms` 且单请求限 50 子请求**：`wrangler.toml` 写 `[limits] cpu_ms` 报 code `100328`；重活（PCA 投影、倒排、概念向量）全放离线构建期。拉 CDN 文件用原生 `fetch(url, { cf: { cacheEverything: true } })`，别用内部 `caches.default.match` + `fetch` + `put` 把子请求翻倍；`cache.put` 必须带 `Cache-Control`；同步执行 `Date.now()` 冻结，日志 `searchMs:0` 正常。
+12. **Workers AI 免费额度大头在 LLM 输出 token**：每天免费 10,000 Neurons（北京时间早 8 点重置，Free 超额只报错不扣钱）。`bge-m3` 查询编码几乎不耗额度且 `/search` 有 6 小时缓存；Llama 70B 综述输出单价约为输入 7.7 倍，必须限制上下文条数（≤16 条）、`max_tokens: 700` 并套 22s 超时降级，失败时返回代码统计摘要并明确标注「非大模型生成」。
+13. **向量未加载与纯意图筛选的排序守卫**：两段式加载时 `vecWeight` 必须按 `(qVec && vec)` 判断，否则向量包未到时权重仍分给空向量；`iclr oral` 这类意图词剥离后 `cleanText` 为空的纯筛选查询必须走全量 `pureBrowse`（默认按引用排序），不能走 BM25 topK 截断漏掉满足条件的文献。`workers/library-api/src/hybrid-core.mjs` 与主站同名文件必须字节一致。
