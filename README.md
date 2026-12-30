@@ -24,7 +24,8 @@
    - CVPR/ICCV 的 Highlight 属于报告/入选等级，写入 `p = "Highlight"`，不混进奖项数组 `aw`。
    - ICLR 2017–2023 的 `Notable Top 5%` / `Top 5%` 归一为 `p = "Spotlight"` + `pr = "Notable Top 5%"`，`Top 25%` 保留为 `Poster` + `pr = "Notable Top 25%"`。
 4. **PDF 优先级永不降级**：官方 proceedings 直链（CVF `openaccess.thecvf.com`、NeurIPS `-Paper-Conference.pdf`、PMLR `raw.githubusercontent.com/mlresearch/...`、ACL Anthology `.pdf`、ECVA、IJCAI、AAAI OJS 等）优先级 3 > 一般 PDF / ACM `dl.acm.org/doi/pdf` 优先级 2 > OpenReview PDF 优先级 1。OpenReview 补充摘要/链接时不会把官方 PDF 覆盖成 OpenReview PDF。
-5. **PDF 直链诚实原则**：ACM DL / OpenReview 等站点首次点击可能需要浏览器人机验证（Cloudflare / Anubis），属目标站行为；拿不到可靠直链 PDF 的记录不伪造 `pdf` 字段，只保留真实 `url` / `doi` / `prj` / `or`。
+5. **PDF 直链诚实原则**：ACM DL / OpenReview 等站点首次点击可能需要浏览器人机验证（Cloudflare / Anubis），属目标站行为；拿不到可靠直链 PDF 的记录不伪造 `pdf` 字段，只保留真实 `url` / `doi` / `prj` / `or`。虚拟日程 slug（如 `2025-Oral--...`）拼出的假 OpenReview `id` 一律在格式化时剔除。
+6. **arXiv 直读映射（`ax`）精确可核验**：双路核验——首次大批量构建读取公开全量 arXiv 元数据快照（`librarian-bots/arxiv-metadata-snapshot` Parquet，远程只读 `id/title/doi` 三列，离线建索引）按精确标题匹配并用 arXiv 自身登记的出版方 DOI 做唯一桥接；日常增量与少量补漏走 OpenAlex 批量接口（DOI 批查、路径型落地页批查、引号标题短语 OR 批查）。每条标题匹配必须满足 `strict_title_key` 完全相等（先做 TeX 希腊字母/数学符号转 Unicode、去 `$` 与宏，再 NFKC 归一、保留 Unicode 字母数字、去标点空格）；同名多个 arXiv 候选按与发表年份最小距离消歧（≤3 年且唯一最近才采纳），无法唯一确定宁可不配。结果持久化在 `cache/arxiv_map.json`；瞬时网络/HTTP/额度 429 失败不写负缓存，确认 HTTP 200 未命中的负缓存对近两年新论文只保留 2 天 TTL，其余 21 天。OpenAlex 对无 key 请求按出口 IP 共享每日免费额度，批量补查可走 `ARXIV_MAP_PROXY`（未设时回退 `PAPER_PROXY`）代理出口；GitHub Actions 上 `PAPER_PROXY` 为空则直连，利用 Runner 独立 IP 的每日额度处理少量增量。
 
 ## 数据目录与 Schema
 
@@ -32,6 +33,7 @@
 config/venues.json            会议配置、年份列表、minYearCount / minTotal 防崩塌阈值
 cache/aaai/<Y>.json           AAAI OJS 年度 Crossref 缓存（入 git）
 cache/title_doi.json          KDD/WWW/ACMMM 标题精确匹配 Crossref DOI 缓存（入 git，增量复用）
+cache/arxiv_map.json          OpenAlex 精确核验的标题键 → arXiv ID 映射缓存（入 git，增量复用）
 data/manifest.json            全库与分会议统计、年份覆盖、失败分片、构建信息、generatedAt
 data/featured.json            每会每年最多 3 篇 Best/Outstanding 代表作
 data/shards/<v>/<y>.json      {"v","y","n","papers":[...]} 紧凑分片（入 git）
@@ -52,7 +54,8 @@ data/exports/<v>.csv          每会全量 CSV
 | `tr` | 轨道（缺省为主轨道；如 `Findings`、`Industry Track`、`Applied Data Science`） |
 | `area` | 领域/研究方向（仅部分来源保留，≤70 字符） |
 | `aw` | 奖项标签数组（`Best Paper`、`Best Student Paper`、`Outstanding Paper`、`Honorable Mention`、`Best Student Paper Honorable Mention`、`Best Paper Runner-up`、`Test of Time` 等） |
-| `pdf` / `url` | PDF 直链 / 官方论文主页 |
+| `pdf` / `url` | 出版方 PDF 直链 / 官方论文主页 |
+| `ax` | 经标题完全相等与年份消歧核验的裸 arXiv ID（如 `1706.03762` 或 `cs/0701001`）；前端优先用 `https://arxiv.org/pdf/{ax}` 直读/下载，未匹配则不写此字段 |
 | `doi` | 裸 DOI（不带 `https://doi.org/` 前缀） |
 | `or` | OpenReview forum URL（仅当与 `url` 不同时写入） |
 | `prj` | 项目页 URL（如有） |
@@ -74,6 +77,7 @@ python -m pip install -r requirements.txt
 python -m pytest tests/ -q                      # 全离线测试（使用 tests/fixtures/，不触网）
 python -u -m scripts.build --jobs 6             # 全量构建（本机若存在 7897 代理会自动使用）
 python -u -m scripts.build --venues iclr,acl --years 2025 --skip-doi-fill
+# 跳过 OpenAlex arXiv 映射可加 --skip-arxiv
 ```
 
 网络说明：`PAPER_PROXY` 环境变量可强制指定代理（如 `http://127.0.0.1:7897`）；`PAPER_PROXY=""` 强制直连（GitHub Actions 默认直连）。本机 `.cache/http/` 为磁盘响应缓存（gitignored），拉取失败可回退未过期/陈旧缓存。

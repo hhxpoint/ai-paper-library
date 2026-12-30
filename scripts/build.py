@@ -47,6 +47,22 @@ from .sources_virtual import (
     virtual_item_to_rec,
 )
 from .sources_awards import collect_awards_for_year, fetch_jeff_huang
+from .sources_arxiv_map import ArxivMapCache, extract_arxiv_id
+
+AX_BARE_RE = re.compile(r"^(?:\d{4}\.\d{4,5}|[a-zA-Z\-]+(?:\.[A-Za-z]{2})?/\d{7})$")
+OR_ID_PARAM_RE = re.compile(r"[?&]id=([^&#]+)")
+
+
+def clean_or_url(u: str | None) -> str | None:
+    """Drop synthetic schedule slugs mistaken for OpenReview forum IDs (e.g. id=2025-Oral--...)."""
+    if not u or "openreview.net/" not in u:
+        return u
+    m = OR_ID_PARAM_RE.search(u)
+    if m:
+        oid = m.group(1)
+        if oid.startswith(tuple(f"{y}-" for y in range(2015, 2035))) or len(oid) > 32:
+            return None
+    return u
 
 
 def pdf_priority(url: str | None) -> int:
@@ -409,10 +425,10 @@ def format_shard_record(r: dict, vid: str, year: int) -> tuple[dict, dict | None
     aw = r.get("aw")
     if aw:
         out["aw"] = list(dedup_keep_order(aw))[:6]
-    pdf = r.get("pdf")
+    pdf = clean_or_url(r.get("pdf"))
     if pdf and str(pdf).startswith("http"):
         out["pdf"] = pdf
-    url = r.get("url") or pdf
+    url = clean_or_url(r.get("url")) or pdf
     if url and str(url).startswith("http"):
         out["url"] = url
     elif pdf:
@@ -423,9 +439,15 @@ def format_shard_record(r: dict, vid: str, year: int) -> tuple[dict, dict | None
     prj = r.get("prj")
     if prj and str(prj).startswith("http"):
         out["prj"] = prj
-    or_url = r.get("or") or (extract_or_id(r.get("url"), r.get("pdf")) and f"https://openreview.net/forum?id={extract_or_id(r.get('url'), r.get('pdf'))}")
+    or_id = extract_or_id(url, pdf)
+    if or_id and (or_id.startswith(tuple(f"{y}-" for y in range(2015, 2035))) or len(or_id) > 32):
+        or_id = None
+    or_url = clean_or_url(r.get("or")) or (f"https://openreview.net/forum?id={or_id}" if or_id else None)
     if or_url and or_url != out.get("url"):
         out["or"] = or_url
+    ax = str(r.get("ax") or "").strip() or (extract_arxiv_id(doi, pdf, url) or "")
+    if ax and AX_BARE_RE.match(ax):
+        out["ax"] = ax
 
     out["i"] = make_record_id(vid, year, title)
     side = {}
@@ -455,6 +477,7 @@ def main(argv=None) -> int:
     ap.add_argument("--years", default="")
     ap.add_argument("--jobs", type=int, default=5)
     ap.add_argument("--skip-doi-fill", action="store_true")
+    ap.add_argument("--skip-arxiv", action="store_true")
     args = ap.parse_args(argv)
 
     t_start = time.time()
@@ -540,10 +563,20 @@ def main(argv=None) -> int:
             if not r.get("pdf") and d.startswith("10.1145/"):
                 r["pdf"] = f"https://dl.acm.org/doi/pdf/{d}"
 
-    return _finish_build(builder, out_dir, tasks, results, failed, args, t_start, doi_stats)
+    # Phase 2.6: exact-title arXiv mapping via OpenAlex (direct connection, persistent git cache)
+    ax_stats: dict = {}
+    if not getattr(args, "skip_arxiv", False):
+        print("[build] phase 2.6: arXiv mapping via OpenAlex...", flush=True)
+        ax_proxy = os.environ.get("ARXIV_MAP_PROXY") or os.environ.get("PAPER_PROXY") or None
+        ax_mapper = ArxivMapCache(root / "cache" / "arxiv_map.json", workers=4, proxy=ax_proxy)
+        ax_stats = ax_mapper.fill_all(results)
+        print(f"[build] arXiv mapping stats: {json.dumps(ax_stats, ensure_ascii=False)}", flush=True)
+
+    return _finish_build(builder, out_dir, tasks, results, failed, args, t_start, doi_stats, ax_stats)
 
 
-def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args, t_start: float, doi_stats: dict | None = None) -> int:
+def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args, t_start: float,
+                  doi_stats: dict | None = None, ax_stats: dict | None = None) -> int:
     venues_summary: dict[str, dict] = {}
     shards_manifest: list[dict] = []
     _manifest_file = out_dir / "manifest.json"
@@ -616,7 +649,7 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
             fmt.sort(key=sort_key)
 
             n = len(fmt)
-            has_link = sum(1 for m in fmt if m.get("pdf") or m.get("url"))
+            has_link = sum(1 for m in fmt if m.get("pdf") or m.get("url") or m.get("ax"))
             min_req = int(vc.get("minYearCount") or 50)
             prev_n = existing.get("n", 0) if existing else 0
             drop_bad = existing and n < 0.72 * prev_n and y < datetime.now().year
@@ -655,7 +688,7 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
             continue
         year_objs = []
         vstat = {"id": vid, "abbr": vc["abbr"], "ccf": vc["ccf"], "full": vc["full"], "count": 0, "mainCount": 0,
-                 "pdfCount": 0, "awardCount": 0, "bestOutstandingCount": 0, "oralCount": 0, "spotlightCount": 0,
+                 "pdfCount": 0, "arxivCount": 0, "awardCount": 0, "bestOutstandingCount": 0, "oralCount": 0, "spotlightCount": 0,
                  "highlightCount": 0, "years": {}, "status": "ok"}
         bib_all: list[str] = []
         csv_buf = io.StringIO()
@@ -672,16 +705,18 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
             n = len(papers)
             main_n = sum(1 for m in papers if not m.get("tr"))
             pdf_n = sum(1 for m in papers if m.get("pdf"))
+            ax_n = sum(1 for m in papers if m.get("ax"))
             aw_n = sum(1 for m in papers if m.get("aw"))
             best_out = sum(1 for m in papers if any(_is_best_out(lbl) for lbl in m.get("aw", [])))
             oral_n = sum(1 for m in papers if m.get("p") == "Oral")
             spot_n = sum(1 for m in papers if m.get("p") == "Spotlight")
             hl_n = sum(1 for m in papers if m.get("p") == "Highlight")
             st = venue_shards_status.get((vid, yy), "ok")
-            vstat["years"][str(yy)] = {"n": n, "mainN": main_n, "pdfN": pdf_n, "awardN": aw_n, "status": st}
+            vstat["years"][str(yy)] = {"n": n, "mainN": main_n, "pdfN": pdf_n, "arxivN": ax_n, "awardN": aw_n, "status": st}
             vstat["count"] += n
             vstat["mainCount"] += main_n
             vstat["pdfCount"] += pdf_n
+            vstat["arxivCount"] += ax_n
             vstat["awardCount"] += aw_n
             vstat["bestOutstandingCount"] += best_out
             vstat["oralCount"] += oral_n
@@ -700,7 +735,7 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
                 if m.get("aw") and any(_is_best_out(lbl) for lbl in m["aw"]) and cnt_f < 3:
                     featured.append({
                         "i": m["i"], "t": m["t"], "a": m.get("a", ""), "v": vid, "abbr": vc["abbr"], "y": yy,
-                        "p": m.get("p", "Main"), "aw": m["aw"], "pdf": m.get("pdf"), "url": m.get("url"),
+                        "p": m.get("p", "Main"), "aw": m["aw"], "pdf": m.get("pdf"), "ax": m.get("ax"), "url": m.get("url"),
                         "tr": m.get("tr"),
                     })
                     cnt_f += 1
@@ -708,6 +743,7 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
         if year_objs and vstat["count"] > 0:
             vstat["yearRange"] = [min(year_objs), max(year_objs)]
             vstat["pdfRate"] = round(vstat["pdfCount"] / vstat["count"], 4)
+            vstat["arxivRate"] = round(vstat.get("arxivCount", 0) / vstat["count"], 4)
             st_list = [vstat["years"][str(y)]["status"] for y in year_objs]
             vstat["status"] = "ok" if all(s == "ok" for s in st_list) else ("partial" if "stale_cache" in st_list and len(set(st_list)) > 1 else "stale_cache")
             # Only write venue bib/csv when we built a full venue run or file doesn't exist yet (avoid partial overwrite)
@@ -775,6 +811,8 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
             "highlightPapers": hl_total,
             "pdfCount": pdf_total,
             "pdfRate": round(pdf_total / total, 4) if total else 0,
+            "arxivCount": sum(v.get("arxivCount", 0) for v in venues_out.values()),
+            "arxivRate": round(sum(v.get("arxivCount", 0) for v in venues_out.values()) / total, 4) if total else 0,
             "shardCount": sum(len(v["years"]) for v in venues_out.values()),
         },
         "venues": venues_out,
@@ -786,6 +824,7 @@ def _finish_build(builder: Builder, out_dir: Path, tasks, results, failed, args,
             "partialRun": partial_run,
             "httpStats": builder.http.stats,
             "doiStats": doi_stats or {},
+            "arxivStats": ax_stats or {},
         },
     }
     write_json_atomic(manifest_path, manifest, compact=False)
