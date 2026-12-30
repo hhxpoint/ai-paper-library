@@ -135,5 +135,65 @@ npx wrangler deploy
 如果哪天真不想续费 `hhxpoint.me`，可选处理按推荐顺序：
 
 1. **最省事：到期前续费**。主域名往往还挂着其他服务（如主域 OJ 站、邮箱 MX 记录等），为一年几十块丢失整条主域名资产不划算。
-2. **换绑另一个还活着的域名**：在 Cloudflare 里给 `bibliotheca-api` 添加另一个已托管到 Cloudflare 的域名路由（如 `biblio.example.com`），改主站前端 `API_BASE` 指向新地址重新部署即可，Worker 代码一行不用改。
+2. **提前挂一个永久免费的备用域名做双入口**（推荐，做法见下 6.1–6.3）：主域名在的时候正常用，到期不续费后前端自动切到免费域名，云端增强不中断。
 3. **什么都不做**：接受云端不可用，文献库自动退化为纯本地离线检索站，核心数据与检索质量仍在，只是没有 70B 大模型综述和云端算力加速。
+
+### 6.1 免费域名渠道选型（2026-12-30 实测核实）
+
+别再看 2020 年前的 Freenom（`.tk` / `.ml`）教程，早已停运回收。当前还能免费用、且支持改 NS 托管到 Cloudflare 的：
+
+| 渠道 | 域名形态 | 费用与续期 | 审核/难度 | 关键限制 |
+| --- | --- | --- | --- | --- |
+| **EU.org**（`nic.eu.org`） | `xxx.cn.eu.org`（推荐）或 `xxx.eu.org` | **0 元，无年费，不用每年点续期** | 先建联系人 Handle 邮箱验证；域名人工审核，几天到 1–4 周 | **官方明确拒收 Gmail 验证邮件**（`gmail.com` 会判 spam）；根域 `eu.org` 直申按 `top-policy.html` 非扩张原则优先让位给 `CN.eu.org` 等国家子域 |
+| **DigitalPlat**（`dashboard.digitalplat.org`） | `xxx.dpdns.org`、`xxx.qzz.io` | 首年 0 元，**必须在到期前 180 天内后台免费续期 365 天**，漏点回收 | GitHub OAuth 或邮箱注册；`.dpdns.org` 注册快 | `dash.domain.digitalplat.org` 已 308 跳转到 `dashboard.digitalplat.org`；避开 Cloudflare 识别不了的 `.qd.je` 和可能收首笔买断费的 `.us.kg` / `.xx.kg`；非 GitHub 邮箱注册强制要求手机号 + 完整街道/邮编地址和 Turnstile |
+| **Cloudflare `workers.dev`** | `bibliotheca-api.<账号>.workers.dev` | 永久免费，跟着 Cloudflare 账号走 | 改 `workers_dev = true` 即开 | 中国大陆直连 `workers.dev` DNS 污染/不稳，只能当海外备胎 |
+
+EU.org 官方原文依据（直接看 `https://nic.eu.org/` 的 `register.html`、`policy.html`、`top-policy.html`）：
+
+- 建联系人页 `https://nic.eu.org/arf/en/contact/create/` 明文警告：`gmail.com refuses contact validation emails from EU.org as 'spam'... Don't use Gmail addresses here`。必须用 QQ 邮箱、163、Outlook 等非 Gmail 邮箱。
+- `top-policy.html`：如果申请直接落在 `EU.org` 根下、而放在已有子域（如 `CN.eu.org`）下也能满足需求，管理员有权直接拒掉根下申请。所以国内个人项目首选 `xxx.cn.eu.org`，别硬刚 `xxx.eu.org`。
+- 建议表单里勾上 `Private (not shown in the public Whois)`，地址不对外公开。
+- 联系人验证邮件点完后页面显示 `Your contact handle is now valid`，只是**联系人 Handle 可用**（形如 `XXXX-FREE`），此时**域名还没申请**，必须再登录 `/arf/en/` 进 `New Domain` 提交域名申请。
+
+### 6.2 EU.org 域名申请实操细节（一次过自动 DNS 预检）
+
+顺序很重要：**先在 Cloudflare 建 Zone 拿 NS，再填 EU.org 申请表**，因为提交时官方服务器会实时查询你填的 NS 是否已对目标域名应答。
+
+1. **Cloudflare 建免费 Zone**：通过 API `POST /zones`（或后台 Add site），参数用 `plan: { id: "0feeeeeeeeeeeeeeeeeeeeeeeeeeeeee" }`（Free Website，$0）、`jump_start: False`、`type: "full"`、`account.id` 填本账号。认证可用本地 `~/.config/hhxpoint/counter.env` 里的 `CLOUDFLARE_EMAIL` + `CLOUDFLARE_API_KEY`（Header `X-Auth-Email` / `X-Auth-Key`，不要回显明文）。
+2. **坑：Cloudflare 的 NS 是按 Zone 分配的，不是一个账号固定一对！** 本次实测同一个账号下：
+   - `biblio-hhxpoint.cn.eu.org` 分到 `bart.ns.cloudflare.com` 和 `rosa.ns.cloudflare.com`；
+   - `biblio-hhxpoint.dpdns.org` 分到 `maria.ns.cloudflare.com` 和 `noel.ns.cloudflare.com`。
+   必须从刚建的那个 Zone 的 `name_servers` 字段里读这一对，别拿别的域名的 NS 填上去。
+3. **EU.org `New Domain` 表单字段**（`/arf/en/domain/new/`，POST 同地址）：
+   - `fqdn`：完整域名含父域，填 `biblio-hhxpoint.cn.eu.org`（不是只填前缀）。
+   - `level`（单选「Check for correctness of」）：选 **value=`3`**，即 `server names + replies on SOA + replies on NS (recommended)`。
+   - `f1`、`f2`：填 NS 完整主机名（`bart.ns.cloudflare.com`、`rosa.ns.cloudflare.com`）。
+   - `i1`、`i2`：**留空**。表单说明只有 glue 记录（NS 主机名落在被申域名内部，如 `ns1.你的域名`）才需要手填 IP；Cloudflare 的 `ns.cloudflare.com` 是外部域名，填了反而画蛇添足。
+   - `th`（管理联系人 Handle）：自动带当前登录 Handle；`private` 勾上。
+   - 页面没有额外验证码，说明「Requesting domain from EU.org implies that you accept the domain policy」，点 `Submit`。
+4. **提交后页面即时跑检查**：逐项打印每台 NS 的 IPv4/IPv6 地址、查 SOA serial 是否一致、查 NS 记录是否 `ok`。全部通过后输出 `No error, storing for validation...` 和 `Saved as request <请求号>`。
+5. 本次实测提交成功（2026-12-30）：`biblio-hhxpoint.cn.eu.org`，请求号 `20261230134618-arf-46196`，12 个 NS IP 的 SOA serial 完全一致、NS 全 `ok`。Cloudflare Zone ID `a0306de4276783e1c70af95db0f3c643`，`pending` 状态，DNSSEC 已确认 `disabled`（保持关闭；若以后开 DNSSEC 必须同步到注册处加 DS 记录，否则整条解析链会断）。
+
+### 6.3 多域名同时挂一个 Worker 与前端自动切换（审核通过后实施的方案）
+
+思路：不等到期才换域名，而是**主域名和免费备用域名同时绑在同一个 `bibliotheca-api` Worker 上**，前端自动挑通的用。
+
+1. **Worker 绑定**（`workers/library-api/wrangler.toml`）：`routes` 数组写多条 `custom_domain = true`：
+
+```toml
+routes = [
+  { pattern = "biblio-api.hhxpoint.me", custom_domain = true },
+  { pattern = "biblio-hhxpoint.cn.eu.org", custom_domain = true }
+]
+```
+
+   - 前提：免费域名 Zone 状态已在 Cloudflare 变为 `Active`（NS 在注册处生效后自动变，也可在 CF 后台点 Check nameservers）。
+   - **Worker 业务代码不用改**：CORS 校验的是浏览器 `Origin` 请求头（`https://hhxpoint.github.io` 在 `ALLOWED_ORIGINS` 白名单里），跟 API 自身的访问域名无关；`/search` 缓存键用的是固定内部域名（`https://biblio-internal.cache/search5/...`），两个入口共享同一份缓存，不会翻倍消耗 bge-m3 Neurons。
+   - 改 `wrangler.toml` 的 `routes` 不会改动 `INDEX_REF`，数据 pin 保持不变。
+
+2. **前端多 API 地址故障转移（当前未上线，待免费域名审核通过后实现）**：把 `src/scripts/library.ts` 的单一 `API_BASE` 改为 `API_BASES = ['https://biblio-api.hhxpoint.me', 'https://biblio-hhxpoint.cn.eu.org']`：
+   - 会话内维护「当前优选 base」：首次健康检查谁通用谁（优先主域名），缓存到 `sessionStorage`。
+   - `/search`、`/ask` 请求遇到网络层错误（DNS 解析失败、连接拒绝）或 5xx/超时时，**在降级本地离线检索之前先遍历下一个 `API_BASE` 重试一次**；`/health` 探测失败同理。
+   - 只有全部远端 API 地址都不可达时，才切徽标为「本地离线兜底」并走本地 Worker。这样 `hhxpoint.me` 到期失效时，访客无感切到 `biblio-hhxpoint.cn.eu.org`。
+
+3. **安全提醒**：免费域名虽然免续费，但最终控制权在上级注册项目手里。不要把唯一入口押在一个免费二级域名上；保持「主域名 + 免费备用域名 + 本地离线兜底」三层结构，并留意 DigitalPlat 类域名的年度续期窗口（EU.org 无年度续期要求）。
