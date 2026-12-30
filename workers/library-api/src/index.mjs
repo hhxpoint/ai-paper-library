@@ -504,6 +504,57 @@ async function handleAsk(request, env, ctx, origin) {
   return jsonResponse(out, 200, origin);
 }
 
+
+function dataBaseUrls(env) {
+  const repo = env.INDEX_REPO || 'hhxpoint/ai-paper-library';
+  const ref = env.INDEX_REF || 'main';
+  return [
+    `https://cdn.jsdelivr.net/gh/${repo}@${ref}/data`,
+    `https://fastly.jsdelivr.net/gh/${repo}@${ref}/data`,
+    `https://raw.githubusercontent.com/${repo}/${ref}/data`,
+  ];
+}
+
+async function handleStaticData(reqPath, origin, env) {
+  let sub = null;
+  let ctype = 'application/octet-stream';
+  if (reqPath.startsWith('/index/')) {
+    const rel = reqPath.slice('/index/'.length);
+    if (!/^(?:manifest\.json|concepts\.json|pcaw\.bin|[a-z]+-\d+\.bin(?:\.gz)?|ctx\/\d+\.json)$/.test(rel)) return null;
+    sub = `index/${rel}`;
+    if (rel.endsWith('.json')) ctype = 'application/json; charset=utf-8';
+  } else if (reqPath.startsWith('/shard/')) {
+    const rest = reqPath.slice('/shard/'.length);
+    const m = rest.match(/^([a-z0-9-]{2,20})\/(\d{4}(?:\.abs)?\.json)$/);
+    if (!m || m[1] === 'blogs') return null;
+    sub = `shards/${m[1]}/${m[2]}`;
+    ctype = 'application/json; charset=utf-8';
+  } else if (reqPath === '/file/blogs.json') {
+    sub = 'blogs.json';
+    ctype = 'application/json; charset=utf-8';
+  } else {
+    return null;
+  }
+  for (const base of dataBaseUrls(env)) {
+    const u = `${base}/${sub}`;
+    try {
+      const resp = await fetch(u, { cf: { cacheEverything: true, cacheTtl: 86400 } });
+      if (!resp.ok) continue;
+      return new Response(resp.body, {
+        status: 200,
+        headers: {
+          ...corsHeaders(origin),
+          'Content-Type': ctype,
+          'Cache-Control': 'public, max-age=86400',
+        },
+      });
+    } catch {
+      // try next upstream mirror
+    }
+  }
+  return jsonResponse({ error: 'upstream unavailable' }, 502, origin, { 'Cache-Control': 'no-store' });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -517,6 +568,12 @@ export default {
     const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
 
     try {
+      if (request.method === 'GET' && (url.pathname.startsWith('/index/') || url.pathname.startsWith('/shard/') || url.pathname === '/file/blogs.json')) {
+        if (!checkRate(ip, 'f', 360, 60000)) return jsonResponse({ error: 'rate limited' }, 429, origin);
+        const r = await handleStaticData(url.pathname, origin, env);
+        if (r) return r;
+        return jsonResponse({ error: 'invalid path' }, 400, origin);
+      }
       if (url.pathname === '/health' && request.method === 'GET') {
         return jsonResponse({ ok: true, service: 'bibliotheca-api', ts: new Date().toISOString(), indexRef: env.INDEX_REF }, 200, origin, { 'Cache-Control': 'no-store' });
       }
